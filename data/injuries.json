@@ -87,16 +87,6 @@
  ],
  "CHA": [
   {
-   "id": "3135045",
-   "name": "Grayson Allen",
-   "pos": "G",
-   "status": "Out",
-   "type": "Concussion",
-   "return": "2026-11-28",
-   "comment": "Allen (concussion) has been upgraded to probable for Saturday's game against the Nets.",
-   "date": "2026-11-28T18:08Z"
-  },
-  {
    "id": "5176517",
    "name": "Michael Ajayi",
    "pos": "F",
@@ -380,6 +370,16 @@
   }
  ],
  "IND": [
+  {
+   "id": "5157066",
+   "name": "Johnny Furphy",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-13",
+   "comment": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
+   "date": "2026-11-28T22:22Z"
+  },
   {
    "id": "4592829",
    "name": "Quenton Jackson",
@@ -675,6 +675,16 @@
  ],
  "OKC": [
   {
+   "id": "4432823",
+   "name": "Jaylin Williams",
+   "pos": "F",
+   "status": "Out",
+   "type": "Back",
+   "return": "2026-11-30",
+   "comment": "Williams (back) is listed as out for Saturday's game against Milwaukee.",
+   "date": "2026-11-28T22:15Z"
+  },
+  {
    "id": "5159925",
    "name": "Nikola Topic",
    "pos": "G",
@@ -693,16 +703,6 @@
    "return": "2026-11-30",
    "comment": "Mara (leg) is out for Saturday's game versus the Bucks, per Clemente Almanza of USA Today.",
    "date": "2026-11-27T23:10Z"
-  },
-  {
-   "id": "4432823",
-   "name": "Jaylin Williams",
-   "pos": "F",
-   "status": "Out",
-   "type": "Back",
-   "return": "2026-11-28",
-   "comment": "Williams (back) is listed as out for Wednesday's game against Minnesota.",
-   "date": "2026-11-24T23:24Z"
   },
   {
    "id": "4593803",
@@ -1113,5 +1113,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-11-28T21:53:42.820749+00:00"
+ "_updated": "2026-11-28T22:36:01.187580+00:00"
 }
