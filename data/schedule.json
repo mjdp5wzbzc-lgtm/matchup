@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T21:39:28.690801+00:00",
+ "generated": "2026-11-29T21:55:45.683892+00:00",
  "days": [
   {
    "date": "2026-11-29",
@@ -10,10 +10,10 @@
      "home": "CLE",
      "away": "MIA",
      "state": "in",
-     "detail": "1:29 - 2nd",
+     "detail": "Halftime",
      "score": {
-      "home": "56",
-      "away": "54"
+      "home": "58",
+      "away": "56"
      }
     },
     {
@@ -22,10 +22,10 @@
      "home": "MEM",
      "away": "LAL",
      "state": "in",
-     "detail": "10:54 - 2nd",
+     "detail": "4:16 - 2nd",
      "score": {
-      "home": "19",
-      "away": "35"
+      "home": "31",
+      "away": "52"
      }
     },
     {
@@ -34,10 +34,10 @@
      "home": "SA",
      "away": "BOS",
      "state": "in",
-     "detail": "End of 1st",
+     "detail": "5:32 - 2nd",
      "score": {
-      "home": "24",
-      "away": "28"
+      "home": "47",
+      "away": "42"
      }
     },
     {
