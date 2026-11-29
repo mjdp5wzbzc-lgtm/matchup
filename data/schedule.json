@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T22:38:48.334318+00:00",
+ "generated": "2026-11-29T23:37:57.038400+00:00",
  "days": [
   {
    "date": "2026-11-29",
@@ -9,11 +9,11 @@
      "start": "2026-11-29T20:30Z",
      "home": "CLE",
      "away": "MIA",
-     "state": "in",
-     "detail": "7:54 - 4th",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "95",
-      "away": "96"
+      "home": "119",
+      "away": "124"
      }
     },
     {
@@ -21,11 +21,11 @@
      "start": "2026-11-29T21:00Z",
      "home": "MEM",
      "away": "LAL",
-     "state": "in",
-     "detail": "5:06 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "50",
-      "away": "66"
+      "home": "95",
+      "away": "103"
      }
     },
     {
@@ -33,11 +33,11 @@
      "start": "2026-11-29T21:00Z",
      "home": "SA",
      "away": "BOS",
-     "state": "in",
-     "detail": "6:59 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "72",
-      "away": "68"
+      "home": "126",
+      "away": "105"
      }
     },
     {
@@ -46,10 +46,10 @@
      "home": "UTAH",
      "away": "PHX",
      "state": "in",
-     "detail": "End of 1st",
+     "detail": "3:08 - 3rd",
      "score": {
-      "home": "29",
-      "away": "27"
+      "home": "77",
+      "away": "73"
      }
     },
     {
@@ -57,11 +57,11 @@
      "start": "2026-11-29T23:00Z",
      "home": "DET",
      "away": "ORL",
-     "state": "pre",
-     "detail": "11/29 - 6:00 PM EST",
+     "state": "in",
+     "detail": "End of 1st",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "18",
+      "away": "29"
      }
     },
     {
@@ -69,11 +69,11 @@
      "start": "2026-11-29T23:00Z",
      "home": "NY",
      "away": "ATL",
-     "state": "pre",
-     "detail": "11/29 - 6:00 PM EST",
+     "state": "in",
+     "detail": "End of 1st",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "22",
+      "away": "37"
      }
     },
     {
@@ -81,11 +81,11 @@
      "start": "2026-11-29T23:00Z",
      "home": "TOR",
      "away": "DEN",
-     "state": "pre",
-     "detail": "11/29 - 6:00 PM EST",
+     "state": "in",
+     "detail": "1.9 - 1st",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "30",
+      "away": "24"
      }
     },
     {
@@ -93,11 +93,11 @@
      "start": "2026-11-29T23:00Z",
      "home": "POR",
      "away": "NO",
-     "state": "pre",
-     "detail": "11/29 - 6:00 PM EST",
+     "state": "in",
+     "detail": "34.3 - 1st",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "23",
+      "away": "20"
      }
     },
     {
