@@ -166,9 +166,9 @@
    "pos": "F",
    "status": "Out",
    "type": "Back",
-   "return": "2026-11-29",
-   "comment": "Tomlin (back) will remain on the inactive list for Wednesday's game against the Grizzlies.",
-   "date": "2026-11-17T22:18Z"
+   "return": "2026-12-15",
+   "comment": "Tomlin (back) will remain on the inactive list for Sunday's game against the Heat.",
+   "date": "2026-11-29T01:45Z"
   },
   {
    "id": "4432158",
@@ -409,8 +409,8 @@
    "status": "Day-To-Day",
    "type": "Toe",
    "return": "2026-11-29",
-   "comment": "Niederhauser suffered a right toe injury during Friday's game against the Pelicans and won't return, Joey Linn of SI.com reports.",
-   "date": "2026-11-28T13:57Z"
+   "comment": "Niederhauser (toe) is questionable to suit up for Sunday's game against the Warriors.",
+   "date": "2026-11-29T01:11Z"
   },
   {
    "id": "6580",
@@ -549,14 +549,24 @@
  ],
  "MIN": [
   {
+   "id": "3032976",
+   "name": "Rudy Gobert",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Foot",
+   "return": "2026-11-29",
+   "comment": "Gobert (foot) is questionable for Sunday's game against the Kings.",
+   "date": "2026-11-29T01:19Z"
+  },
+  {
    "id": "4432816",
    "name": "LaMelo Ball",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Ankle",
    "return": "2026-12-01",
-   "comment": "Ball (ankle) has been ruled out for Friday's game against the Grizzlies. The guard was previously questionable after spraining his left ankle during Wednesday's win over Oklahoma City.",
-   "date": "2026-11-28T16:15Z"
+   "comment": "Ball (ankle) is out for Sunday's game against the Kings.",
+   "date": "2026-11-29T01:13Z"
   },
   {
    "id": "3934673",
@@ -883,14 +893,34 @@
  ],
  "POR": [
   {
+   "id": "4279888",
+   "name": "Ja Morant",
+   "pos": "G",
+   "status": "Out",
+   "type": "Hamstring",
+   "return": "2026-11-29",
+   "comment": "Morant (hamstring) is listed as questionable for Sunday's game against New Orleans.",
+   "date": "2026-11-29T01:16Z"
+  },
+  {
+   "id": "5217746",
+   "name": "Yang Hansen",
+   "pos": "C",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-01",
+   "comment": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
+   "date": "2026-11-29T01:16Z"
+  },
+  {
    "id": "6606",
    "name": "Damian Lillard",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Calf",
    "return": "2026-12-01",
-   "comment": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
-   "date": "2026-11-28T16:13Z"
+   "comment": "Lillard (calf) is out for Sunday's game against the Pelicans.",
+   "date": "2026-11-29T01:08Z"
   },
   {
    "id": "4706557",
@@ -913,16 +943,6 @@
    "date": "2026-11-11T19:56Z"
   },
   {
-   "id": "4279888",
-   "name": "Ja Morant",
-   "pos": "G",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-11-29",
-   "comment": "Head coach Micah Nori said Morant met with a doctor in Los Angeles, who gave him a positive outlook on his recovery from the hamstring injury. While Nori declined to update Morant's timetable, he added Morant \"may not be out for as long as we thought,\" Trail Blazers Insider Sean Highkin reports.",
-   "date": "2026-11-08T02:18Z"
-  },
-  {
    "id": "4914336",
    "name": "Shaedon Sharpe",
    "pos": "G",
@@ -941,8 +961,8 @@
    "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-11-29",
-   "comment": "LaVine (knee) is listed as out for Wednesday's game versus the Warriors.",
-   "date": "2026-11-26T05:33Z"
+   "comment": "LaVine (knee) is questionable for Sunday's game against the Timberwolves.",
+   "date": "2026-11-29T01:29Z"
   },
   {
    "id": "4898371",
@@ -1143,5 +1163,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-11-29T01:20:38.973126+00:00"
+ "_updated": "2026-11-29T02:03:59.115009+00:00"
 }
