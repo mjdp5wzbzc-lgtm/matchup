@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T23:33:39.354097+00:00",
+ "generated": "2026-11-29T00:45:53.524610+00:00",
  "days": [
   {
    "date": "2026-11-28",
@@ -9,11 +9,11 @@
      "start": "2026-11-28T22:00Z",
      "home": "WSH",
      "away": "ORL",
-     "state": "in",
-     "detail": "6:23 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "49",
-      "away": "82"
+      "home": "91",
+      "away": "116"
      }
     },
     {
@@ -22,10 +22,10 @@
      "home": "CHA",
      "away": "BKN",
      "state": "in",
-     "detail": "38.9 - 1st",
+     "detail": "2:14 - 3rd",
      "score": {
-      "home": "18",
-      "away": "34"
+      "home": "79",
+      "away": "92"
      }
     },
     {
