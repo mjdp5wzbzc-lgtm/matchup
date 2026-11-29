@@ -303,8 +303,8 @@
    "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-11-29",
-   "comment": "Santos exited Friday's game against the Trail Blazers with a knee injury in the second half and won't return.",
-   "date": "2026-11-28T16:15Z"
+   "comment": "Santos (knee) is questionable for Sunday's game against the Clippers.",
+   "date": "2026-11-29T01:06Z"
   },
   {
    "id": "3975",
@@ -554,7 +554,7 @@
    "pos": "G",
    "status": "Day-To-Day",
    "type": "Ankle",
-   "return": "2026-11-29",
+   "return": "2026-12-01",
    "comment": "Ball (ankle) has been ruled out for Friday's game against the Grizzlies. The guard was previously questionable after spraining his left ankle during Wednesday's win over Oklahoma City.",
    "date": "2026-11-28T16:15Z"
   },
@@ -747,24 +747,24 @@
  ],
  "ORL": [
   {
-   "id": "4712849",
-   "name": "Anthony Black",
-   "pos": "G",
-   "status": "Out",
-   "type": "Back",
-   "return": "2026-11-29",
-   "comment": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
-   "date": "2026-11-28T20:31Z"
-  },
-  {
    "id": "4397140",
    "name": "Kevin Porter Jr.",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Not Injury Related",
    "return": "2026-11-29",
    "comment": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
-   "date": "2026-11-27T21:08Z"
+   "date": "2026-11-29T00:52Z"
+  },
+  {
+   "id": "4712849",
+   "name": "Anthony Black",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Back",
+   "return": "2026-11-29",
+   "comment": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
+   "date": "2026-11-29T00:52Z"
   },
   {
    "id": "4065654",
@@ -888,7 +888,7 @@
    "pos": "G",
    "status": "Day-To-Day",
    "type": "Calf",
-   "return": "2026-11-29",
+   "return": "2026-12-01",
    "comment": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
    "date": "2026-11-28T16:13Z"
   },
@@ -918,7 +918,7 @@
    "pos": "G",
    "status": "Out",
    "type": "Hamstring",
-   "return": "2026-12-01",
+   "return": "2026-11-29",
    "comment": "Head coach Micah Nori said Morant met with a doctor in Los Angeles, who gave him a positive outlook on his recovery from the hamstring injury. While Nori declined to update Morant's timetable, he added Morant \"may not be out for as long as we thought,\" Trail Blazers Insider Sean Highkin reports.",
    "date": "2026-11-08T02:18Z"
   },
@@ -1005,8 +1005,8 @@
    "status": "Day-To-Day",
    "type": "Foot",
    "return": "2026-11-29",
-   "comment": "Quickley logged 24 points (8-15 FG, 4-8 3Pt, 4-4 FT), 10 rebounds, 14 assists and one steal over 38 minutes during Friday's 124-100 win over Brooklyn.",
-   "date": "2026-11-29T00:34Z"
+   "comment": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-11-29T00:36Z"
   },
   {
    "id": "5093267",
@@ -1015,8 +1015,8 @@
    "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-11-29",
-   "comment": "Murray-Boyles amassed 19 points (4-9 FG, 1-2 3Pt, 10-11 FT), seven rebounds, one assist and two steals over 25 minutes during Friday's 124-100 win over the Nets.",
-   "date": "2026-11-29T00:34Z"
+   "comment": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-11-29T00:32Z"
   },
   {
    "id": "4684272",
@@ -1096,11 +1096,11 @@
    "id": "6583",
    "name": "Anthony Davis",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2026-11-30",
    "comment": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
-   "date": "2026-11-28T21:09Z"
+   "date": "2026-11-29T00:53Z"
   },
   {
    "id": "4997537",
@@ -1143,5 +1143,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-11-29T00:45:53.645581+00:00"
+ "_updated": "2026-11-29T01:20:38.973126+00:00"
 }
