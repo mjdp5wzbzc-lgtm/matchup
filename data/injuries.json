@@ -277,16 +277,6 @@
  ],
  "GS": [
   {
-   "id": "4997536",
-   "name": "Gui Santos",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Knee",
-   "return": "2026-11-29",
-   "comment": "Santos (knee) is questionable for Sunday's game against the Clippers.",
-   "date": "2026-11-29T01:06Z"
-  },
-  {
    "id": "3975",
    "name": "Stephen Curry",
    "pos": "G",
@@ -1033,5 +1023,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-11-29T23:37:57.243882+00:00"
+ "_updated": "2026-11-30T00:52:25.627055+00:00"
 }

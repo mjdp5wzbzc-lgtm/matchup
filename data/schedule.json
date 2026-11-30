@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:37:57.038400+00:00",
+ "generated": "2026-11-30T00:52:25.477154+00:00",
  "days": [
   {
    "date": "2026-11-29",
@@ -45,11 +45,11 @@
      "start": "2026-11-29T22:00Z",
      "home": "UTAH",
      "away": "PHX",
-     "state": "in",
-     "detail": "3:08 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "77",
-      "away": "73"
+      "home": "112",
+      "away": "105"
      }
     },
     {
@@ -58,10 +58,10 @@
      "home": "DET",
      "away": "ORL",
      "state": "in",
-     "detail": "End of 1st",
+     "detail": "End of 3rd",
      "score": {
-      "home": "18",
-      "away": "29"
+      "home": "75",
+      "away": "81"
      }
     },
     {
@@ -70,10 +70,10 @@
      "home": "NY",
      "away": "ATL",
      "state": "in",
-     "detail": "End of 1st",
+     "detail": "End of 3rd",
      "score": {
-      "home": "22",
-      "away": "37"
+      "home": "75",
+      "away": "103"
      }
     },
     {
@@ -82,10 +82,10 @@
      "home": "TOR",
      "away": "DEN",
      "state": "in",
-     "detail": "1.9 - 1st",
+     "detail": "32.4 - 3rd",
      "score": {
-      "home": "30",
-      "away": "24"
+      "home": "86",
+      "away": "87"
      }
     },
     {
@@ -94,10 +94,10 @@
      "home": "POR",
      "away": "NO",
      "state": "in",
-     "detail": "34.3 - 1st",
+     "detail": "6:49 - 3rd",
      "score": {
-      "home": "23",
-      "away": "20"
+      "home": "58",
+      "away": "70"
      }
     },
     {
