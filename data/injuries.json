@@ -499,16 +499,6 @@
    "date": "2026-11-29T16:43Z"
   },
   {
-   "id": "3032976",
-   "name": "Rudy Gobert",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Foot",
-   "return": "2026-11-29",
-   "comment": "Gobert (foot) is questionable for Sunday's game against the Kings.",
-   "date": "2026-11-29T01:19Z"
-  },
-  {
    "id": "4432816",
    "name": "LaMelo Ball",
    "pos": "G",
@@ -803,6 +793,16 @@
  ],
  "POR": [
   {
+   "id": "4683021",
+   "name": "Deni Avdija",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Leg",
+   "return": "2026-12-01",
+   "comment": "Avdija will not return to Sunday's game against the Pelicans due to a right quad contusion.",
+   "date": "2026-11-30T00:56Z"
+  },
+  {
    "id": "4066211",
    "name": "Robert Williams III",
    "pos": "C",
@@ -1023,5 +1023,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-11-30T00:52:25.627055+00:00"
+ "_updated": "2026-11-30T01:27:39.853028+00:00"
 }
