@@ -727,6 +727,16 @@
  ],
  "NY": [
   {
+   "id": "2528426",
+   "name": "Jordan Clarkson",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Foot",
+   "return": "2026-12-01",
+   "comment": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
+   "date": "2026-12-01T01:40Z"
+  },
+  {
    "id": "6585",
    "name": "Andre Drummond",
    "pos": "C",
@@ -1177,5 +1187,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-01T01:31:52.462373+00:00"
+ "_updated": "2026-12-01T01:54:16.197254+00:00"
 }
