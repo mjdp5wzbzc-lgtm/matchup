@@ -1,6 +1,16 @@
 {
  "ATL": [
   {
+   "id": "4278039",
+   "name": "Nickeil Alexander-Walker",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Illness",
+   "return": "2026-12-01",
+   "comment": "Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.",
+   "date": "2026-12-01T18:09Z"
+  },
+  {
    "id": "3146557",
    "name": "Jock Landale",
    "pos": "C",
@@ -129,16 +139,6 @@
    "date": "2026-11-30T20:39Z"
   },
   {
-   "id": "4871145",
-   "name": "Josh Giddey",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-01",
-   "comment": "Giddey (ankle) is listed as probable for Tuesday's game against New York.",
-   "date": "2026-11-30T20:36Z"
-  },
-  {
    "id": "5095151",
    "name": "Caleb Wilson",
    "pos": "F",
@@ -150,6 +150,16 @@
   }
  ],
  "CLE": [
+  {
+   "id": "4702134",
+   "name": "Norchad Omier",
+   "pos": "C",
+   "status": "Out",
+   "type": "Foot",
+   "return": "2027-01-13",
+   "comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
+   "date": "2026-12-01T19:07Z"
+  },
   {
    "id": "5106268",
    "name": "Nae'Qwan Tomlin",
@@ -411,24 +421,24 @@
  ],
  "HOU": [
   {
-   "id": "2991230",
-   "name": "Fred VanVleet",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Rest",
-   "return": "2026-12-01",
-   "comment": "VanVleet finished Saturday's 131-93 victory over the 76ers with 13 points (5-10 FG, 3-5 3Pt), three rebounds, three assists, one block and one steal over 23 minutes.",
-   "date": "2026-12-01T14:42Z"
-  },
-  {
    "id": "4592857",
    "name": "Isaiah Crawford",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Knee",
-   "return": "2026-12-01",
-   "comment": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
-   "date": "2026-12-01T06:07Z"
+   "return": "2026-12-06",
+   "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+   "date": "2026-12-01T19:05Z"
+  },
+  {
+   "id": "2991230",
+   "name": "Fred VanVleet",
+   "pos": "G",
+   "status": "Out",
+   "type": "Rest",
+   "return": "2026-12-06",
+   "comment": "VanVleet (rest) is out for Tuesday's game against Toronto.",
+   "date": "2026-12-01T19:02Z"
   }
  ],
  "IND": [
@@ -478,11 +488,11 @@
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
    "pos": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Toe",
-   "return": "2026-12-01",
-   "comment": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
-   "date": "2026-12-01T00:03Z"
+   "return": "2026-12-02",
+   "comment": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-01T19:05Z"
   },
   {
    "id": "6580",
@@ -579,6 +589,16 @@
  ],
  "MIA": [
   {
+   "id": "3032977",
+   "name": "Giannis Antetokounmpo",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Lower Leg",
+   "return": "2026-12-01",
+   "comment": "Antetokounmpo (leg) is listed as probable for Tuesday's game against the Hawks.",
+   "date": "2026-12-01T18:10Z"
+  },
+  {
    "id": "4601025",
    "name": "Pelle Larsson",
    "pos": "G",
@@ -587,16 +607,6 @@
    "return": "2026-12-01",
    "comment": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
    "date": "2026-11-30T22:27Z"
-  },
-  {
-   "id": "3032977",
-   "name": "Giannis Antetokounmpo",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Lower Leg",
-   "return": "2026-12-01",
-   "comment": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
-   "date": "2026-11-30T22:21Z"
   }
  ],
  "MIL": [
@@ -727,14 +737,24 @@
  ],
  "NY": [
   {
+   "id": "3062679",
+   "name": "Josh Hart",
+   "pos": "G",
+   "status": "Out",
+   "type": "Calf",
+   "return": "2026-12-02",
+   "comment": "Hart (calf) is out for Tuesday's game against the Bulls.",
+   "date": "2026-12-01T18:42Z"
+  },
+  {
    "id": "2528426",
    "name": "Jordan Clarkson",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Foot",
-   "return": "2026-12-01",
-   "comment": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
-   "date": "2026-12-01T01:40Z"
+   "return": "2026-12-02",
+   "comment": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
+   "date": "2026-12-01T18:24Z"
   },
   {
    "id": "6585",
@@ -745,16 +765,6 @@
    "return": "2026-12-02",
    "comment": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
    "date": "2026-11-30T21:51Z"
-  },
-  {
-   "id": "3062679",
-   "name": "Josh Hart",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Calf",
-   "return": "2026-12-01",
-   "comment": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
-   "date": "2026-11-30T21:49Z"
   }
  ],
  "OKC": [
@@ -1187,5 +1197,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-01T16:59:52.051501+00:00"
+ "_updated": "2026-12-01T20:08:55.686102+00:00"
 }
