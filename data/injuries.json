@@ -665,16 +665,6 @@
  ],
  "NO": [
   {
-   "id": "4683634",
-   "name": "Bennedict Mathurin",
-   "pos": "G",
-   "status": "Out",
-   "type": "Foot",
-   "return": "2026-11-30",
-   "comment": "Mathurin (foot) is probable for Monday's game against the Kings.",
-   "date": "2026-11-30T20:26Z"
-  },
-  {
    "id": "4277813",
    "name": "Herbert Jones",
    "pos": "F",
@@ -1187,5 +1177,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-01T01:54:16.197254+00:00"
+ "_updated": "2026-12-01T03:49:13.047081+00:00"
 }
