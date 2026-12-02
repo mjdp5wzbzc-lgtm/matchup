@@ -815,6 +815,16 @@
  ],
  "POR": [
   {
+   "id": "4706557",
+   "name": "Chris Youngblood",
+   "pos": "G",
+   "status": "Out",
+   "type": "Heel",
+   "return": "2026-12-03",
+   "comment": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves.",
+   "date": "2026-12-02T02:18Z"
+  },
+  {
    "id": "4066211",
    "name": "Robert Williams III",
    "pos": "C",
@@ -823,16 +833,6 @@
    "return": "2026-12-03",
    "comment": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
    "date": "2026-12-01T21:03Z"
-  },
-  {
-   "id": "4706557",
-   "name": "Chris Youngblood",
-   "pos": "G",
-   "status": "Out",
-   "type": "Heel",
-   "return": "2026-12-01",
-   "comment": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
-   "date": "2026-12-01T00:28Z"
   },
   {
    "id": "5217746",
@@ -853,16 +853,6 @@
    "return": "2026-12-03",
    "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
    "date": "2026-12-01T00:21Z"
-  },
-  {
-   "id": "4683021",
-   "name": "Deni Avdija",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Quadriceps",
-   "return": "2026-12-01",
-   "comment": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
-   "date": "2026-12-01T00:19Z"
   },
   {
    "id": "4578893",
@@ -1045,5 +1035,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-02T02:18:09.264737+00:00"
+ "_updated": "2026-12-02T03:14:10.556196+00:00"
 }
