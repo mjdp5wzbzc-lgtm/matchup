@@ -100,11 +100,11 @@
    "id": "5044385",
    "name": "Leonard Miller",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Hamstring",
    "return": "2026-12-03",
    "comment": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
-   "date": "2026-12-01T23:18Z"
+   "date": "2026-12-02T14:57Z"
   },
   {
    "id": "2595516",
@@ -132,11 +132,11 @@
    "id": "3992",
    "name": "James Harden",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2026-12-03",
    "comment": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
-   "date": "2026-12-01T23:12Z"
+   "date": "2026-12-02T14:55Z"
   },
   {
    "id": "4702134",
@@ -359,27 +359,37 @@
  ],
  "HOU": [
   {
-   "id": "4592857",
-   "name": "Isaiah Crawford",
-   "pos": "F",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-06",
-   "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-   "date": "2026-12-01T19:05Z"
-  },
-  {
    "id": "2991230",
    "name": "Fred VanVleet",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Rest",
    "return": "2026-12-06",
    "comment": "VanVleet (rest) is out for Tuesday's game against Toronto.",
-   "date": "2026-12-01T19:02Z"
+   "date": "2026-12-02T14:57Z"
+  },
+  {
+   "id": "4592857",
+   "name": "Isaiah Crawford",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-06",
+   "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+   "date": "2026-12-02T14:57Z"
   }
  ],
  "IND": [
+  {
+   "id": "5157066",
+   "name": "Johnny Furphy",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-13",
+   "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
+   "date": "2026-12-02T15:24Z"
+  },
   {
    "id": "4396993",
    "name": "Tyrese Haliburton",
@@ -389,16 +399,6 @@
    "return": "2026-12-02",
    "comment": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
    "date": "2026-12-02T03:33Z"
-  },
-  {
-   "id": "5157066",
-   "name": "Johnny Furphy",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-13",
-   "comment": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
-   "date": "2026-11-28T22:22Z"
   },
   {
    "id": "4433076",
@@ -416,11 +416,11 @@
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Toe",
    "return": "2026-12-02",
    "comment": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-01T19:05Z"
+   "date": "2026-12-02T14:57Z"
   },
   {
    "id": "6580",
@@ -460,11 +460,11 @@
    "id": "4600663",
    "name": "Zach Edey",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-02",
    "comment": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
-   "date": "2026-11-30T22:24Z"
+   "date": "2026-12-02T14:55Z"
   },
   {
    "id": "4431785",
@@ -519,14 +519,14 @@
  ],
  "MIL": [
   {
-   "id": "5214640",
-   "name": "Kasparas Jakucionis",
+   "id": "4397114",
+   "name": "Cormac Ryan",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
-   "return": "2026-12-06",
-   "comment": "Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.",
-   "date": "2026-12-02T00:00Z"
+   "return": "2026-12-02",
+   "comment": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
+   "date": "2026-12-02T16:01Z"
   },
   {
    "id": "4432848",
@@ -556,9 +556,9 @@
    "pos": "G",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-02",
-   "comment": "Ball (ankle) is out for Tuesday's game against Portland.",
-   "date": "2026-11-30T22:49Z"
+   "return": "2026-12-06",
+   "comment": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
+   "date": "2026-12-02T15:51Z"
   },
   {
    "id": "4432247",
@@ -592,6 +592,16 @@
   }
  ],
  "NO": [
+  {
+   "id": "4712862",
+   "name": "Malik Dia",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Hip",
+   "return": "2026-12-02",
+   "comment": "Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.",
+   "date": "2026-12-02T15:47Z"
+  },
   {
    "id": "5061589",
    "name": "Yves Missi",
@@ -658,21 +668,21 @@
    "id": "3062679",
    "name": "Josh Hart",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Calf",
    "return": "2026-12-02",
    "comment": "Hart (calf) is out for Tuesday's game against the Bulls.",
-   "date": "2026-12-01T18:42Z"
+   "date": "2026-12-02T14:56Z"
   },
   {
    "id": "2528426",
    "name": "Jordan Clarkson",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Foot",
    "return": "2026-12-02",
    "comment": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
-   "date": "2026-12-01T18:24Z"
+   "date": "2026-12-02T14:56Z"
   },
   {
    "id": "6585",
@@ -825,6 +835,26 @@
  ],
  "POR": [
   {
+   "id": "4066211",
+   "name": "Robert Williams III",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Illness",
+   "return": "2026-12-03",
+   "comment": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
+   "date": "2026-12-02T14:58Z"
+  },
+  {
+   "id": "5217746",
+   "name": "Yang Hansen",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-03",
+   "comment": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
+   "date": "2026-12-02T14:58Z"
+  },
+  {
    "id": "4706557",
    "name": "Chris Youngblood",
    "pos": "G",
@@ -833,26 +863,6 @@
    "return": "2026-12-03",
    "comment": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves.",
    "date": "2026-12-02T02:18Z"
-  },
-  {
-   "id": "4066211",
-   "name": "Robert Williams III",
-   "pos": "C",
-   "status": "Out",
-   "type": "Illness",
-   "return": "2026-12-03",
-   "comment": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
-   "date": "2026-12-01T21:03Z"
-  },
-  {
-   "id": "5217746",
-   "name": "Yang Hansen",
-   "pos": "C",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-03",
-   "comment": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
-   "date": "2026-12-01T00:23Z"
   },
   {
    "id": "6606",
@@ -973,24 +983,24 @@
  ],
  "UTAH": [
   {
-   "id": "4432811",
-   "name": "Josh Green",
-   "pos": "G",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-03",
-   "comment": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
-   "date": "2026-12-02T03:43Z"
-  },
-  {
    "id": "3133602",
    "name": "Svi Mykhailiuk",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Calf",
    "return": "2026-12-03",
    "comment": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
-   "date": "2026-12-01T01:11Z"
+   "date": "2026-12-02T14:59Z"
+  },
+  {
+   "id": "4432811",
+   "name": "Josh Green",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-03",
+   "comment": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
+   "date": "2026-12-02T14:57Z"
   },
   {
    "id": "4066336",
@@ -1055,5 +1065,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-02T14:19:38.441938+00:00"
+ "_updated": "2026-12-02T17:09:32.798896+00:00"
 }
