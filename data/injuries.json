@@ -103,8 +103,8 @@
    "status": "Day-To-Day",
    "type": "Hamstring",
    "return": "2026-12-03",
-   "comment": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
-   "date": "2026-12-02T14:57Z"
+   "comment": "Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
+   "date": "2026-12-02T20:21Z"
   },
   {
    "id": "2595516",
@@ -112,9 +112,9 @@
    "pos": "G",
    "status": "Out",
    "type": "Hamstring",
-   "return": "2026-12-03",
-   "comment": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
-   "date": "2026-11-30T20:39Z"
+   "return": "2026-12-10",
+   "comment": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.",
+   "date": "2026-12-02T20:19Z"
   },
   {
    "id": "5095151",
@@ -255,6 +255,16 @@
  ],
  "DET": [
   {
+   "id": "4433621",
+   "name": "Jalen Duren",
+   "pos": "C",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-13",
+   "comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
+   "date": "2026-12-02T20:03Z"
+  },
+  {
    "id": "4432166",
    "name": "Cade Cunningham",
    "pos": "G",
@@ -263,16 +273,6 @@
    "return": "2026-12-05",
    "comment": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
    "date": "2026-12-02T18:05Z"
-  },
-  {
-   "id": "4433621",
-   "name": "Jalen Duren",
-   "pos": "C",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-13",
-   "comment": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
-   "date": "2026-12-01T23:53Z"
   },
   {
    "id": "4278562",
@@ -426,11 +426,31 @@
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
    "pos": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Toe",
+   "return": "2026-12-06",
+   "comment": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
+   "date": "2026-12-02T21:23Z"
+  },
+  {
+   "id": "4066648",
+   "name": "Rui Hachimura",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Hamstring",
    "return": "2026-12-02",
-   "comment": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-02T14:57Z"
+   "comment": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",
+   "date": "2026-12-02T21:20Z"
+  },
+  {
+   "id": "3913176",
+   "name": "Brandon Ingram",
+   "pos": "F",
+   "status": "Out",
+   "type": "Achilles",
+   "return": "2026-12-06",
+   "comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+   "date": "2026-12-02T21:18Z"
   },
   {
    "id": "6580",
@@ -549,6 +569,16 @@
  ],
  "MIN": [
   {
+   "id": "3032976",
+   "name": "Rudy Gobert",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Foot",
+   "return": "2026-12-02",
+   "comment": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "date": "2026-12-02T21:04Z"
+  },
+  {
    "id": "4432816",
    "name": "LaMelo Ball",
    "pos": "G",
@@ -663,6 +693,16 @@
  ],
  "NY": [
   {
+   "id": "3062679",
+   "name": "Josh Hart",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Calf",
+   "return": "2026-12-02",
+   "comment": "Hart (calf) is listed as probable for Wednesday's game versus Milwaukee.",
+   "date": "2026-12-02T22:34Z"
+  },
+  {
    "id": "2528426",
    "name": "Jordan Clarkson",
    "pos": "G",
@@ -681,16 +721,6 @@
    "return": "2026-12-06",
    "comment": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
    "date": "2026-12-02T18:56Z"
-  },
-  {
-   "id": "3062679",
-   "name": "Josh Hart",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Calf",
-   "return": "2026-12-02",
-   "comment": "Hart (calf) is listed as questionable for Wednesday's game against the Bucks.",
-   "date": "2026-12-02T18:55Z"
   }
  ],
  "OKC": [
@@ -789,6 +819,16 @@
  ],
  "PHI": [
   {
+   "id": "1966",
+   "name": "LeBron James",
+   "pos": "F",
+   "status": "Out",
+   "type": "Back",
+   "return": "2026-12-04",
+   "comment": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2026-12-02T22:16Z"
+  },
+  {
    "id": "4870562",
    "name": "Dominick Barlow",
    "pos": "F",
@@ -829,16 +869,6 @@
    "date": "2026-12-02T18:07Z"
   },
   {
-   "id": "1966",
-   "name": "LeBron James",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Back",
-   "return": "2026-12-02",
-   "comment": "James (back) is doubtful for Wednesday's game against Denver.",
-   "date": "2026-12-02T18:05Z"
-  },
-  {
    "id": "4871141",
    "name": "Ariel Hukporti",
    "pos": "C",
@@ -850,6 +880,16 @@
   }
  ],
  "PHX": [
+  {
+   "id": "4437244",
+   "name": "Jalen Green",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Illness",
+   "return": "2026-12-02",
+   "comment": "Green (illness) is listed as questionable for Wednesday's game against Sacramento.",
+   "date": "2026-12-02T20:23Z"
+  },
   {
    "id": "4701232",
    "name": "Mark Williams",
@@ -1083,6 +1123,16 @@
  ],
  "WSH": [
   {
+   "id": "4997537",
+   "name": "Tristan Vukcevic",
+   "pos": "F",
+   "status": "Out",
+   "type": "Hip",
+   "return": "2026-12-14",
+   "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
+   "date": "2026-12-02T20:48Z"
+  },
+  {
    "id": "5105841",
    "name": "Felix Okpara",
    "pos": "F",
@@ -1091,16 +1141,6 @@
    "return": "2026-12-12",
    "comment": "Okpara (illness) is available for Friday's game against Toronto.",
    "date": "2026-11-29T22:24Z"
-  },
-  {
-   "id": "4997537",
-   "name": "Tristan Vukcevic",
-   "pos": "F",
-   "status": "Out",
-   "type": "Hip",
-   "return": "2026-12-03",
-   "comment": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston.",
-   "date": "2026-11-23T22:10Z"
   },
   {
    "id": "4432907",
@@ -1123,5 +1163,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-02T20:02:29.338327+00:00"
+ "_updated": "2026-12-02T22:41:03.303241+00:00"
 }
