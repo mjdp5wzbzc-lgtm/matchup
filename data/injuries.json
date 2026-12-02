@@ -381,6 +381,16 @@
  ],
  "IND": [
   {
+   "id": "4396993",
+   "name": "Tyrese Haliburton",
+   "pos": "G",
+   "status": "Out",
+   "type": "Rest",
+   "return": "2026-12-02",
+   "comment": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
+   "date": "2026-12-02T03:33Z"
+  },
+  {
    "id": "5157066",
    "name": "Johnny Furphy",
    "pos": "G",
@@ -963,6 +973,16 @@
  ],
  "UTAH": [
   {
+   "id": "4432811",
+   "name": "Josh Green",
+   "pos": "G",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-03",
+   "comment": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
+   "date": "2026-12-02T03:43Z"
+  },
+  {
    "id": "3133602",
    "name": "Svi Mykhailiuk",
    "pos": "G",
@@ -1035,5 +1055,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-02T03:14:10.556196+00:00"
+ "_updated": "2026-12-02T05:13:59.894280+00:00"
 }
