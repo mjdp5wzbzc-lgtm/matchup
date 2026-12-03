@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:31:25.803093+00:00",
+ "generated": "2026-12-03T03:28:47.209437+00:00",
  "days": [
   {
    "date": "2026-12-02",
@@ -9,11 +9,11 @@
      "start": "2026-12-03T00:00Z",
      "home": "DET",
      "away": "MEM",
-     "state": "in",
-     "detail": "1:00 - 4th",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "93",
-      "away": "87"
+      "home": "97",
+      "away": "89"
      }
     },
     {
@@ -33,11 +33,11 @@
      "start": "2026-12-03T00:30Z",
      "home": "BOS",
      "away": "CHA",
-     "state": "in",
-     "detail": "8:47 - 4th",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "85",
-      "away": "80"
+      "home": "105",
+      "away": "99"
      }
     },
     {
@@ -46,10 +46,10 @@
      "home": "DAL",
      "away": "ORL",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "1:56 - 4th",
      "score": {
-      "home": "56",
-      "away": "49"
+      "home": "93",
+      "away": "98"
      }
     },
     {
@@ -57,11 +57,11 @@
      "start": "2026-12-03T01:00Z",
      "home": "MIL",
      "away": "NY",
-     "state": "in",
-     "detail": "7:07 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "69",
-      "away": "64"
+      "home": "114",
+      "away": "103"
      }
     },
     {
@@ -70,10 +70,10 @@
      "home": "NO",
      "away": "LAL",
      "state": "in",
-     "detail": "8:14 - 3rd",
+     "detail": "11.5 - 4th",
      "score": {
-      "home": "76",
-      "away": "69"
+      "home": "123",
+      "away": "128"
      }
     },
     {
@@ -82,10 +82,10 @@
      "home": "OKC",
      "away": "BKN",
      "state": "in",
-     "detail": "8:04 - 3rd",
+     "detail": "1:21 - 4th",
      "score": {
-      "home": "59",
-      "away": "69"
+      "home": "105",
+      "away": "115"
      }
     },
     {
@@ -93,11 +93,11 @@
      "start": "2026-12-03T01:00Z",
      "home": "ATL",
      "away": "IND",
-     "state": "in",
-     "detail": "8:31 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "69",
-      "away": "81"
+      "home": "119",
+      "away": "127"
      }
     },
     {
@@ -106,10 +106,10 @@
      "home": "SA",
      "away": "TOR",
      "state": "in",
-     "detail": "10:04 - 3rd",
+     "detail": "1:58 - 4th",
      "score": {
-      "home": "56",
-      "away": "57"
+      "home": "111",
+      "away": "106"
      }
     },
     {
@@ -118,10 +118,10 @@
      "home": "PHX",
      "away": "SAC",
      "state": "in",
-     "detail": "2:13 - 1st",
+     "detail": "10:08 - 3rd",
      "score": {
-      "home": "19",
-      "away": "18"
+      "home": "68",
+      "away": "51"
      }
     },
     {
