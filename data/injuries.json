@@ -341,6 +341,16 @@
  ],
  "IND": [
   {
+   "id": "2530530",
+   "name": "T.J. McConnell",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Hamstring",
+   "return": "2026-12-07",
+   "comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
+   "date": "2026-12-03T05:38Z"
+  },
+  {
    "id": "4592829",
    "name": "Quenton Jackson",
    "pos": "G",
@@ -359,16 +369,6 @@
    "return": "2026-12-07",
    "comment": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
    "date": "2026-12-02T18:24Z"
-  },
-  {
-   "id": "2530530",
-   "name": "T.J. McConnell",
-   "pos": "G",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-07",
-   "comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-   "date": "2026-12-02T18:23Z"
   },
   {
    "id": "5157066",
@@ -392,6 +392,16 @@
   }
  ],
  "LAC": [
+  {
+   "id": "4396907",
+   "name": "Darius Garland",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Groin",
+   "return": "2026-12-02",
+   "comment": "Garland closed Tuesday's 104-94 victory over the Suns with 28 points (11-21 FG, 5-8 3Pt, 1-1 FT), two rebounds, seven assists and one steal in 33 minutes.",
+   "date": "2026-12-03T05:44Z"
+  },
   {
    "id": "4066648",
    "name": "Rui Hachimura",
@@ -593,6 +603,16 @@
  ],
  "NO": [
   {
+   "id": "4437244",
+   "name": "Jalen Green",
+   "pos": "G",
+   "status": "Out",
+   "type": "Illness",
+   "return": "2026-12-06",
+   "comment": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
+   "date": "2026-12-03T05:13Z"
+  },
+  {
    "id": "4683634",
    "name": "Bennedict Mathurin",
    "pos": "G",
@@ -631,16 +651,6 @@
    "return": "2026-12-02",
    "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "date": "2026-11-25T16:11Z"
-  },
-  {
-   "id": "3907497",
-   "name": "Dejounte Murray",
-   "pos": "G",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-07",
-   "comment": "Murray (ankle) is out for Friday's game against Memphis.",
-   "date": "2026-11-13T20:19Z"
   }
  ],
  "NY": [
@@ -781,24 +791,34 @@
  ],
  "PHI": [
   {
-   "id": "1966",
-   "name": "LeBron James",
-   "pos": "F",
-   "status": "Out",
-   "type": "Back",
+   "id": "3059318",
+   "name": "Joel Embiid",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Foot",
    "return": "2026-12-04",
-   "comment": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
-   "date": "2026-12-02T22:16Z"
+   "comment": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
+   "date": "2026-12-03T05:37Z"
   },
   {
    "id": "4870562",
    "name": "Dominick Barlow",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-04",
    "comment": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-   "date": "2026-12-02T18:13Z"
+   "date": "2026-12-03T05:37Z"
+  },
+  {
+   "id": "1966",
+   "name": "LeBron James",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Back",
+   "return": "2026-12-04",
+   "comment": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2026-12-03T05:36Z"
   },
   {
    "id": "3912848",
@@ -821,16 +841,6 @@
    "date": "2026-12-02T18:09Z"
   },
   {
-   "id": "3059318",
-   "name": "Joel Embiid",
-   "pos": "C",
-   "status": "Out",
-   "type": "Foot",
-   "return": "2026-12-04",
-   "comment": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-   "date": "2026-12-02T18:07Z"
-  },
-  {
    "id": "4871141",
    "name": "Ariel Hukporti",
    "pos": "C",
@@ -843,14 +853,14 @@
  ],
  "PHX": [
   {
-   "id": "4437244",
-   "name": "Jalen Green",
+   "id": "3907497",
+   "name": "Dejounte Murray",
    "pos": "G",
    "status": "Out",
-   "type": "Illness",
-   "return": "2026-12-06",
-   "comment": "Green (illness) is out for Wednesday's game against the Kings, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-03T00:25Z"
+   "type": "Ankle",
+   "return": "2026-12-07",
+   "comment": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
+   "date": "2026-12-03T05:32Z"
   },
   {
    "id": "4701232",
@@ -1125,5 +1135,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-03T05:19:51.335492+00:00"
+ "_updated": "2026-12-03T05:52:32.065639+00:00"
 }
