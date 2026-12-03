@@ -87,16 +87,6 @@
  ],
  "CHI": [
   {
-   "id": "5044385",
-   "name": "Leonard Miller",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Hamstring",
-   "return": "2026-12-03",
-   "comment": "Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
-   "date": "2026-12-02T20:21Z"
-  },
-  {
    "id": "2595516",
    "name": "Norman Powell",
    "pos": "G",
@@ -1125,5 +1115,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-03T17:10:31.980362+00:00"
+ "_updated": "2026-12-03T20:04:10.720548+00:00"
 }
