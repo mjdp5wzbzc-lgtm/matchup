@@ -109,16 +109,6 @@
  ],
  "CLE": [
   {
-   "id": "3992",
-   "name": "James Harden",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-03",
-   "comment": "Harden (illness) is questionable for Thursday's game against Chicago.",
-   "date": "2026-12-02T23:04Z"
-  },
-  {
    "id": "4702134",
    "name": "Norchad Omier",
    "pos": "C",
@@ -157,8 +147,8 @@
    "status": "Day-To-Day",
    "type": "Leg",
    "return": "2026-12-04",
-   "comment": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
-   "date": "2026-12-03T05:53Z"
+   "comment": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
+   "date": "2026-12-03T22:51Z"
   },
   {
    "id": "3138160",
@@ -167,8 +157,8 @@
    "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-04",
-   "comment": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
-   "date": "2026-12-03T05:53Z"
+   "comment": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
+   "date": "2026-12-03T22:50Z"
   },
   {
    "id": "5106040",
@@ -177,8 +167,8 @@
    "status": "Out",
    "type": "Groin",
    "return": "2026-12-04",
-   "comment": "Lawal (groin) won't play Wednesday versus the Magic.",
-   "date": "2026-12-01T23:31Z"
+   "comment": "Lawal (groin) is questionable for Friday's game against San Antonio.",
+   "date": "2026-12-03T22:48Z"
   },
   {
    "id": "5148538",
@@ -899,14 +889,14 @@
  ],
  "SA": [
   {
-   "id": "4845367",
-   "name": "Stephon Castle",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Hip",
-   "return": "2026-12-04",
-   "comment": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
-   "date": "2026-12-03T05:54Z"
+   "id": "5101845",
+   "name": "Jayden Quaintance",
+   "pos": "F",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-13",
+   "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+   "date": "2026-12-03T23:20Z"
   },
   {
    "id": "6440",
@@ -914,19 +904,9 @@
    "pos": "F",
    "status": "Out",
    "type": "Calf",
-   "return": "2026-12-04",
-   "comment": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
-   "date": "2026-11-29T19:26Z"
-  },
-  {
-   "id": "5101845",
-   "name": "Jayden Quaintance",
-   "pos": "F",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-04",
-   "comment": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
-   "date": "2026-10-05T21:43Z"
+   "return": "2026-12-13",
+   "comment": "Harris (calf) is out for Friday's game against the Mavericks.",
+   "date": "2026-12-03T23:19Z"
   }
  ],
  "TOR": [
@@ -1075,5 +1055,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-03T22:51:02.426209+00:00"
+ "_updated": "2026-12-04T00:57:08.998603+00:00"
 }
