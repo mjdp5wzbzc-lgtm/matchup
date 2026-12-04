@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:26:16.654439+00:00",
+ "generated": "2026-12-04T03:00:07.657478+00:00",
  "days": [
   {
    "date": "2026-12-03",
@@ -10,10 +10,10 @@
      "home": "MIA",
      "away": "WSH",
      "state": "in",
-     "detail": "11:41 - 4th",
+     "detail": "36.6 - 4th",
      "score": {
-      "home": "85",
-      "away": "88"
+      "home": "119",
+      "away": "112"
      }
     },
     {
@@ -22,10 +22,10 @@
      "home": "CHI",
      "away": "CLE",
      "state": "in",
-     "detail": "9:36 - 3rd",
+     "detail": "10:13 - 4th",
      "score": {
-      "home": "56",
-      "away": "67"
+      "home": "83",
+      "away": "90"
      }
     },
     {
