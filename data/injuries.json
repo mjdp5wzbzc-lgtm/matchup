@@ -988,11 +988,11 @@
    "id": "4432811",
    "name": "Josh Green",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-06",
    "comment": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
-   "date": "2026-12-03T01:12Z"
+   "date": "2026-12-04T05:50Z"
   },
   {
    "id": "3133602",
@@ -1067,5 +1067,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-04T04:26:22.451731+00:00"
+ "_updated": "2026-12-04T07:33:52.237112+00:00"
 }
