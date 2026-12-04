@@ -497,6 +497,18 @@
    "date": "2026-11-07T17:24Z"
   }
  ],
+ "MIA": [
+  {
+   "id": "4601025",
+   "name": "Pelle Larsson",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-07",
+   "comment": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",
+   "date": "2026-12-04T02:15Z"
+  }
+ ],
  "MIL": [
   {
    "id": "5214640",
@@ -1055,5 +1067,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-04T00:57:08.998603+00:00"
+ "_updated": "2026-12-04T02:26:16.933044+00:00"
 }
