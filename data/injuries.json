@@ -637,6 +637,16 @@
  ],
  "NY": [
   {
+   "id": "6585",
+   "name": "Andre Drummond",
+   "pos": "C",
+   "status": "Out",
+   "type": "Concussion",
+   "return": "2026-12-06",
+   "comment": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
+   "date": "2026-12-04T15:10Z"
+  },
+  {
    "id": "3136195",
    "name": "Karl-Anthony Towns",
    "pos": "C",
@@ -655,16 +665,6 @@
    "return": "2026-12-06",
    "comment": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
    "date": "2026-12-03T05:42Z"
-  },
-  {
-   "id": "6585",
-   "name": "Andre Drummond",
-   "pos": "C",
-   "status": "Out",
-   "type": "Concussion",
-   "return": "2026-12-06",
-   "comment": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
-   "date": "2026-12-02T18:56Z"
   }
  ],
  "OKC": [
@@ -901,6 +901,16 @@
  ],
  "SA": [
   {
+   "id": "6440",
+   "name": "Tobias Harris",
+   "pos": "F",
+   "status": "Out",
+   "type": "Calf",
+   "return": "2026-12-13",
+   "comment": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+   "date": "2026-12-04T15:06Z"
+  },
+  {
    "id": "5101845",
    "name": "Jayden Quaintance",
    "pos": "F",
@@ -909,16 +919,6 @@
    "return": "2026-12-13",
    "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
    "date": "2026-12-03T23:20Z"
-  },
-  {
-   "id": "6440",
-   "name": "Tobias Harris",
-   "pos": "F",
-   "status": "Out",
-   "type": "Calf",
-   "return": "2026-12-13",
-   "comment": "Harris (calf) is out for Friday's game against the Mavericks.",
-   "date": "2026-12-03T23:19Z"
   }
  ],
  "TOR": [
@@ -1067,5 +1067,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-04T13:29:50.793876+00:00"
+ "_updated": "2026-12-04T16:12:43.478292+00:00"
 }
