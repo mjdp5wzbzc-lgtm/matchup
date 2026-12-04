@@ -282,7 +282,7 @@
    "pos": "G",
    "status": "Out",
    "type": "Knee",
-   "return": "2026-12-07",
+   "return": "2026-12-30",
    "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
    "date": "2026-10-16T16:14Z"
   },
@@ -324,11 +324,11 @@
    "id": "4592829",
    "name": "Quenton Jackson",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Foot",
-   "return": "2026-12-07",
-   "comment": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
-   "date": "2026-12-03T15:09Z"
+   "return": "2027-02-26",
+   "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+   "date": "2026-12-04T18:42Z"
   },
   {
    "id": "2530530",
@@ -736,9 +736,9 @@
    "pos": "F",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-06",
-   "comment": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
-   "date": "2026-11-29T18:55Z"
+   "return": "2026-12-14",
+   "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+   "date": "2026-12-04T17:10Z"
   },
   {
    "id": "5107251",
@@ -1067,5 +1067,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-04T16:12:43.478292+00:00"
+ "_updated": "2026-12-04T19:16:42.341707+00:00"
 }
