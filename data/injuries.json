@@ -4,11 +4,11 @@
    "id": "4397020",
    "name": "Luguentz Dort",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Shoulder",
    "return": "2026-12-12",
    "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-   "date": "2026-12-05T01:32Z"
+   "date": "2026-12-05T07:00Z"
   },
   {
    "id": "4873201",
@@ -1055,5 +1055,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-05T03:20:46.152655+00:00"
+ "_updated": "2026-12-05T11:52:47.587867+00:00"
 }

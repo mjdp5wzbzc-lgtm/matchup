@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-05T03:20:46.043937+00:00",
+ "generated": "2026-12-05T11:52:47.461172+00:00",
  "days": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "games": [
     {
-     "id": "401909450",
-     "start": "2026-12-05T00:00Z",
-     "home": "ATL",
-     "away": "PHI",
-     "state": "post",
-     "detail": "Final",
+     "id": "401909452",
+     "start": "2026-12-06T00:30Z",
+     "home": "DET",
+     "away": "BOS",
+     "state": "pre",
+     "detail": "12/5 - 7:30 PM EST",
      "score": {
-      "home": "107",
-      "away": "98"
+      "home": "0",
+      "away": "0"
      }
     },
     {
-     "id": "401909451",
-     "start": "2026-12-05T02:30Z",
-     "home": "DAL",
-     "away": "SA",
-     "state": "in",
-     "detail": "10:30 - 2nd",
+     "id": "401909453",
+     "start": "2026-12-06T03:00Z",
+     "home": "POR",
+     "away": "MEM",
+     "state": "pre",
+     "detail": "12/5 - 10:00 PM EST",
      "score": {
-      "home": "34",
-      "away": "36"
+      "home": "0",
+      "away": "0"
      }
     }
    ]
