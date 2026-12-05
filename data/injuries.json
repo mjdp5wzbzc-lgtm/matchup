@@ -6,7 +6,7 @@
    "pos": "G",
    "status": "Day-To-Day",
    "type": "Shoulder",
-   "return": "2026-12-12",
+   "return": "2026-12-08",
    "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
    "date": "2026-12-05T07:00Z"
   },
@@ -36,7 +36,7 @@
    "pos": "F",
    "status": "Out",
    "type": "Foot",
-   "return": "2026-12-12",
+   "return": "2026-12-19",
    "comment": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
    "date": "2026-11-13T00:06Z"
   },
@@ -103,8 +103,8 @@
    "status": "Out",
    "type": "Hamstring",
    "return": "2026-12-10",
-   "comment": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.",
-   "date": "2026-12-02T20:19Z"
+   "comment": "Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Monday's game against the Nets, K.C. Johnson of Chicago Sports Network reports.",
+   "date": "2026-12-05T18:26Z"
   },
   {
    "id": "5095151",
@@ -215,16 +215,6 @@
  ],
  "DET": [
   {
-   "id": "5258459",
-   "name": "Ebuka Okorie",
-   "pos": "G",
-   "status": "Out",
-   "type": "Oblique",
-   "return": "2026-12-05",
-   "comment": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
-   "date": "2026-12-04T22:19Z"
-  },
-  {
    "id": "4432166",
    "name": "Cade Cunningham",
    "pos": "G",
@@ -327,16 +317,6 @@
    "return": "2026-12-07",
    "comment": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
    "date": "2026-12-02T18:24Z"
-  },
-  {
-   "id": "5157066",
-   "name": "Johnny Furphy",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-13",
-   "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
-   "date": "2026-12-02T15:24Z"
   },
   {
    "id": "4433076",
@@ -483,8 +463,8 @@
    "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-07",
-   "comment": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",
-   "date": "2026-12-04T02:15Z"
+   "comment": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",
+   "date": "2026-12-05T17:41Z"
   }
  ],
  "MIL": [
@@ -573,6 +553,16 @@
  ],
  "NO": [
   {
+   "id": "4437244",
+   "name": "Jalen Green",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Illness",
+   "return": "2026-12-07",
+   "comment": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports.",
+   "date": "2026-12-05T19:31Z"
+  },
+  {
    "id": "4277813",
    "name": "Herbert Jones",
    "pos": "F",
@@ -593,36 +583,26 @@
    "date": "2026-12-03T05:51Z"
   },
   {
-   "id": "4437244",
-   "name": "Jalen Green",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-07",
-   "comment": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
-   "date": "2026-12-03T05:51Z"
-  },
-  {
    "id": "4683742",
    "name": "Julian Reese",
    "pos": "F",
    "status": "Day-To-Day",
    "type": "Knee",
-   "return": "2026-12-04",
+   "return": "2026-12-06",
    "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "date": "2026-11-25T16:11Z"
   }
  ],
  "NY": [
   {
-   "id": "6585",
-   "name": "Andre Drummond",
-   "pos": "C",
-   "status": "Out",
-   "type": "Concussion",
+   "id": "2528426",
+   "name": "Jordan Clarkson",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Foot",
    "return": "2026-12-06",
-   "comment": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
-   "date": "2026-12-04T15:10Z"
+   "comment": "Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports.",
+   "date": "2026-12-05T18:38Z"
   },
   {
    "id": "3136195",
@@ -631,18 +611,28 @@
    "status": "Day-To-Day",
    "type": "Achilles",
    "return": "2026-12-06",
-   "comment": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
-   "date": "2026-12-03T05:52Z"
+   "comment": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports.",
+   "date": "2026-12-05T18:36Z"
   },
   {
-   "id": "2528426",
-   "name": "Jordan Clarkson",
+   "id": "6585",
+   "name": "Andre Drummond",
+   "pos": "C",
+   "status": "Out",
+   "type": "Concussion",
+   "return": "2026-12-06",
+   "comment": "Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports.",
+   "date": "2026-12-05T18:36Z"
+  },
+  {
+   "id": "4683730",
+   "name": "Jaden Akins",
    "pos": "G",
    "status": "Day-To-Day",
-   "type": "Foot",
+   "type": "Ankle",
    "return": "2026-12-06",
-   "comment": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
-   "date": "2026-12-03T05:42Z"
+   "comment": "",
+   "date": "2026-12-05T16:09Z"
   }
  ],
  "OKC": [
@@ -709,6 +699,36 @@
  ],
  "ORL": [
   {
+   "id": "5107251",
+   "name": "Izaiyah Nelson",
+   "pos": "F",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-14",
+   "comment": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
+   "date": "2026-12-05T17:16Z"
+  },
+  {
+   "id": "5214637",
+   "name": "Noah Penda",
+   "pos": "F",
+   "status": "Out",
+   "type": "Hamstring",
+   "return": "2026-12-14",
+   "comment": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
+   "date": "2026-12-05T17:15Z"
+  },
+  {
+   "id": "4065654",
+   "name": "Jonathan Isaac",
+   "pos": "F",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-14",
+   "comment": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
+   "date": "2026-12-05T17:14Z"
+  },
+  {
    "id": "4432573",
    "name": "Paolo Banchero",
    "pos": "F",
@@ -717,36 +737,6 @@
    "return": "2026-12-14",
    "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
    "date": "2026-12-04T17:10Z"
-  },
-  {
-   "id": "5107251",
-   "name": "Izaiyah Nelson",
-   "pos": "F",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-06",
-   "comment": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
-   "date": "2026-11-29T18:13Z"
-  },
-  {
-   "id": "4065654",
-   "name": "Jonathan Isaac",
-   "pos": "F",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-06",
-   "comment": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
-   "date": "2026-11-29T18:01Z"
-  },
-  {
-   "id": "5214637",
-   "name": "Noah Penda",
-   "pos": "F",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-06",
-   "comment": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
-   "date": "2026-11-29T18:00Z"
   }
  ],
  "PHI": [
@@ -756,7 +746,7 @@
    "pos": "F",
    "status": "Out",
    "type": "Hamstring",
-   "return": "2026-12-08",
+   "return": "2026-12-12",
    "comment": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
    "date": "2026-12-03T22:07Z"
   },
@@ -766,7 +756,7 @@
    "pos": "G",
    "status": "Out",
    "type": "Hamstring",
-   "return": "2026-12-08",
+   "return": "2026-12-12",
    "comment": "Brown (hamstring) is out for Friday's game against Atlanta.",
    "date": "2026-12-03T22:04Z"
   },
@@ -894,7 +884,7 @@
    "pos": "F",
    "status": "Out",
    "type": "Calf",
-   "return": "2026-12-13",
+   "return": "2026-12-08",
    "comment": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
    "date": "2026-12-04T15:06Z"
   },
@@ -911,6 +901,16 @@
  ],
  "TOR": [
   {
+   "id": "4395625",
+   "name": "RJ Barrett",
+   "pos": "F",
+   "status": "Out",
+   "type": "Hamstring",
+   "return": "2026-12-13",
+   "comment": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
+   "date": "2026-12-05T17:57Z"
+  },
+  {
    "id": "6450",
    "name": "Kawhi Leonard",
    "pos": "F",
@@ -921,16 +921,6 @@
    "date": "2026-12-04T20:43Z"
   },
   {
-   "id": "5093267",
-   "name": "Collin Murray-Boyles",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Lower Leg",
-   "return": "2026-12-07",
-   "comment": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-03T05:55Z"
-  },
-  {
    "id": "4431684",
    "name": "Trayce Jackson-Davis",
    "pos": "F",
@@ -939,36 +929,6 @@
    "return": "2026-12-07",
    "comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
    "date": "2026-12-03T05:54Z"
-  },
-  {
-   "id": "4433134",
-   "name": "Scottie Barnes",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Knee",
-   "return": "2026-12-07",
-   "comment": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-03T05:54Z"
-  },
-  {
-   "id": "4395724",
-   "name": "Immanuel Quickley",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Foot",
-   "return": "2026-12-07",
-   "comment": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
-   "date": "2026-12-03T05:53Z"
-  },
-  {
-   "id": "4395625",
-   "name": "RJ Barrett",
-   "pos": "F",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-13",
-   "comment": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
-   "date": "2026-12-02T00:20Z"
   }
  ],
  "UTAH": [
@@ -1055,5 +1015,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-05T12:25:40.351726+00:00"
+ "_updated": "2026-12-05T20:26:31.500817+00:00"
 }
