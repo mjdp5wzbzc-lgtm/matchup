@@ -1,6 +1,16 @@
 {
  "ATL": [
   {
+   "id": "4397020",
+   "name": "Luguentz Dort",
+   "pos": "G",
+   "status": "Out",
+   "type": "Shoulder",
+   "return": "2026-12-12",
+   "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+   "date": "2026-12-05T01:32Z"
+  },
+  {
    "id": "4873201",
    "name": "Asa Newell",
    "pos": "F",
@@ -144,31 +154,21 @@
    "id": "4432107",
    "name": "Marcus Sasser",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Leg",
-   "return": "2026-12-04",
-   "comment": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
-   "date": "2026-12-03T22:51Z"
+   "return": "2026-12-14",
+   "comment": "Sasser (leg) won't play Friday against the Spurs.",
+   "date": "2026-12-05T01:44Z"
   },
   {
    "id": "3138160",
    "name": "Caleb Martin",
    "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-04",
-   "comment": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
-   "date": "2026-12-03T22:50Z"
-  },
-  {
-   "id": "5106040",
-   "name": "Tobi Lawal",
-   "pos": "F",
    "status": "Out",
-   "type": "Groin",
-   "return": "2026-12-04",
-   "comment": "Lawal (groin) is questionable for Friday's game against San Antonio.",
-   "date": "2026-12-03T22:48Z"
+   "type": "Ankle",
+   "return": "2026-12-14",
+   "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
+   "date": "2026-12-05T01:43Z"
   },
   {
    "id": "5148538",
@@ -215,6 +215,26 @@
  ],
  "DET": [
   {
+   "id": "5258459",
+   "name": "Ebuka Okorie",
+   "pos": "G",
+   "status": "Out",
+   "type": "Oblique",
+   "return": "2026-12-05",
+   "comment": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
+   "date": "2026-12-04T22:19Z"
+  },
+  {
+   "id": "4432166",
+   "name": "Cade Cunningham",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-13",
+   "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "date": "2026-12-04T22:19Z"
+  },
+  {
    "id": "4433621",
    "name": "Jalen Duren",
    "pos": "C",
@@ -223,26 +243,6 @@
    "return": "2026-12-13",
    "comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
    "date": "2026-12-02T20:03Z"
-  },
-  {
-   "id": "4432166",
-   "name": "Cade Cunningham",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-05",
-   "comment": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
-   "date": "2026-12-02T18:05Z"
-  },
-  {
-   "id": "5258459",
-   "name": "Ebuka Okorie",
-   "pos": "G",
-   "status": "Out",
-   "type": "Oblique",
-   "return": "2026-12-13",
-   "comment": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
-   "date": "2026-11-24T18:37Z"
   },
   {
    "id": "2990962",
@@ -805,24 +805,34 @@
  ],
  "POR": [
   {
+   "id": "5217746",
+   "name": "Yang Hansen",
+   "pos": "C",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-12",
+   "comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
+   "date": "2026-12-05T01:11Z"
+  },
+  {
    "id": "4066211",
    "name": "Robert Williams III",
    "pos": "C",
    "status": "Out",
    "type": "Illness",
    "return": "2026-12-05",
-   "comment": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
-   "date": "2026-12-03T21:05Z"
+   "comment": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
+   "date": "2026-12-05T01:10Z"
   },
   {
-   "id": "5217746",
-   "name": "Yang Hansen",
-   "pos": "C",
-   "status": "Out",
-   "type": "Ankle",
+   "id": "3995",
+   "name": "Jrue Holiday",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Shoulder",
    "return": "2026-12-05",
-   "comment": "Hansen (ankle) is listed as out for Thursday's game versus Utah.",
-   "date": "2026-12-03T01:15Z"
+   "comment": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
+   "date": "2026-12-05T01:09Z"
   },
   {
    "id": "6606",
@@ -830,9 +840,9 @@
    "pos": "G",
    "status": "Out",
    "type": "Calf",
-   "return": "2026-12-05",
-   "comment": "Lillard (calf) is listed as out for Thursday's game against Utah.",
-   "date": "2026-12-03T01:11Z"
+   "return": "2026-12-12",
+   "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+   "date": "2026-12-05T01:06Z"
   },
   {
    "id": "4578893",
@@ -1045,5 +1055,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-04T21:45:16.346806+00:00"
+ "_updated": "2026-12-05T02:53:34.866346+00:00"
 }
