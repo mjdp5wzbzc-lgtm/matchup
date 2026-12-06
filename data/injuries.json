@@ -225,6 +225,16 @@
  ],
  "DET": [
   {
+   "id": "2596112",
+   "name": "Javonte Green",
+   "pos": "G",
+   "status": "Out",
+   "type": "Groin",
+   "return": "2026-12-13",
+   "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+   "date": "2026-12-06T02:03Z"
+  },
+  {
    "id": "4432166",
    "name": "Cade Cunningham",
    "pos": "G",
@@ -965,5 +975,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-06T02:03:44.596615+00:00"
+ "_updated": "2026-12-06T02:19:18.846544+00:00"
 }
