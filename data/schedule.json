@@ -1,28 +1,88 @@
 {
- "generated": "2026-12-06T02:19:18.579026+00:00",
+ "generated": "2026-12-06T10:41:41.585891+00:00",
  "days": [
   {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "games": [
     {
-     "id": "401909452",
-     "start": "2026-12-06T00:30Z",
-     "home": "DET",
-     "away": "BOS",
-     "state": "in",
-     "detail": "2:41 - 3rd",
+     "id": "401937096",
+     "start": "2026-12-06T20:30Z",
+     "home": "HOU",
+     "away": "PHX",
+     "state": "pre",
+     "detail": "12/6 - 3:30 PM EST",
      "score": {
-      "home": "79",
-      "away": "77"
+      "home": "0",
+      "away": "0"
      }
     },
     {
-     "id": "401909453",
-     "start": "2026-12-06T03:00Z",
-     "home": "POR",
-     "away": "MEM",
+     "id": "401937097",
+     "start": "2026-12-06T22:00Z",
+     "home": "UTAH",
+     "away": "MIL",
      "state": "pre",
-     "detail": "12/5 - 10:00 PM EST",
+     "detail": "12/6 - 5:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401937098",
+     "start": "2026-12-06T23:00Z",
+     "home": "CLE",
+     "away": "ORL",
+     "state": "pre",
+     "detail": "12/6 - 6:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401937099",
+     "start": "2026-12-06T23:00Z",
+     "home": "NY",
+     "away": "WSH",
+     "state": "pre",
+     "detail": "12/6 - 6:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401937100",
+     "start": "2026-12-07T00:00Z",
+     "home": "MIN",
+     "away": "LAC",
+     "state": "pre",
+     "detail": "12/6 - 7:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401937101",
+     "start": "2026-12-07T00:00Z",
+     "home": "OKC",
+     "away": "LAL",
+     "state": "pre",
+     "detail": "12/6 - 7:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401937102",
+     "start": "2026-12-07T02:00Z",
+     "home": "DEN",
+     "away": "SAC",
+     "state": "pre",
+     "detail": "12/6 - 9:00 PM EST",
      "score": {
       "home": "0",
       "away": "0"
