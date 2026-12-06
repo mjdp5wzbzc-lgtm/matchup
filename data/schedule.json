@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:26:31.395596+00:00",
+ "generated": "2026-12-06T02:03:44.285317+00:00",
  "days": [
   {
    "date": "2026-12-05",
@@ -9,11 +9,11 @@
      "start": "2026-12-06T00:30Z",
      "home": "DET",
      "away": "BOS",
-     "state": "pre",
-     "detail": "12/5 - 7:30 PM EST",
+     "state": "in",
+     "detail": "9:30 - 3rd",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "62",
+      "away": "57"
      }
     },
     {
