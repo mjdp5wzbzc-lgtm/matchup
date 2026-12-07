@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:15:34.577865+00:00",
+ "generated": "2026-12-07T02:31:57.603751+00:00",
  "days": [
   {
    "date": "2026-12-06",
@@ -58,10 +58,10 @@
      "home": "MIN",
      "away": "LAC",
      "state": "in",
-     "detail": "4:43 - 4th",
+     "detail": "45.8 - 4th",
      "score": {
-      "home": "93",
-      "away": "95"
+      "home": "101",
+      "away": "104"
      }
     },
     {
@@ -69,11 +69,11 @@
      "start": "2026-12-07T00:00Z",
      "home": "OKC",
      "away": "LAL",
-     "state": "in",
-     "detail": "1:36 - 4th",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "111",
-      "away": "113"
+      "home": "113",
+      "away": "117"
      }
     },
     {
@@ -82,10 +82,10 @@
      "home": "DEN",
      "away": "SAC",
      "state": "in",
-     "detail": "8:04 - 1st",
+     "detail": "1:21 - 1st",
      "score": {
-      "home": "9",
-      "away": "5"
+      "home": "29",
+      "away": "19"
      }
     }
    ]

@@ -391,18 +391,6 @@
    "date": "2026-08-26T20:04Z"
   }
  ],
- "LAL": [
-  {
-   "id": "3945274",
-   "name": "Luka Doncic",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Undisclosed",
-   "return": "2026-12-06",
-   "comment": "Doncic (undisclosed) exited Sunday's game against the Thunder, Law Murray of The Athletic reports.",
-   "date": "2026-12-07T01:46Z"
-  }
- ],
  "MEM": [
   {
    "id": "4431785",
@@ -975,5 +963,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-07T02:15:34.941542+00:00"
+ "_updated": "2026-12-07T02:31:58.219891+00:00"
 }
