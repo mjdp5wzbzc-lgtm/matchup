@@ -53,14 +53,24 @@
  ],
  "BKN": [
   {
+   "id": "5175643",
+   "name": "Egor Demin",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Back",
+   "return": "2026-12-07",
+   "comment": "Demin (back) is listed as probable for Monday's game against the Bulls.",
+   "date": "2026-12-06T20:41Z"
+  },
+  {
    "id": "3150844",
    "name": "Moritz Wagner",
    "pos": "C",
    "status": "Out",
    "type": "Knee",
-   "return": "2026-12-07",
-   "comment": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
-   "date": "2026-11-30T23:18Z"
+   "return": "2026-12-10",
+   "comment": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+   "date": "2026-12-06T20:36Z"
   },
   {
    "id": "5279130",
@@ -75,14 +85,14 @@
  ],
  "CHA": [
   {
-   "id": "3032979",
-   "name": "Dennis Schroder",
+   "id": "4395651",
+   "name": "Coby White",
    "pos": "G",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-12",
-   "comment": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-   "date": "2026-11-24T22:32Z"
+   "status": "Day-To-Day",
+   "type": "Back",
+   "return": "2026-12-07",
+   "comment": "White (back) is listed as questionable for Monday's game in Toronto.",
+   "date": "2026-12-06T22:22Z"
   },
   {
    "id": "5061575",
@@ -122,21 +132,11 @@
    "id": "5041951",
    "name": "Meleek Thomas",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Illness",
-   "return": "2026-12-06",
-   "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-   "date": "2026-12-06T17:49Z"
-  },
-  {
-   "id": "4066328",
-   "name": "Jarrett Allen",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Oblique",
-   "return": "2026-12-06",
-   "comment": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-   "date": "2026-12-05T22:07Z"
+   "return": "2026-12-10",
+   "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "date": "2026-12-06T22:12Z"
   },
   {
    "id": "4702134",
@@ -329,6 +329,16 @@
  ],
  "IND": [
   {
+   "id": "5157066",
+   "name": "Johnny Furphy",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-10",
+   "comment": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+   "date": "2026-12-06T22:20Z"
+  },
+  {
    "id": "4592829",
    "name": "Quenton Jackson",
    "pos": "G",
@@ -337,26 +347,6 @@
    "return": "2027-02-26",
    "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
    "date": "2026-12-04T18:42Z"
-  },
-  {
-   "id": "2530530",
-   "name": "T.J. McConnell",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Hamstring",
-   "return": "2026-12-07",
-   "comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-   "date": "2026-12-03T05:38Z"
-  },
-  {
-   "id": "4396993",
-   "name": "Tyrese Haliburton",
-   "pos": "G",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-07",
-   "comment": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-   "date": "2026-12-02T18:24Z"
   },
   {
    "id": "4433076",
@@ -399,6 +389,18 @@
    "return": "2027-03-02",
    "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26T20:04Z"
+  }
+ ],
+ "LAL": [
+  {
+   "id": "3945274",
+   "name": "Luka Doncic",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Undisclosed",
+   "return": "2026-12-06",
+   "comment": "Doncic (undisclosed) exited Sunday's game against the Thunder, Law Murray of The Athletic reports.",
+   "date": "2026-12-07T01:46Z"
   }
  ],
  "MEM": [
@@ -461,21 +463,21 @@
    "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-07",
-   "comment": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",
-   "date": "2026-12-05T17:41Z"
+   "comment": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
+   "date": "2026-12-06T20:52Z"
+  },
+  {
+   "id": "3032977",
+   "name": "Giannis Antetokounmpo",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Toe",
+   "return": "2026-12-07",
+   "comment": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+   "date": "2026-12-06T20:51Z"
   }
  ],
  "MIL": [
-  {
-   "id": "5214640",
-   "name": "Kasparas Jakucionis",
-   "pos": "G",
-   "status": "Out",
-   "type": "Coach's Decision",
-   "return": "2026-12-06",
-   "comment": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-   "date": "2026-12-05T23:55Z"
-  },
   {
    "id": "3133628",
    "name": "Myles Turner",
@@ -492,11 +494,11 @@
    "id": "4431671",
    "name": "Jaden McDaniels",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Illness",
-   "return": "2026-12-06",
-   "comment": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
-   "date": "2026-12-06T17:27Z"
+   "return": "2026-12-10",
+   "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+   "date": "2026-12-06T22:25Z"
   },
   {
    "id": "4432816",
@@ -541,34 +543,24 @@
  ],
  "NO": [
   {
-   "id": "4437244",
-   "name": "Jalen Green",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-07",
-   "comment": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports.",
-   "date": "2026-12-05T19:31Z"
-  },
-  {
-   "id": "4277813",
-   "name": "Herbert Jones",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Knee",
-   "return": "2026-12-07",
-   "comment": "Jones (knee) is out for Wednesday's game against the Lakers.",
-   "date": "2026-12-03T05:52Z"
-  },
-  {
    "id": "4683634",
    "name": "Bennedict Mathurin",
    "pos": "G",
    "status": "Day-To-Day",
    "type": "Foot",
    "return": "2026-12-07",
-   "comment": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
-   "date": "2026-12-03T05:51Z"
+   "comment": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
+   "date": "2026-12-06T21:29Z"
+  },
+  {
+   "id": "4997538",
+   "name": "Karlo Matkovic",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Achilles",
+   "return": "2026-12-07",
+   "comment": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
+   "date": "2026-12-06T21:27Z"
   },
   {
    "id": "4683742",
@@ -583,6 +575,16 @@
  ],
  "NY": [
   {
+   "id": "3934719",
+   "name": "OG Anunoby",
+   "pos": "F",
+   "status": "Out",
+   "type": "Hamstring",
+   "return": "2026-12-10",
+   "comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+   "date": "2026-12-06T21:31Z"
+  },
+  {
    "id": "2528426",
    "name": "Jordan Clarkson",
    "pos": "G",
@@ -591,16 +593,6 @@
    "return": "2026-12-10",
    "comment": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
    "date": "2026-12-05T22:13Z"
-  },
-  {
-   "id": "3934719",
-   "name": "OG Anunoby",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Hamstring",
-   "return": "2026-12-06",
-   "comment": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-   "date": "2026-12-05T22:06Z"
   },
   {
    "id": "4683730",
@@ -859,14 +851,24 @@
  ],
  "TOR": [
   {
+   "id": "4431684",
+   "name": "Trayce Jackson-Davis",
+   "pos": "F",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-10",
+   "comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-06T21:14Z"
+  },
+  {
    "id": "4395625",
    "name": "RJ Barrett",
    "pos": "F",
    "status": "Out",
    "type": "Hamstring",
-   "return": "2026-12-13",
-   "comment": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
-   "date": "2026-12-05T17:57Z"
+   "return": "2026-12-07",
+   "comment": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-06T21:14Z"
   },
   {
    "id": "6450",
@@ -877,16 +879,6 @@
    "return": "2026-12-13",
    "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
    "date": "2026-12-04T20:43Z"
-  },
-  {
-   "id": "4431684",
-   "name": "Trayce Jackson-Davis",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-07",
-   "comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-03T05:54Z"
   }
  ],
  "UTAH": [
@@ -983,5 +975,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-06T20:28:05.587984+00:00"
+ "_updated": "2026-12-07T02:15:34.941542+00:00"
 }
