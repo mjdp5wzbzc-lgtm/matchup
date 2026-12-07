@@ -1,91 +1,55 @@
 {
- "generated": "2026-12-07T02:31:57.603751+00:00",
+ "generated": "2026-12-07T11:54:36.250684+00:00",
  "days": [
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "games": [
     {
-     "id": "401937096",
-     "start": "2026-12-06T20:30Z",
-     "home": "HOU",
-     "away": "PHX",
-     "state": "post",
-     "detail": "Final",
+     "id": "401937103",
+     "start": "2026-12-08T00:00Z",
+     "home": "IND",
+     "away": "MIA",
+     "state": "pre",
+     "detail": "12/7 - 7:00 PM EST",
      "score": {
-      "home": "121",
-      "away": "110"
+      "home": "0",
+      "away": "0"
      }
     },
     {
-     "id": "401937097",
-     "start": "2026-12-06T22:00Z",
-     "home": "UTAH",
-     "away": "MIL",
-     "state": "post",
-     "detail": "Final",
+     "id": "401937104",
+     "start": "2026-12-08T00:30Z",
+     "home": "TOR",
+     "away": "CHA",
+     "state": "pre",
+     "detail": "12/7 - 7:30 PM EST",
      "score": {
-      "home": "136",
-      "away": "109"
+      "home": "0",
+      "away": "0"
      }
     },
     {
-     "id": "401937098",
-     "start": "2026-12-06T23:00Z",
-     "home": "CLE",
-     "away": "ORL",
-     "state": "post",
-     "detail": "Final",
+     "id": "401937105",
+     "start": "2026-12-08T01:00Z",
+     "home": "CHI",
+     "away": "BKN",
+     "state": "pre",
+     "detail": "12/7 - 8:00 PM EST",
      "score": {
-      "home": "105",
-      "away": "118"
+      "home": "0",
+      "away": "0"
      }
     },
     {
-     "id": "401937099",
-     "start": "2026-12-06T23:00Z",
-     "home": "NY",
-     "away": "WSH",
-     "state": "post",
-     "detail": "Final",
+     "id": "401937106",
+     "start": "2026-12-08T01:00Z",
+     "home": "NO",
+     "away": "GS",
+     "state": "pre",
+     "detail": "12/7 - 8:00 PM EST",
      "score": {
-      "home": "112",
-      "away": "115"
-     }
-    },
-    {
-     "id": "401937100",
-     "start": "2026-12-07T00:00Z",
-     "home": "MIN",
-     "away": "LAC",
-     "state": "in",
-     "detail": "45.8 - 4th",
-     "score": {
-      "home": "101",
-      "away": "104"
-     }
-    },
-    {
-     "id": "401937101",
-     "start": "2026-12-07T00:00Z",
-     "home": "OKC",
-     "away": "LAL",
-     "state": "post",
-     "detail": "Final",
-     "score": {
-      "home": "113",
-      "away": "117"
-     }
-    },
-    {
-     "id": "401937102",
-     "start": "2026-12-07T02:00Z",
-     "home": "DEN",
-     "away": "SAC",
-     "state": "in",
-     "detail": "1:21 - 1st",
-     "score": {
-      "home": "29",
-      "away": "19"
+      "home": "0",
+      "away": "0"
      }
     }
    ]

@@ -132,11 +132,11 @@
    "id": "5041951",
    "name": "Meleek Thomas",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2026-12-10",
    "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "date": "2026-12-06T22:12Z"
+   "date": "2026-12-07T03:09Z"
   },
   {
    "id": "4702134",
@@ -482,11 +482,11 @@
    "id": "4431671",
    "name": "Jaden McDaniels",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2026-12-10",
    "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
-   "date": "2026-12-06T22:25Z"
+   "date": "2026-12-07T03:11Z"
   },
   {
    "id": "4432816",
@@ -566,11 +566,11 @@
    "id": "3934719",
    "name": "OG Anunoby",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Hamstring",
    "return": "2026-12-10",
    "comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
-   "date": "2026-12-06T21:31Z"
+   "date": "2026-12-07T03:10Z"
   },
   {
    "id": "2528426",
@@ -916,11 +916,11 @@
    "id": "4278129",
    "name": "Deandre Ayton",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2026-12-10",
    "comment": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
-   "date": "2026-12-06T17:18Z"
+   "date": "2026-12-07T03:10Z"
   },
   {
    "id": "4997537",
@@ -963,5 +963,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-07T02:31:58.219891+00:00"
+ "_updated": "2026-12-07T11:54:36.568381+00:00"
 }
