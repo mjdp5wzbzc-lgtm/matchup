@@ -290,11 +290,11 @@
    "id": "3134903",
    "name": "Gary Payton II",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-12-10",
    "comment": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
-   "date": "2026-12-07T14:59Z"
+   "date": "2026-12-08T15:41Z"
   },
   {
    "id": "3102531",
@@ -393,6 +393,16 @@
  ],
  "MEM": [
   {
+   "id": "4065733",
+   "name": "Ty Jerome",
+   "pos": "G",
+   "status": "Out",
+   "type": "Hamstring",
+   "return": "2026-12-11",
+   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-08T17:55Z"
+  },
+  {
    "id": "4903027",
    "name": "Cedric Coward",
    "pos": "F",
@@ -421,16 +431,6 @@
    "return": "2026-12-08",
    "comment": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
    "date": "2026-12-07T23:08Z"
-  },
-  {
-   "id": "4065733",
-   "name": "Ty Jerome",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Hamstring",
-   "return": "2026-12-08",
-   "comment": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07T23:07Z"
   },
   {
    "id": "5041935",
@@ -554,21 +554,21 @@
    "id": "4997538",
    "name": "Karlo Matkovic",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Achilles",
    "return": "2026-12-10",
    "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
-   "date": "2026-12-07T17:38Z"
+   "date": "2026-12-08T15:13Z"
   },
   {
    "id": "4683634",
    "name": "Bennedict Mathurin",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Foot",
    "return": "2026-12-10",
    "comment": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-   "date": "2026-12-07T17:38Z"
+   "date": "2026-12-08T15:13Z"
   },
   {
    "id": "4683742",
@@ -713,10 +713,10 @@
    "name": "Dean Wade",
    "pos": "F",
    "status": "Out",
-   "type": "Illness",
+   "type": "Hamstring",
    "return": "2026-12-10",
-   "comment": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
-   "date": "2026-12-07T17:57Z"
+   "comment": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
+   "date": "2026-12-08T17:50Z"
   },
   {
    "id": "3917376",
@@ -725,8 +725,8 @@
    "status": "Out",
    "type": "Hamstring",
    "return": "2026-12-10",
-   "comment": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
-   "date": "2026-12-07T17:56Z"
+   "comment": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+   "date": "2026-12-08T17:45Z"
   },
   {
    "id": "4871141",
@@ -983,5 +983,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-08T06:58:47.960759+00:00"
+ "_updated": "2026-12-08T18:17:51.802201+00:00"
 }
