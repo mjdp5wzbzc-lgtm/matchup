@@ -93,18 +93,8 @@
    "status": "Day-To-Day",
    "type": "Hamstring",
    "return": "2026-12-10",
-   "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
-   "date": "2026-12-08T06:48Z"
-  },
-  {
-   "id": "2595516",
-   "name": "Norman Powell",
-   "pos": "G",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-10",
-   "comment": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
-   "date": "2026-12-07T17:36Z"
+   "comment": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
+   "date": "2026-12-09T19:35Z"
   },
   {
    "id": "5095151",
@@ -344,7 +334,7 @@
    "pos": "G",
    "status": "Out",
    "type": "Foot",
-   "return": "2027-02-26",
+   "return": "2027-03-02",
    "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
    "date": "2026-12-04T18:42Z"
   },
@@ -415,6 +405,16 @@
  ],
  "MEM": [
   {
+   "id": "4065733",
+   "name": "Ty Jerome",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Hamstring",
+   "return": "2026-12-12",
+   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-09T05:33Z"
+  },
+  {
    "id": "2991070",
    "name": "Jerami Grant",
    "pos": "F",
@@ -423,16 +423,6 @@
    "return": "2026-12-12",
    "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-09T01:36Z"
-  },
-  {
-   "id": "4065733",
-   "name": "Ty Jerome",
-   "pos": "G",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-11",
-   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "date": "2026-12-08T17:55Z"
   },
   {
    "id": "5041935",
@@ -467,24 +457,24 @@
  ],
  "MIA": [
   {
-   "id": "3032977",
-   "name": "Giannis Antetokounmpo",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Toe",
-   "return": "2026-12-10",
-   "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-   "date": "2026-12-08T02:33Z"
-  },
-  {
    "id": "6475",
    "name": "Klay Thompson",
    "pos": "G",
    "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-10",
-   "comment": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
-   "date": "2026-12-08T02:21Z"
+   "comment": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+   "date": "2026-12-09T18:28Z"
+  },
+  {
+   "id": "3032977",
+   "name": "Giannis Antetokounmpo",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Toe",
+   "return": "2026-12-10",
+   "comment": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+   "date": "2026-12-09T18:26Z"
   }
  ],
  "MIL": [
@@ -585,14 +575,24 @@
  ],
  "NY": [
   {
+   "id": "2528426",
+   "name": "Jordan Clarkson",
+   "pos": "G",
+   "status": "Out",
+   "type": "Foot",
+   "return": "2026-12-10",
+   "comment": "Clarkson did not participate in Wednesday's practice in full, per Steve Popper of Newsday.",
+   "date": "2026-12-09T17:58Z"
+  },
+  {
    "id": "3934719",
    "name": "OG Anunoby",
    "pos": "F",
    "status": "Day-To-Day",
    "type": "Hamstring",
    "return": "2026-12-10",
-   "comment": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
-   "date": "2026-12-08T19:45Z"
+   "comment": "Anunoby (hamstring) was a full participant in Wednesday's practice, Steve Popper of Newsday reports.",
+   "date": "2026-12-09T17:55Z"
   },
   {
    "id": "4897943",
@@ -603,16 +603,6 @@
    "return": "2026-12-11",
    "comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
    "date": "2026-12-07T16:31Z"
-  },
-  {
-   "id": "2528426",
-   "name": "Jordan Clarkson",
-   "pos": "G",
-   "status": "Out",
-   "type": "Foot",
-   "return": "2026-12-10",
-   "comment": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
-   "date": "2026-12-05T22:13Z"
   }
  ],
  "OKC": [
@@ -711,24 +701,24 @@
  ],
  "PHI": [
   {
-   "id": "3912848",
-   "name": "Dean Wade",
-   "pos": "F",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-10",
-   "comment": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
-   "date": "2026-12-08T17:50Z"
-  },
-  {
    "id": "3917376",
    "name": "Jaylen Brown",
    "pos": "G",
    "status": "Out",
    "type": "Hamstring",
    "return": "2026-12-10",
-   "comment": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
-   "date": "2026-12-08T17:45Z"
+   "comment": "Brown (hamstring) was a full participant in Wednesday's practice, Ky Carlin of USA Today reports.",
+   "date": "2026-12-09T17:27Z"
+  },
+  {
+   "id": "3912848",
+   "name": "Dean Wade",
+   "pos": "F",
+   "status": "Out",
+   "type": "Hamstring",
+   "return": "2026-12-10",
+   "comment": "Wade (illness) missed Wednesday's practice, per Ky Carlin of USA Today",
+   "date": "2026-12-09T17:26Z"
   },
   {
    "id": "4871141",
@@ -742,16 +732,6 @@
   }
  ],
  "PHX": [
-  {
-   "id": "3907497",
-   "name": "Dejounte Murray",
-   "pos": "G",
-   "status": "Out",
-   "type": "Not Injury Related",
-   "return": "2026-12-10",
-   "comment": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports",
-   "date": "2026-12-08T21:00Z"
-  },
   {
    "id": "4701232",
    "name": "Mark Williams",
@@ -891,14 +871,24 @@
  ],
  "TOR": [
   {
+   "id": "6450",
+   "name": "Kawhi Leonard",
+   "pos": "F",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-13",
+   "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-09T19:14Z"
+  },
+  {
    "id": "4395625",
    "name": "RJ Barrett",
    "pos": "F",
    "status": "Out",
    "type": "Hamstring",
    "return": "2026-12-10",
-   "comment": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-07T22:57Z"
+   "comment": "Barrett (hamstring) was a full participant in Wednesday's practice, Ryan Wolstat of the Toronto Sun reports.",
+   "date": "2026-12-09T17:53Z"
   },
   {
    "id": "4431684",
@@ -909,16 +899,6 @@
    "return": "2026-12-22",
    "comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
    "date": "2026-12-07T15:38Z"
-  },
-  {
-   "id": "6450",
-   "name": "Kawhi Leonard",
-   "pos": "F",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-13",
-   "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
-   "date": "2026-12-04T20:43Z"
   }
  ],
  "UTAH": [
@@ -1015,5 +995,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-09T05:40:51.249173+00:00"
+ "_updated": "2026-12-09T20:52:25.180734+00:00"
 }
