@@ -420,7 +420,7 @@
    "pos": "F",
    "status": "Out",
    "type": "Calf",
-   "return": "2026-12-11",
+   "return": "2026-12-12",
    "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-09T01:36Z"
   },
@@ -600,7 +600,7 @@
    "pos": "F",
    "status": "Day-To-Day",
    "type": "Knee",
-   "return": "2026-12-08",
+   "return": "2026-12-11",
    "comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
    "date": "2026-12-07T16:31Z"
   },
@@ -839,6 +839,16 @@
  ],
  "SA": [
   {
+   "id": "3064560",
+   "name": "Luke Kornet",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Personal",
+   "return": "2026-12-11",
+   "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "date": "2026-12-09T05:33Z"
+  },
+  {
    "id": "4395723",
    "name": "Keldon Johnson",
    "pos": "F",
@@ -857,16 +867,6 @@
    "return": "2026-12-11",
    "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
    "date": "2026-12-09T03:43Z"
-  },
-  {
-   "id": "3064560",
-   "name": "Luke Kornet",
-   "pos": "C",
-   "status": "Out",
-   "type": "Personal",
-   "return": "2026-12-11",
-   "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-   "date": "2026-12-08T18:19Z"
   },
   {
    "id": "6440",
@@ -1015,5 +1015,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-09T05:19:49.701994+00:00"
+ "_updated": "2026-12-09T05:40:51.249173+00:00"
 }
