@@ -250,21 +250,21 @@
    "id": "4066436",
    "name": "De'Anthony Melton",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-12",
    "comment": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
-   "date": "2026-12-11T04:34Z"
+   "date": "2026-12-11T05:54Z"
   },
   {
    "id": "6589",
    "name": "Draymond Green",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Neck",
    "return": "2026-12-12",
    "comment": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
-   "date": "2026-12-11T03:19Z"
+   "date": "2026-12-11T05:54Z"
   },
   {
    "id": "4432171",
@@ -356,11 +356,11 @@
    "id": "3945274",
    "name": "Luka Doncic",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Calf",
    "return": "2026-12-14",
    "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
-   "date": "2026-12-10T01:16Z"
+   "date": "2026-12-11T05:55Z"
   }
  ],
  "MEM": [
@@ -442,11 +442,11 @@
    "id": "5279133",
    "name": "Joan Beringer",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-12-12",
    "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
-   "date": "2026-12-10T19:51Z"
+   "date": "2026-12-11T05:53Z"
   },
   {
    "id": "4432247",
@@ -526,11 +526,11 @@
    "id": "3934719",
    "name": "OG Anunoby",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Hamstring",
    "return": "2026-12-12",
    "comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
-   "date": "2026-12-10T21:45Z"
+   "date": "2026-12-11T07:03Z"
   },
   {
    "id": "2528426",
@@ -684,11 +684,11 @@
    "id": "3913174",
    "name": "Luke Kennard",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-12",
    "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T05:01Z"
+   "date": "2026-12-11T10:01Z"
   },
   {
    "id": "4701232",
@@ -923,5 +923,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-11T05:50:38.830089+00:00"
+ "_updated": "2026-12-11T10:47:08.454511+00:00"
 }
