@@ -467,8 +467,8 @@
    "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-12-12",
-   "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
-   "date": "2026-12-11T05:53Z"
+   "comment": "Beringer (knee) is listed as questionable for Saturday's game against the Suns.",
+   "date": "2026-12-12T00:11Z"
   },
   {
    "id": "4432247",
@@ -477,8 +477,8 @@
    "status": "Out",
    "type": "Hamstring",
    "return": "2026-12-12",
-   "comment": "Clark (hamstring) is out for Thursday's game in Sacramento.",
-   "date": "2026-12-10T01:23Z"
+   "comment": "Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "date": "2026-12-11T23:45Z"
   },
   {
    "id": "4432816",
@@ -486,9 +486,9 @@
    "pos": "G",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-12",
-   "comment": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
-   "date": "2026-12-10T01:21Z"
+   "return": "2026-12-14",
+   "comment": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "date": "2026-12-11T23:40Z"
   },
   {
    "id": "3934673",
@@ -719,8 +719,8 @@
    "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-12",
-   "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T23:04Z"
+   "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
+   "date": "2026-12-12T10:01Z"
   },
   {
    "id": "4701232",
@@ -738,11 +738,11 @@
    "id": "3995",
    "name": "Jrue Holiday",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Shoulder",
-   "return": "2026-12-12",
-   "comment": "Holiday (shoulder) is out for Thursday's game in Dallas.",
-   "date": "2026-12-11T04:17Z"
+   "return": "2026-12-15",
+   "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
+   "date": "2026-12-12T01:18Z"
   },
   {
    "id": "6606",
@@ -751,8 +751,8 @@
    "status": "Out",
    "type": "Calf",
    "return": "2026-12-12",
-   "comment": "Lillard (calf) is out for Thursday's game against Dallas.",
-   "date": "2026-12-09T22:58Z"
+   "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
+   "date": "2026-12-12T01:16Z"
   },
   {
    "id": "4578893",
@@ -799,24 +799,14 @@
  ],
  "SA": [
   {
-   "id": "5037871",
-   "name": "Dylan Harper",
+   "id": "4066259",
+   "name": "De'Aaron Fox",
    "pos": "G",
    "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-11",
-   "comment": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
-   "date": "2026-12-11T19:09Z"
-  },
-  {
-   "id": "5104157",
-   "name": "Victor Wembanyama",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Knee",
-   "return": "2026-12-11",
-   "comment": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
-   "date": "2026-12-11T19:05Z"
+   "type": "Hamstring",
+   "return": "2026-12-13",
+   "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
+   "date": "2026-12-12T06:43Z"
   },
   {
    "id": "3064560",
@@ -889,8 +879,18 @@
    "status": "Out",
    "type": "Calf",
    "return": "2026-12-12",
-   "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
-   "date": "2026-12-10T01:34Z"
+   "comment": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets.",
+   "date": "2026-12-12T00:14Z"
+  },
+  {
+   "id": "3102530",
+   "name": "Jusuf Nurkic",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Illness",
+   "return": "2026-12-12",
+   "comment": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness.",
+   "date": "2026-12-12T00:10Z"
   },
   {
    "id": "4277961",
@@ -955,5 +955,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-11T23:24:19.283242+00:00"
+ "_updated": "2026-12-12T10:53:05.738576+00:00"
 }
