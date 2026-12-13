@@ -4,11 +4,11 @@
    "id": "4701230",
    "name": "Jalen Johnson",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-14",
    "comment": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers.",
-   "date": "2026-12-13T04:08Z"
+   "date": "2026-12-13T15:52Z"
   },
   {
    "id": "4712863",
@@ -63,24 +63,34 @@
  ],
  "BOS": [
   {
-   "id": "4251",
-   "name": "Paul George",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Rest",
-   "return": "2026-12-13",
-   "comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-   "date": "2026-12-12T21:20Z"
-  },
-  {
    "id": "4397424",
    "name": "Neemias Queta",
    "pos": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Rest",
-   "return": "2026-12-13",
-   "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
-   "date": "2026-12-12T21:16Z"
+   "return": "2026-12-14",
+   "comment": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
+   "date": "2026-12-13T18:58Z"
+  },
+  {
+   "id": "4251",
+   "name": "Paul George",
+   "pos": "F",
+   "status": "Out",
+   "type": "Rest",
+   "return": "2026-12-14",
+   "comment": "George (rest) is listed as out for Sunday's game versus the Nets.",
+   "date": "2026-12-13T18:54Z"
+  },
+  {
+   "id": "4066354",
+   "name": "Payton Pritchard",
+   "pos": "G",
+   "status": "Out",
+   "type": "Personal",
+   "return": "2026-12-14",
+   "comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+   "date": "2026-12-13T15:25Z"
   }
  ],
  "BKN": [
@@ -132,11 +142,11 @@
    "id": "5044385",
    "name": "Leonard Miller",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Illness",
-   "return": "2026-12-13",
-   "comment": "Miller is questionable for Sunday's game against the Rockets due to illness.",
-   "date": "2026-12-12T20:40Z"
+   "return": "2026-12-14",
+   "comment": "Miller (illness) is listed as out for Sunday's game versus Houston.",
+   "date": "2026-12-13T18:07Z"
   },
   {
    "id": "2595516",
@@ -182,6 +192,16 @@
   }
  ],
  "DAL": [
+  {
+   "id": "5105806",
+   "name": "Jett Howard",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-14",
+   "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
+   "date": "2026-12-13T16:32Z"
+  },
   {
    "id": "6442",
    "name": "Kyrie Irving",
@@ -262,7 +282,7 @@
    "pos": "C",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-13",
+   "return": "2026-12-14",
    "comment": "Duren (ankle) won't play Sunday against the Pacers.",
    "date": "2026-12-12T21:40Z"
   },
@@ -334,11 +354,21 @@
    "id": "4396993",
    "name": "Tyrese Haliburton",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Calf",
-   "return": "2026-12-13",
-   "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
-   "date": "2026-12-12T22:11Z"
+   "return": "2026-12-16",
+   "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
+   "date": "2026-12-13T20:27Z"
+  },
+  {
+   "id": "5157066",
+   "name": "Johnny Furphy",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-16",
+   "comment": "Furphy (knee) is out for Sunday's game against the Pistons.",
+   "date": "2026-12-13T16:16Z"
   },
   {
    "id": "4592829",
@@ -561,8 +591,8 @@
    "status": "Out",
    "type": "Achilles",
    "return": "2026-12-13",
-   "comment": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings.",
-   "date": "2026-12-13T00:37Z"
+   "comment": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.",
+   "date": "2026-12-13T20:22Z"
   },
   {
    "id": "4683634",
@@ -598,6 +628,16 @@
   }
  ],
  "OKC": [
+  {
+   "id": "4222252",
+   "name": "Isaiah Hartenstein",
+   "pos": "C",
+   "status": "Out",
+   "type": "Back",
+   "return": "2026-12-16",
+   "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
+   "date": "2026-12-13T19:23Z"
+  },
   {
    "id": "4593803",
    "name": "Jalen Williams",
@@ -644,11 +684,11 @@
    "id": "4566434",
    "name": "Franz Wagner",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-14",
    "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
-   "date": "2026-12-13T02:33Z"
+   "date": "2026-12-13T15:52Z"
   },
   {
    "id": "4593034",
@@ -742,7 +782,7 @@
    "type": "Back",
    "return": "2026-12-14",
    "comment": "Kennard (back) won't play in Saturday's game against Minnesota.",
-   "date": "2026-12-13T08:01Z"
+   "date": "2026-12-13T21:25Z"
   },
   {
    "id": "4701232",
@@ -886,11 +926,11 @@
    "id": "5093267",
    "name": "Collin Murray-Boyles",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Lower Leg",
-   "return": "2026-12-13",
-   "comment": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-12T22:18Z"
+   "return": "2026-12-14",
+   "comment": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+   "date": "2026-12-13T19:13Z"
   },
   {
    "id": "6450",
@@ -967,5 +1007,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-13T08:59:19.786946+00:00"
+ "_updated": "2026-12-13T21:27:59.670230+00:00"
 }

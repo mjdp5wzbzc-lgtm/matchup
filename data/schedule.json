@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:59:19.656723+00:00",
+ "generated": "2026-12-13T21:27:59.384689+00:00",
  "days": [
   {
    "date": "2026-12-13",
@@ -9,11 +9,11 @@
      "start": "2026-12-13T20:00Z",
      "home": "BKN",
      "away": "BOS",
-     "state": "pre",
-     "detail": "12/13 - 3:00 PM EST",
+     "state": "in",
+     "detail": "11:13 - 3rd",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "55",
+      "away": "53"
      }
     },
     {
@@ -21,11 +21,11 @@
      "start": "2026-12-13T20:30Z",
      "home": "OKC",
      "away": "TOR",
-     "state": "pre",
-     "detail": "12/13 - 3:30 PM EST",
+     "state": "in",
+     "detail": "4:35 - 2nd",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "51",
+      "away": "43"
      }
     },
     {
