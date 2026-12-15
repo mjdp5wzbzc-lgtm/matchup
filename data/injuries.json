@@ -752,7 +752,7 @@
    "type": "Back",
    "return": "2026-12-16",
    "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-15T11:01Z"
+   "date": "2026-12-15T15:04Z"
   },
   {
    "id": "4278585",
@@ -786,6 +786,16 @@
   }
  ],
  "POR": [
+  {
+   "id": "5217746",
+   "name": "Yang Hansen",
+   "pos": "C",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-17",
+   "comment": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
+   "date": "2026-12-15T15:02Z"
+  },
   {
    "id": "3995",
    "name": "Jrue Holiday",
@@ -997,5 +1007,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-15T11:59:27.154600+00:00"
+ "_updated": "2026-12-15T15:16:37.005630+00:00"
 }
