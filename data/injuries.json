@@ -1,6 +1,16 @@
 {
  "ATL": [
   {
+   "id": "4712863",
+   "name": "Mouhamed Gueye",
+   "pos": "F",
+   "status": "Out",
+   "type": "Foot",
+   "return": "2027-01-07",
+   "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
+   "date": "2026-12-16T15:46Z"
+  },
+  {
    "id": "2490149",
    "name": "CJ McCollum",
    "pos": "G",
@@ -19,16 +29,6 @@
    "return": "2026-12-26",
    "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
    "date": "2026-12-14T23:24Z"
-  },
-  {
-   "id": "4712863",
-   "name": "Mouhamed Gueye",
-   "pos": "F",
-   "status": "Out",
-   "type": "Foot",
-   "return": "2027-01-07",
-   "comment": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
-   "date": "2026-12-11T20:12Z"
   },
   {
    "id": "4873201",
@@ -279,6 +279,16 @@
  ],
  "GS": [
   {
+   "id": "3975",
+   "name": "Stephen Curry",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Elbow",
+   "return": "2026-12-16",
+   "comment": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+   "date": "2026-12-16T15:07Z"
+  },
+  {
    "id": "6589",
    "name": "Draymond Green",
    "pos": "F",
@@ -339,8 +349,8 @@
    "status": "Out",
    "type": "Knee",
    "return": "2026-12-17",
-   "comment": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
-   "date": "2026-12-15T22:28Z"
+   "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
+   "date": "2026-12-16T16:24Z"
   },
   {
    "id": "4396993",
@@ -381,8 +391,8 @@
    "status": "Out",
    "type": "Toe",
    "return": "2026-12-18",
-   "comment": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
-   "date": "2026-12-15T22:05Z"
+   "comment": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
+   "date": "2026-12-16T15:57Z"
   },
   {
    "id": "6580",
@@ -444,7 +454,7 @@
    "pos": "C",
    "status": "Day-To-Day",
    "type": "Toe",
-   "return": "2026-12-15",
+   "return": "2026-12-27",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
    "date": "2026-12-15T15:22Z"
   },
@@ -489,19 +499,17 @@
    "date": "2026-11-07T17:24Z"
   }
  ],
- "MIA": [
-  {
-   "id": "4997528",
-   "name": "Nikola Jovic",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Elbow",
-   "return": "2026-12-16",
-   "comment": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-   "date": "2026-12-15T23:08Z"
-  }
- ],
  "MIL": [
+  {
+   "id": "5214640",
+   "name": "Kasparas Jakucionis",
+   "pos": "G",
+   "status": "Out",
+   "type": "Not Injury Related",
+   "return": "2026-12-18",
+   "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "date": "2026-12-16T15:17Z"
+  },
   {
    "id": "5164559",
    "name": "Nate Ament",
@@ -794,7 +802,7 @@
    "type": "Back",
    "return": "2026-12-16",
    "comment": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-16T09:01Z"
+   "date": "2026-12-16T17:05Z"
   },
   {
    "id": "5041953",
@@ -903,24 +911,24 @@
  ],
  "SA": [
   {
-   "id": "5037871",
-   "name": "Dylan Harper",
-   "pos": "G",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-16",
-   "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "date": "2026-12-15T23:38Z"
-  },
-  {
    "id": "3064560",
    "name": "Luke Kornet",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Personal",
    "return": "2026-12-16",
    "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "date": "2026-12-14T22:28Z"
+   "date": "2026-12-16T15:02Z"
+  },
+  {
+   "id": "5037871",
+   "name": "Dylan Harper",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-16",
+   "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "date": "2026-12-16T15:02Z"
   },
   {
    "id": "5101845",
@@ -1049,5 +1057,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-16T09:25:49.472867+00:00"
+ "_updated": "2026-12-16T17:11:10.789614+00:00"
 }
