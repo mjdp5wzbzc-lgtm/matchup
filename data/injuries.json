@@ -53,6 +53,16 @@
  ],
  "BOS": [
   {
+   "id": "4066354",
+   "name": "Payton Pritchard",
+   "pos": "G",
+   "status": "Out",
+   "type": "Personal",
+   "return": "2026-12-18",
+   "comment": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
+   "date": "2026-12-17T00:12Z"
+  },
+  {
    "id": "4251",
    "name": "Paul George",
    "pos": "F",
@@ -200,9 +210,9 @@
    "pos": "F",
    "status": "Out",
    "type": "Thumb",
-   "return": "2026-12-21",
-   "comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
-   "date": "2026-12-02T22:45Z"
+   "return": "2026-12-23",
+   "comment": "Jones (thumb) has been ruled out for Thursday's game against the Hawks.",
+   "date": "2026-12-17T00:06Z"
   }
  ],
  "DET": [
@@ -309,18 +319,6 @@
    "date": "2026-11-06T21:26Z"
   }
  ],
- "HOU": [
-  {
-   "id": "4871144",
-   "name": "Alperen Sengun",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-16",
-   "comment": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
-   "date": "2026-12-15T23:21Z"
-  }
- ],
  "IND": [
   {
    "id": "5157066",
@@ -387,6 +385,16 @@
  ],
  "LAL": [
   {
+   "id": "5113969",
+   "name": "Cameron Carr",
+   "pos": "G",
+   "status": "Out",
+   "type": "Illness",
+   "return": "2026-12-18",
+   "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
+   "date": "2026-12-17T00:48Z"
+  },
+  {
    "id": "4683774",
    "name": "Bronny James",
    "pos": "G",
@@ -395,16 +403,6 @@
    "return": "2026-12-18",
    "comment": "James (illness) is out for Wednesday's game in Minnesota.",
    "date": "2026-12-15T23:09Z"
-  },
-  {
-   "id": "3945274",
-   "name": "Luka Doncic",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Calf",
-   "return": "2026-12-16",
-   "comment": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
-   "date": "2026-12-15T23:08Z"
   }
  ],
  "MEM": [
@@ -412,11 +410,11 @@
    "id": "4593016",
    "name": "Quinten Post",
    "pos": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-16",
-   "comment": "Post (left ankle sprain) is questionable for Wednesday's game against the Heat.",
-   "date": "2026-12-16T21:55Z"
+   "return": "2026-12-18",
+   "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
+   "date": "2026-12-17T00:04Z"
   },
   {
    "id": "5231919",
@@ -481,6 +479,16 @@
  ],
  "MIL": [
   {
+   "id": "3134907",
+   "name": "Kyle Kuzma",
+   "pos": "F",
+   "status": "Out",
+   "type": "Groin",
+   "return": "2026-12-18",
+   "comment": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
+   "date": "2026-12-17T00:28Z"
+  },
+  {
    "id": "5164559",
    "name": "Nate Ament",
    "pos": "F",
@@ -489,16 +497,6 @@
    "return": "2026-12-18",
    "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
    "date": "2026-12-16T18:26Z"
-  },
-  {
-   "id": "3134907",
-   "name": "Kyle Kuzma",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Groin",
-   "return": "2026-12-16",
-   "comment": "Kuzma (injury management) is listed as questionable for Wednesday's game against the Rockets.",
-   "date": "2026-12-16T18:22Z"
   },
   {
    "id": "5214640",
@@ -561,16 +559,6 @@
    "return": "2026-12-25",
    "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
    "date": "2026-12-16T17:45Z"
-  },
-  {
-   "id": "4432247",
-   "name": "Jaylen Clark",
-   "pos": "G",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-16",
-   "comment": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
-   "date": "2026-12-15T23:10Z"
   },
   {
    "id": "3934673",
@@ -662,11 +650,11 @@
    "id": "4222252",
    "name": "Isaiah Hartenstein",
    "pos": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Back",
-   "return": "2026-12-16",
-   "comment": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
-   "date": "2026-12-15T23:18Z"
+   "return": "2026-12-18",
+   "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
+   "date": "2026-12-17T00:22Z"
   },
   {
    "id": "4593803",
@@ -710,6 +698,16 @@
   }
  ],
  "ORL": [
+  {
+   "id": "4277847",
+   "name": "Wendell Carter Jr.",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Lower Leg",
+   "return": "2026-12-16",
+   "comment": "Carter exited to the locker room in the second quarter of Wednesday's game against the Cavaliers due to an apparent left foot/ankle injury, Jason Beede of the Orlando Sentinel reports.",
+   "date": "2026-12-17T01:14Z"
+  },
   {
    "id": "5214637",
    "name": "Noah Penda",
@@ -812,7 +810,7 @@
    "type": "Back",
    "return": "2026-12-18",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-16T23:47Z"
+   "date": "2026-12-17T01:13Z"
   },
   {
    "id": "5041953",
@@ -929,26 +927,6 @@
    "return": "2026-12-18",
    "comment": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
    "date": "2026-12-16T18:48Z"
-  },
-  {
-   "id": "5037871",
-   "name": "Dylan Harper",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": null,
-   "return": null,
-   "comment": "Harper (right ankle sprain) is questionable for Wednesday's game against Toronto, per Jared Weiss of The Athletic.",
-   "date": "2026-12-16T18:34Z"
-  },
-  {
-   "id": "5104157",
-   "name": "Victor Wembanyama",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Lower Body",
-   "return": "2026-12-16",
-   "comment": "Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.",
-   "date": "2026-12-16T18:31Z"
   },
   {
    "id": "5101845",
@@ -1077,5 +1055,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-17T00:01:48.064455+00:00"
+ "_updated": "2026-12-17T01:42:30.447771+00:00"
 }
