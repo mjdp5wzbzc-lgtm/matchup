@@ -143,6 +143,16 @@
  ],
  "DAL": [
   {
+   "id": "6442",
+   "name": "Kyrie Irving",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-17",
+   "comment": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",
+   "date": "2026-12-17T11:54Z"
+  },
+  {
    "id": "4278078",
    "name": "P.J. Washington",
    "pos": "F",
@@ -820,7 +830,7 @@
    "type": "Back",
    "return": "2026-12-18",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-17T07:01Z"
+   "date": "2026-12-17T12:01Z"
   },
   {
    "id": "5041953",
@@ -1065,5 +1075,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-17T08:03:37.873445+00:00"
+ "_updated": "2026-12-17T12:57:59.296667+00:00"
 }
