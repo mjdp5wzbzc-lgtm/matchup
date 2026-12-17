@@ -321,6 +321,16 @@
  ],
  "IND": [
   {
+   "id": "4396993",
+   "name": "Tyrese Haliburton",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Leg",
+   "return": "2026-12-17",
+   "comment": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
+   "date": "2026-12-17T01:43Z"
+  },
+  {
    "id": "5157066",
    "name": "Johnny Furphy",
    "pos": "G",
@@ -531,6 +541,16 @@
  ],
  "MIN": [
   {
+   "id": "4592492",
+   "name": "Bones Hyland",
+   "pos": "G",
+   "status": "Out",
+   "type": "Lower Leg",
+   "return": "2026-12-18",
+   "comment": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "date": "2026-12-17T01:49Z"
+  },
+  {
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
    "pos": "G",
@@ -539,16 +559,6 @@
    "return": "2026-12-18",
    "comment": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
    "date": "2026-12-16T19:21Z"
-  },
-  {
-   "id": "4592492",
-   "name": "Bones Hyland",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Lower Leg",
-   "return": "2026-12-16",
-   "comment": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
-   "date": "2026-12-16T19:20Z"
   },
   {
    "id": "5279133",
@@ -647,6 +657,16 @@
  ],
  "OKC": [
   {
+   "id": "2991350",
+   "name": "Alex Caruso",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-16",
+   "comment": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
+   "date": "2026-12-17T05:33Z"
+  },
+  {
    "id": "4222252",
    "name": "Isaiah Hartenstein",
    "pos": "C",
@@ -698,16 +718,6 @@
   }
  ],
  "ORL": [
-  {
-   "id": "4277847",
-   "name": "Wendell Carter Jr.",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Lower Leg",
-   "return": "2026-12-16",
-   "comment": "Carter exited to the locker room in the second quarter of Wednesday's game against the Cavaliers due to an apparent left foot/ankle injury, Jason Beede of the Orlando Sentinel reports.",
-   "date": "2026-12-17T01:14Z"
-  },
   {
    "id": "5214637",
    "name": "Noah Penda",
@@ -810,7 +820,7 @@
    "type": "Back",
    "return": "2026-12-18",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-17T01:13Z"
+   "date": "2026-12-17T05:01Z"
   },
   {
    "id": "5041953",
@@ -1055,5 +1065,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-17T01:42:30.447771+00:00"
+ "_updated": "2026-12-17T05:47:42.587090+00:00"
 }
