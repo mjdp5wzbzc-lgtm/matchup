@@ -1,6 +1,16 @@
 {
  "ATL": [
   {
+   "id": "4397183",
+   "name": "Aaron Wiggins",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Achilles",
+   "return": "2026-12-19",
+   "comment": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes.",
+   "date": "2026-12-18T04:43Z"
+  },
+  {
    "id": "4712863",
    "name": "Mouhamed Gueye",
    "pos": "F",
@@ -102,7 +112,7 @@
    "pos": "G",
    "status": "Out",
    "type": "Calf",
-   "return": "2026-12-18",
+   "return": "2026-12-19",
    "comment": "White (left calf) is out for Friday's game against the Thunder.",
    "date": "2026-12-17T22:18Z"
   },
@@ -156,11 +166,31 @@
    "id": "5106040",
    "name": "Tobi Lawal",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-19",
    "comment": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
-   "date": "2026-12-17T22:37Z"
+   "date": "2026-12-18T04:17Z"
+  },
+  {
+   "id": "5105806",
+   "name": "Jett Howard",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-19",
+   "comment": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+   "date": "2026-12-18T04:17Z"
+  },
+  {
+   "id": "6442",
+   "name": "Kyrie Irving",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-19",
+   "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
+   "date": "2026-12-18T04:16Z"
   },
   {
    "id": "5279129",
@@ -171,26 +201,6 @@
    "return": "2026-12-19",
    "comment": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers.",
    "date": "2026-12-17T22:33Z"
-  },
-  {
-   "id": "5105806",
-   "name": "Jett Howard",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-19",
-   "comment": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-   "date": "2026-12-17T18:22Z"
-  },
-  {
-   "id": "6442",
-   "name": "Kyrie Irving",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-19",
-   "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
-   "date": "2026-12-17T18:14Z"
   },
   {
    "id": "4278078",
@@ -225,34 +235,34 @@
  ],
  "DEN": [
   {
-   "id": "4066648",
-   "name": "Rui Hachimura",
-   "pos": "F",
-   "status": "Out",
-   "type": "Not Injury Related",
-   "return": "2026-12-19",
-   "comment": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-   "date": "2026-12-17T19:18Z"
-  },
-  {
    "id": "3936099",
    "name": "Derrick Jones Jr.",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Not Injury Related",
    "return": "2026-12-19",
    "comment": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-   "date": "2026-12-17T19:16Z"
+   "date": "2026-12-18T04:44Z"
+  },
+  {
+   "id": "4066648",
+   "name": "Rui Hachimura",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Not Injury Related",
+   "return": "2026-12-19",
+   "comment": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+   "date": "2026-12-18T04:44Z"
   },
   {
    "id": "2991139",
    "name": "Kris Dunn",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Not Injury Related",
    "return": "2026-12-19",
    "comment": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-   "date": "2026-12-17T19:13Z"
+   "date": "2026-12-18T04:44Z"
   },
   {
    "id": "4592427",
@@ -393,6 +403,16 @@
  ],
  "IND": [
   {
+   "id": "4396993",
+   "name": "Tyrese Haliburton",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Leg",
+   "return": "2026-12-20",
+   "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+   "date": "2026-12-18T04:42Z"
+  },
+  {
    "id": "5157066",
    "name": "Johnny Furphy",
    "pos": "G",
@@ -401,16 +421,6 @@
    "return": "2026-12-20",
    "comment": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
    "date": "2026-12-17T18:23Z"
-  },
-  {
-   "id": "4396993",
-   "name": "Tyrese Haliburton",
-   "pos": "G",
-   "status": "Out",
-   "type": "Leg",
-   "return": "2026-12-20",
-   "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
-   "date": "2026-12-17T18:20Z"
   },
   {
    "id": "4592829",
@@ -524,7 +534,7 @@
    "pos": "C",
    "status": "Day-To-Day",
    "type": "Toe",
-   "return": "2026-12-27",
+   "return": "2026-12-19",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
    "date": "2026-12-15T15:22Z"
   },
@@ -720,7 +730,7 @@
    "pos": "G",
    "status": "Day-To-Day",
    "type": "Knee",
-   "return": "2026-12-27",
+   "return": "2026-12-20",
    "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
    "date": "2026-12-16T17:28Z"
   }
@@ -866,11 +876,11 @@
    "id": "4432446",
    "name": "Jabari Walker",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2026-12-21",
    "comment": "Walker (illness) is out Thursday against Dallas.",
-   "date": "2026-12-17T22:20Z"
+   "date": "2026-12-18T04:18Z"
   },
   {
    "id": "4871141",
@@ -892,7 +902,7 @@
    "type": "Back",
    "return": "2026-12-20",
    "comment": "Kennard (back) won't play in Friday's game against the Bucks.",
-   "date": "2026-12-18T00:03Z"
+   "date": "2026-12-18T05:01Z"
   },
   {
    "id": "5041953",
@@ -1147,5 +1157,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-18T00:31:34.760823+00:00"
+ "_updated": "2026-12-18T05:44:42.286463+00:00"
 }
