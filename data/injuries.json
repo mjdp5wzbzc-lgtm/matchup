@@ -571,6 +571,16 @@
  ],
  "MIL": [
   {
+   "id": "4395725",
+   "name": "Tyler Herro",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Foot",
+   "return": "2026-12-18",
+   "comment": "Herro (foot) is listed as questionable for Friday's game against the Suns.",
+   "date": "2026-12-18T00:05Z"
+  },
+  {
    "id": "3134907",
    "name": "Kyle Kuzma",
    "pos": "F",
@@ -1137,5 +1147,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-18T00:12:15.799168+00:00"
+ "_updated": "2026-12-18T00:31:34.760823+00:00"
 }

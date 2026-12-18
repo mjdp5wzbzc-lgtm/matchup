@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T00:12:15.683178+00:00",
+ "generated": "2026-12-18T00:31:34.364716+00:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -10,10 +10,10 @@
      "home": "IND",
      "away": "POR",
      "state": "in",
-     "detail": "10:55 - 1st",
+     "detail": "2:58 - 1st",
      "score": {
-      "home": "2",
-      "away": "2"
+      "home": "13",
+      "away": "24"
      }
     },
     {
@@ -22,10 +22,10 @@
      "home": "PHI",
      "away": "DAL",
      "state": "in",
-     "detail": "11:21 - 1st",
+     "detail": "2:59 - 1st",
      "score": {
-      "home": "0",
-      "away": "2"
+      "home": "25",
+      "away": "18"
      }
     },
     {
