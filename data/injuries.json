@@ -63,6 +63,16 @@
  ],
  "BOS": [
   {
+   "id": "4593841",
+   "name": "Baylor Scheierman",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Rest",
+   "return": "2026-12-20",
+   "comment": "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",
+   "date": "2026-12-19T04:58Z"
+  },
+  {
    "id": "4397424",
    "name": "Neemias Queta",
    "pos": "C",
@@ -71,16 +81,6 @@
    "return": "2026-12-20",
    "comment": "Queta (knee) won't return to Friday's game against the Jazz, Bobby Manning of CLNS Media Network reports.",
    "date": "2026-12-19T02:35Z"
-  },
-  {
-   "id": "4593841",
-   "name": "Baylor Scheierman",
-   "pos": "G",
-   "status": "Out",
-   "type": "Rest",
-   "return": "2026-12-20",
-   "comment": "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",
-   "date": "2026-12-18T23:29Z"
   }
  ],
  "BKN": [
@@ -88,11 +88,11 @@
    "id": "5175643",
    "name": "Egor Demin",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2026-12-20",
    "comment": "Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",
-   "date": "2026-12-18T22:43Z"
+   "date": "2026-12-19T04:56Z"
   },
   {
    "id": "5279130",
@@ -263,16 +263,6 @@
    "return": "2026-12-19",
    "comment": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
    "date": "2026-12-19T00:12Z"
-  },
-  {
-   "id": "4592427",
-   "name": "Spencer Jones",
-   "pos": "F",
-   "status": "Out",
-   "type": "Thumb",
-   "return": "2026-12-23",
-   "comment": "Jones (thumb) has been ruled out for Thursday's game against the Hawks.",
-   "date": "2026-12-17T00:06Z"
   }
  ],
  "DET": [
@@ -384,11 +374,11 @@
    "id": "2991235",
    "name": "Steven Adams",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-20",
    "comment": "Adams (back) has been ruled out for Friday's game at Memphis.",
-   "date": "2026-12-18T23:47Z"
+   "date": "2026-12-19T05:11Z"
   }
  ],
  "IND": [
@@ -435,6 +425,26 @@
  ],
  "LAC": [
   {
+   "id": "4431690",
+   "name": "Zeke Nnaji",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Not Injury Related",
+   "return": "2026-12-20",
+   "comment": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
+   "date": "2026-12-19T05:11Z"
+  },
+  {
+   "id": "3064290",
+   "name": "Aaron Gordon",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Not Injury Related",
+   "return": "2026-12-20",
+   "comment": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-19T05:11Z"
+  },
+  {
    "id": "3913176",
    "name": "Brandon Ingram",
    "pos": "F",
@@ -453,26 +463,6 @@
    "return": "2026-12-20",
    "comment": "Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
    "date": "2026-12-19T02:03Z"
-  },
-  {
-   "id": "3064290",
-   "name": "Aaron Gordon",
-   "pos": "F",
-   "status": "Out",
-   "type": "Not Injury Related",
-   "return": "2026-12-20",
-   "comment": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-18T22:43Z"
-  },
-  {
-   "id": "4431690",
-   "name": "Zeke Nnaji",
-   "pos": "F",
-   "status": "Out",
-   "type": "Not Injury Related",
-   "return": "2026-12-20",
-   "comment": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
-   "date": "2026-12-17T22:16Z"
   },
   {
    "id": "6580",
@@ -522,11 +512,11 @@
    "id": "4593016",
    "name": "Quinten Post",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-20",
    "comment": "Post (ankle) has been ruled out for Friday's game against Houston.",
-   "date": "2026-12-19T00:32Z"
+   "date": "2026-12-19T05:10Z"
   },
   {
    "id": "5231919",
@@ -591,56 +581,56 @@
  ],
  "MIA": [
   {
-   "id": "4278053",
-   "name": "Davion Mitchell",
-   "pos": "G",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2026-12-20",
-   "comment": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
-   "date": "2026-12-18T23:20Z"
-  },
-  {
    "id": "3059319",
    "name": "Andrew Wiggins",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Personal",
    "return": "2026-12-20",
    "comment": "Wiggins (personal) is out for Friday's game against the Clippers.",
-   "date": "2026-12-18T18:06Z"
+   "date": "2026-12-19T05:12Z"
+  },
+  {
+   "id": "4278053",
+   "name": "Davion Mitchell",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Hamstring",
+   "return": "2026-12-20",
+   "comment": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
+   "date": "2026-12-19T05:12Z"
   }
  ],
  "MIL": [
   {
-   "id": "2991043",
-   "name": "Caris LeVert",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-20",
-   "comment": "LeVert (knee) won't play Friday against the Suns.",
-   "date": "2026-12-19T00:10Z"
-  },
-  {
    "id": "4395725",
    "name": "Tyler Herro",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Foot",
    "return": "2026-12-20",
    "comment": "Herro (foot) has been ruled out for Friday's game against the Suns.",
-   "date": "2026-12-19T00:09Z"
+   "date": "2026-12-19T05:03Z"
   },
   {
    "id": "5164559",
    "name": "Nate Ament",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-20",
    "comment": "Ament (back) is listed as out for Friday's game against the Suns.",
-   "date": "2026-12-18T19:03Z"
+   "date": "2026-12-19T05:03Z"
+  },
+  {
+   "id": "2991043",
+   "name": "Caris LeVert",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-20",
+   "comment": "LeVert (knee) won't play Friday against the Suns.",
+   "date": "2026-12-19T05:02Z"
   },
   {
    "id": "4432848",
@@ -710,11 +700,11 @@
    "id": "4576086",
    "name": "Bryce McGowens",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2026-12-20",
    "comment": "McGowens (illness) is out for Friday's game against the Kings.",
-   "date": "2026-12-18T18:33Z"
+   "date": "2026-12-19T05:09Z"
   },
   {
    "id": "4683634",
@@ -866,11 +856,11 @@
    "id": "4277847",
    "name": "Wendell Carter Jr.",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-19",
    "comment": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
-   "date": "2026-12-18T23:07Z"
+   "date": "2026-12-19T04:55Z"
   },
   {
    "id": "5214637",
@@ -954,7 +944,17 @@
    "type": "Back",
    "return": "2026-12-20",
    "comment": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-19T04:50Z"
+   "date": "2026-12-19T05:13Z"
+  },
+  {
+   "id": "4278585",
+   "name": "Collin Gillespie",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-20",
+   "comment": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
+   "date": "2026-12-19T05:00Z"
   },
   {
    "id": "3155526",
@@ -975,16 +975,6 @@
    "return": "2026-12-20",
    "comment": "Peat (ankle) has been ruled out for Friday's game against the Bucks.",
    "date": "2026-12-17T23:27Z"
-  },
-  {
-   "id": "4278585",
-   "name": "Collin Gillespie",
-   "pos": "G",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-20",
-   "comment": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
-   "date": "2026-12-17T23:18Z"
   },
   {
    "id": "4701232",
@@ -1054,11 +1044,11 @@
    "id": "4594327",
    "name": "Keegan Murray",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-20",
    "comment": "Murray (ankle) is listed as out for Friday's game against New Orleans.",
-   "date": "2026-12-17T22:52Z"
+   "date": "2026-12-19T05:09Z"
   },
   {
    "id": "3907387",
@@ -1229,5 +1219,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-19T05:05:54.921593+00:00"
+ "_updated": "2026-12-19T05:35:17.385639+00:00"
 }
