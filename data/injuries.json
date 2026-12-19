@@ -99,24 +99,24 @@
  ],
  "CHI": [
   {
-   "id": "4395626",
-   "name": "Tre Jones",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-19",
-   "comment": "Jones (illness) has been upgraded to probable ahead of Saturday's matchup with the Mavericks.",
-   "date": "2026-12-19T23:26Z"
+   "id": "5242496",
+   "name": "Noa Essengue",
+   "pos": "F",
+   "status": "Out",
+   "type": "Pelvis",
+   "return": "2026-12-21",
+   "comment": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+   "date": "2026-12-19T23:46Z"
   },
   {
-   "id": "2595516",
-   "name": "Norman Powell",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": null,
-   "return": null,
-   "comment": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
-   "date": "2026-12-19T19:47Z"
+   "id": "4397189",
+   "name": "Jalen Smith",
+   "pos": "F",
+   "status": "Out",
+   "type": "Calf",
+   "return": "2026-12-21",
+   "comment": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+   "date": "2026-12-19T23:44Z"
   },
   {
    "id": "4431687",
@@ -127,26 +127,6 @@
    "return": "2026-12-19",
    "comment": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
    "date": "2026-12-19T19:44Z"
-  },
-  {
-   "id": "4397189",
-   "name": "Jalen Smith",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Calf",
-   "return": "2026-12-19",
-   "comment": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas.",
-   "date": "2026-12-19T19:43Z"
-  },
-  {
-   "id": "5242496",
-   "name": "Noa Essengue",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Pelvis",
-   "return": "2026-12-19",
-   "comment": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion.",
-   "date": "2026-12-19T19:36Z"
   },
   {
    "id": "4871145",
@@ -1239,5 +1219,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-19T23:43:26.965464+00:00"
+ "_updated": "2026-12-19T23:52:13.527135+00:00"
 }
