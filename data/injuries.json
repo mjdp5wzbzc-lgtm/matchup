@@ -102,21 +102,21 @@
    "id": "5242496",
    "name": "Noa Essengue",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Pelvis",
    "return": "2026-12-21",
    "comment": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-19T23:46Z"
+   "date": "2026-12-20T15:27Z"
   },
   {
    "id": "4397189",
    "name": "Jalen Smith",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Calf",
    "return": "2026-12-21",
    "comment": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-19T23:44Z"
+   "date": "2026-12-20T15:26Z"
   },
   {
    "id": "5095151",
@@ -142,6 +142,16 @@
   }
  ],
  "DAL": [
+  {
+   "id": "6442",
+   "name": "Kyrie Irving",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-22",
+   "comment": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+   "date": "2026-12-20T15:28Z"
+  },
   {
    "id": "5279129",
    "name": "Sergio de Larrea",
@@ -173,16 +183,6 @@
    "date": "2026-12-18T23:18Z"
   },
   {
-   "id": "6442",
-   "name": "Kyrie Irving",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-22",
-   "comment": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
-   "date": "2026-12-18T22:56Z"
-  },
-  {
    "id": "4278078",
    "name": "P.J. Washington",
    "pos": "F",
@@ -208,11 +208,11 @@
    "id": "4698719",
    "name": "Trevon Brazile",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Thumb",
    "return": "2026-12-21",
    "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-   "date": "2026-12-19T00:20Z"
+   "date": "2026-12-20T15:30Z"
   }
  ],
  "DET": [
@@ -467,24 +467,34 @@
  ],
  "LAL": [
   {
-   "id": "3907498",
-   "name": "Matisse Thybulle",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-21",
-   "comment": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
-   "date": "2026-12-20T00:41Z"
-  },
-  {
    "id": "5060631",
    "name": "Adou Thiero",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Face",
    "return": "2026-12-21",
    "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
-   "date": "2026-12-20T00:37Z"
+   "date": "2026-12-20T15:30Z"
+  },
+  {
+   "id": "3907498",
+   "name": "Matisse Thybulle",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-21",
+   "comment": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
+   "date": "2026-12-20T15:29Z"
+  },
+  {
+   "id": "3945274",
+   "name": "Luka Doncic",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Calf",
+   "return": "2026-12-21",
+   "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+   "date": "2026-12-20T15:29Z"
   },
   {
    "id": "4683774",
@@ -495,19 +505,19 @@
    "return": "2026-12-21",
    "comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
    "date": "2026-12-19T20:13Z"
-  },
-  {
-   "id": "3945274",
-   "name": "Luka Doncic",
-   "pos": "G",
-   "status": "Out",
-   "type": "Calf",
-   "return": "2026-12-21",
-   "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
-   "date": "2026-12-19T20:10Z"
   }
  ],
  "MEM": [
+  {
+   "id": "5041935",
+   "name": "Cameron Boozer",
+   "pos": "F",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-21",
+   "comment": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
+   "date": "2026-12-20T16:03Z"
+  },
   {
    "id": "5231919",
    "name": "Karim Lopez",
@@ -529,22 +539,12 @@
    "date": "2026-12-19T23:29Z"
   },
   {
-   "id": "5041935",
-   "name": "Cameron Boozer",
-   "pos": "F",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-20",
-   "comment": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
-   "date": "2026-12-19T23:26Z"
-  },
-  {
    "id": "4596528",
    "name": "Lawson Lovering",
    "pos": "C",
    "status": "Day-To-Day",
    "type": "Toe",
-   "return": "2026-12-19",
+   "return": "2026-12-21",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
    "date": "2026-12-15T15:22Z"
   },
@@ -856,11 +856,11 @@
    "id": "4348700",
    "name": "Goga Bitadze",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Shoulder",
    "return": "2026-12-21",
    "comment": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
-   "date": "2026-12-20T02:47Z"
+   "date": "2026-12-20T15:25Z"
   },
   {
    "id": "5214637",
@@ -915,6 +915,26 @@
  ],
  "PHI": [
   {
+   "id": "4870562",
+   "name": "Dominick Barlow",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Illness",
+   "return": "2026-12-21",
+   "comment": "Barlow will come off the bench in Monday's game against the Magic, Kris Rhim reports.",
+   "date": "2026-12-20T17:15Z"
+  },
+  {
+   "id": "3059318",
+   "name": "Joel Embiid",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-21",
+   "comment": "Embiid racked up 30 points (11-19 FG, 1-5 3Pt, 7-8 FT), three rebounds, one assist and three steals over 31 minutes during Thursday's 111-108 win over Dallas.",
+   "date": "2026-12-20T17:11Z"
+  },
+  {
    "id": "4432446",
    "name": "Jabari Walker",
    "pos": "F",
@@ -944,7 +964,7 @@
    "type": "Back",
    "return": "2026-12-20",
    "comment": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
-   "date": "2026-12-20T11:02Z"
+   "date": "2026-12-20T17:11Z"
   },
   {
    "id": "5041953",
@@ -1229,5 +1249,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-20T12:08:53.438845+00:00"
+ "_updated": "2026-12-20T17:18:19.854586+00:00"
 }
