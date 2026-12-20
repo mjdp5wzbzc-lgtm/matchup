@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:52:13.303155+00:00",
+ "generated": "2026-12-20T03:42:05.791063+00:00",
  "days": [
   {
    "date": "2026-12-19",
@@ -9,11 +9,11 @@
      "start": "2026-12-19T23:00Z",
      "home": "CHA",
      "away": "POR",
-     "state": "in",
-     "detail": "5:21 - 2nd",
+     "state": "post",
+     "detail": "Final/OT",
      "score": {
-      "home": "39",
-      "away": "37"
+      "home": "108",
+      "away": "119"
      }
     },
     {
@@ -21,11 +21,11 @@
      "start": "2026-12-20T00:00Z",
      "home": "ATL",
      "away": "ORL",
-     "state": "pre",
-     "detail": "12/19 - 7:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "99",
+      "away": "91"
      }
     },
     {
@@ -33,11 +33,11 @@
      "start": "2026-12-20T01:00Z",
      "home": "DAL",
      "away": "CHI",
-     "state": "pre",
-     "detail": "12/19 - 8:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "128",
+      "away": "107"
      }
     },
     {
@@ -45,11 +45,11 @@
      "start": "2026-12-20T02:00Z",
      "home": "DEN",
      "away": "LAL",
-     "state": "pre",
-     "detail": "12/19 - 9:00 PM EST",
+     "state": "in",
+     "detail": "5:00 - 3rd",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "76",
+      "away": "78"
      }
     }
    ]

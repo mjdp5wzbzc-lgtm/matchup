@@ -119,26 +119,6 @@
    "date": "2026-12-19T23:44Z"
   },
   {
-   "id": "4431687",
-   "name": "Patrick Williams",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Hamstring",
-   "return": "2026-12-19",
-   "comment": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
-   "date": "2026-12-19T19:44Z"
-  },
-  {
-   "id": "4871145",
-   "name": "Josh Giddey",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Shoulder",
-   "return": "2026-12-19",
-   "comment": "Giddey (shoulder) is listed as probable for Saturday's game in Dallas.",
-   "date": "2026-12-19T19:36Z"
-  },
-  {
    "id": "5095151",
    "name": "Caleb Wilson",
    "pos": "F",
@@ -373,14 +353,14 @@
  ],
  "IND": [
   {
-   "id": "4396993",
-   "name": "Tyrese Haliburton",
+   "id": "5105854",
+   "name": "Braden Smith",
    "pos": "G",
-   "status": "Out",
-   "type": "Hamstring",
-   "return": "2027-01-09",
-   "comment": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
-   "date": "2026-12-19T00:26Z"
+   "status": "Day-To-Day",
+   "type": "Shoulder",
+   "return": "2026-12-20",
+   "comment": "Smith (shoulder) is listed as questionable for Sunday's game against the Clippers.",
+   "date": "2026-12-20T01:08Z"
   },
   {
    "id": "5157066",
@@ -389,8 +369,18 @@
    "status": "Out",
    "type": "Knee",
    "return": "2026-12-20",
-   "comment": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
-   "date": "2026-12-17T18:23Z"
+   "comment": "Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers.",
+   "date": "2026-12-20T01:05Z"
+  },
+  {
+   "id": "4396993",
+   "name": "Tyrese Haliburton",
+   "pos": "G",
+   "status": "Out",
+   "type": "Hamstring",
+   "return": "2027-01-09",
+   "comment": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
+   "date": "2026-12-19T00:26Z"
   },
   {
    "id": "4592829",
@@ -415,34 +405,14 @@
  ],
  "LAC": [
   {
-   "id": "4431690",
-   "name": "Zeke Nnaji",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Not Injury Related",
+   "id": "5108024",
+   "name": "Yanic Konan Niederhauser",
+   "pos": "C",
+   "status": "Out",
+   "type": "Toe",
    "return": "2026-12-20",
-   "comment": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
-   "date": "2026-12-19T05:11Z"
-  },
-  {
-   "id": "3064290",
-   "name": "Aaron Gordon",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Not Injury Related",
-   "return": "2026-12-20",
-   "comment": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-19T05:11Z"
-  },
-  {
-   "id": "3913176",
-   "name": "Brandon Ingram",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Head",
-   "return": "2026-12-20",
-   "comment": "Ingram won't return to Friday's game against the Heat after suffering a head contusion, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-19T03:00Z"
+   "comment": "Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers.",
+   "date": "2026-12-20T01:43Z"
   },
   {
    "id": "4432170",
@@ -451,8 +421,28 @@
    "status": "Day-To-Day",
    "type": "Head",
    "return": "2026-12-20",
-   "comment": "Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-19T02:03Z"
+   "comment": "Jackson (head) is listed as questionable for Sunday's game against the Pacers.",
+   "date": "2026-12-20T01:36Z"
+  },
+  {
+   "id": "3913176",
+   "name": "Brandon Ingram",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Head",
+   "return": "2026-12-20",
+   "comment": "Ingram (head) is questionable for Sunday's game against the Pacers.",
+   "date": "2026-12-20T01:29Z"
+  },
+  {
+   "id": "3064290",
+   "name": "Aaron Gordon",
+   "pos": "F",
+   "status": "Out",
+   "type": "Not Injury Related",
+   "return": "2026-12-21",
+   "comment": "Gordon (reconditioning) is out for Sunday's game against the Pacers.",
+   "date": "2026-12-20T01:25Z"
   },
   {
    "id": "6580",
@@ -477,24 +467,24 @@
  ],
  "LAL": [
   {
-   "id": "5060631",
-   "name": "Adou Thiero",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Face",
-   "return": "2026-12-19",
-   "comment": "Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.",
-   "date": "2026-12-19T20:17Z"
-  },
-  {
    "id": "3907498",
    "name": "Matisse Thybulle",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Knee",
-   "return": "2026-12-19",
-   "comment": "Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports.",
-   "date": "2026-12-19T20:14Z"
+   "return": "2026-12-21",
+   "comment": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
+   "date": "2026-12-20T00:41Z"
+  },
+  {
+   "id": "5060631",
+   "name": "Adou Thiero",
+   "pos": "F",
+   "status": "Out",
+   "type": "Face",
+   "return": "2026-12-21",
+   "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
+   "date": "2026-12-20T00:37Z"
   },
   {
    "id": "4683774",
@@ -863,6 +853,16 @@
  ],
  "ORL": [
   {
+   "id": "4348700",
+   "name": "Goga Bitadze",
+   "pos": "C",
+   "status": "Out",
+   "type": "Shoulder",
+   "return": "2026-12-21",
+   "comment": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
+   "date": "2026-12-20T02:47Z"
+  },
+  {
    "id": "5214637",
    "name": "Noah Penda",
    "pos": "F",
@@ -943,18 +943,28 @@
    "status": "Out",
    "type": "Back",
    "return": "2026-12-20",
-   "comment": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-19T23:38Z"
+   "comment": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
+   "date": "2026-12-20T03:02Z"
+  },
+  {
+   "id": "5041953",
+   "name": "Koa Peat",
+   "pos": "F",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-21",
+   "comment": "Peat (ankle) has been ruled out for Sunday's game against the Grizzlies.",
+   "date": "2026-12-19T23:57Z"
   },
   {
    "id": "4278585",
    "name": "Collin Gillespie",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-20",
-   "comment": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
-   "date": "2026-12-19T05:00Z"
+   "return": "2026-12-21",
+   "comment": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis.",
+   "date": "2026-12-19T23:55Z"
   },
   {
    "id": "3155526",
@@ -963,18 +973,8 @@
    "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-12-20",
-   "comment": "Brooks (knee) has been ruled out for the remainder of Friday's game against Milwaukee, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-19T02:24Z"
-  },
-  {
-   "id": "5041953",
-   "name": "Koa Peat",
-   "pos": "F",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-20",
-   "comment": "Peat (ankle) has been ruled out for Friday's game against the Bucks.",
-   "date": "2026-12-17T23:27Z"
+   "comment": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies.",
+   "date": "2026-12-19T23:52Z"
   },
   {
    "id": "4701232",
@@ -1042,6 +1042,16 @@
   }
  ],
  "SA": [
+  {
+   "id": "6440",
+   "name": "Tobias Harris",
+   "pos": "F",
+   "status": "Out",
+   "type": "Calf",
+   "return": "2026-12-21",
+   "comment": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports.",
+   "date": "2026-12-20T00:07Z"
+  },
   {
    "id": "5101845",
    "name": "Jayden Quaintance",
@@ -1219,5 +1229,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-19T23:52:13.527135+00:00"
+ "_updated": "2026-12-20T03:42:06.267161+00:00"
 }
