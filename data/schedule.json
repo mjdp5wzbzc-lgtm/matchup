@@ -1,59 +1,6 @@
 {
- "generated": "2026-12-20T04:55:14.421715+00:00",
+ "generated": "2026-12-20T12:08:53.259304+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "games": [
-    {
-     "id": "401910145",
-     "start": "2026-12-19T23:00Z",
-     "home": "CHA",
-     "away": "POR",
-     "state": "post",
-     "detail": "Final/OT",
-     "score": {
-      "home": "108",
-      "away": "119"
-     }
-    },
-    {
-     "id": "401910146",
-     "start": "2026-12-20T00:00Z",
-     "home": "ATL",
-     "away": "ORL",
-     "state": "post",
-     "detail": "Final",
-     "score": {
-      "home": "99",
-      "away": "91"
-     }
-    },
-    {
-     "id": "401910147",
-     "start": "2026-12-20T01:00Z",
-     "home": "DAL",
-     "away": "CHI",
-     "state": "post",
-     "detail": "Final",
-     "score": {
-      "home": "128",
-      "away": "107"
-     }
-    },
-    {
-     "id": "401910148",
-     "start": "2026-12-20T02:00Z",
-     "home": "DEN",
-     "away": "LAL",
-     "state": "post",
-     "detail": "Final",
-     "score": {
-      "home": "106",
-      "away": "114"
-     }
-    }
-   ]
-  },
   {
    "date": "2026-12-20",
    "games": [
