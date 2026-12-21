@@ -218,11 +218,11 @@
    "id": "4698719",
    "name": "Trevon Brazile",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Thumb",
-   "return": "2026-12-21",
-   "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-   "date": "2026-12-20T15:30Z"
+   "return": "2026-12-23",
+   "comment": "Brazile (thumb) is out for Monday's game against the Clippers.",
+   "date": "2026-12-21T01:10Z"
   }
  ],
  "DET": [
@@ -259,14 +259,14 @@
  ],
  "GS": [
   {
-   "id": "4997536",
-   "name": "Gui Santos",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Pelvis",
-   "return": "2026-12-20",
-   "comment": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
-   "date": "2026-12-20T18:54Z"
+   "id": "4066436",
+   "name": "De'Anthony Melton",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-22",
+   "comment": "Melton (knee) is listed as out for Sunday's game versus Milwaukee.",
+   "date": "2026-12-21T00:20Z"
   },
   {
    "id": "6589",
@@ -277,26 +277,6 @@
    "return": "2026-12-22",
    "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
    "date": "2026-12-20T18:51Z"
-  },
-  {
-   "id": "4066436",
-   "name": "De'Anthony Melton",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Knee",
-   "return": "2026-12-20",
-   "comment": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
-   "date": "2026-12-19T23:09Z"
-  },
-  {
-   "id": "3975",
-   "name": "Stephen Curry",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Elbow",
-   "return": "2026-12-20",
-   "comment": "Curry (elbow) is questionable for Sunday's game against the Bucks.",
-   "date": "2026-12-19T22:59Z"
   },
   {
    "id": "4432171",
@@ -356,21 +336,11 @@
    "id": "5105854",
    "name": "Braden Smith",
    "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Shoulder",
-   "return": "2026-12-20",
-   "comment": "Smith (shoulder) is listed as questionable for Sunday's game against the Clippers.",
-   "date": "2026-12-20T01:08Z"
-  },
-  {
-   "id": "5157066",
-   "name": "Johnny Furphy",
-   "pos": "G",
    "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-20",
-   "comment": "Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers.",
-   "date": "2026-12-20T01:05Z"
+   "type": "Shoulder",
+   "return": "2026-12-21",
+   "comment": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+   "date": "2026-12-21T02:55Z"
   },
   {
    "id": "4396993",
@@ -405,6 +375,16 @@
  ],
  "LAC": [
   {
+   "id": "4432170",
+   "name": "Isaiah Jackson",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Illness",
+   "return": "2026-12-21",
+   "comment": "Jackson will not return to Sunday's game against the Pacers due to an illness, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-21T04:33Z"
+  },
+  {
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
    "pos": "C",
@@ -413,26 +393,6 @@
    "return": "2026-12-21",
    "comment": "Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.",
    "date": "2026-12-20T20:33Z"
-  },
-  {
-   "id": "3913176",
-   "name": "Brandon Ingram",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Head",
-   "return": "2026-12-20",
-   "comment": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports.",
-   "date": "2026-12-20T20:27Z"
-  },
-  {
-   "id": "4432170",
-   "name": "Isaiah Jackson",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Head",
-   "return": "2026-12-20",
-   "comment": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports.",
-   "date": "2026-12-20T20:26Z"
   },
   {
    "id": "3064290",
@@ -467,44 +427,24 @@
  ],
  "LAL": [
   {
-   "id": "5060631",
-   "name": "Adou Thiero",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Face",
-   "return": "2026-12-21",
-   "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
-   "date": "2026-12-20T15:30Z"
-  },
-  {
    "id": "3907498",
    "name": "Matisse Thybulle",
    "pos": "G",
    "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-12-21",
-   "comment": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
-   "date": "2026-12-20T15:29Z"
+   "comment": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+   "date": "2026-12-21T01:20Z"
   },
   {
-   "id": "3945274",
-   "name": "Luka Doncic",
-   "pos": "G",
+   "id": "5060631",
+   "name": "Adou Thiero",
+   "pos": "F",
    "status": "Day-To-Day",
-   "type": "Calf",
+   "type": "Face",
    "return": "2026-12-21",
-   "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
-   "date": "2026-12-20T15:29Z"
-  },
-  {
-   "id": "4683774",
-   "name": "Bronny James",
-   "pos": "G",
-   "status": "Out",
-   "type": "Illness",
-   "return": "2026-12-21",
-   "comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
-   "date": "2026-12-19T20:13Z"
+   "comment": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+   "date": "2026-12-21T01:16Z"
   }
  ],
  "MEM": [
@@ -732,7 +672,7 @@
    "pos": "G",
    "status": "Day-To-Day",
    "type": "Knee",
-   "return": "2026-12-20",
+   "return": "2026-12-21",
    "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
    "date": "2026-12-16T17:28Z"
   }
@@ -1009,6 +949,16 @@
  ],
  "POR": [
   {
+   "id": "3995",
+   "name": "Jrue Holiday",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Shoulder",
+   "return": "2026-12-21",
+   "comment": "Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.",
+   "date": "2026-12-21T01:34Z"
+  },
+  {
    "id": "6606",
    "name": "Damian Lillard",
    "pos": "G",
@@ -1062,16 +1012,6 @@
   }
  ],
  "SA": [
-  {
-   "id": "6440",
-   "name": "Tobias Harris",
-   "pos": "F",
-   "status": "Out",
-   "type": "Calf",
-   "return": "2026-12-21",
-   "comment": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports.",
-   "date": "2026-12-20T00:07Z"
-  },
   {
    "id": "5101845",
    "name": "Jayden Quaintance",
@@ -1209,5 +1149,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-21T00:11:46.268158+00:00"
+ "_updated": "2026-12-21T05:33:40.898616+00:00"
 }
