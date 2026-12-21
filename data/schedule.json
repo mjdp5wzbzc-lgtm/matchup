@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:33:24.047238+00:00",
+ "generated": "2026-12-21T00:11:46.027962+00:00",
  "days": [
   {
    "date": "2026-12-20",
@@ -9,11 +9,11 @@
      "start": "2026-12-20T20:00Z",
      "home": "BKN",
      "away": "WSH",
-     "state": "in",
-     "detail": "7:08 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "61",
-      "away": "58"
+      "home": "105",
+      "away": "102"
      }
     },
     {
@@ -21,11 +21,11 @@
      "start": "2026-12-20T20:30Z",
      "home": "TOR",
      "away": "HOU",
-     "state": "in",
-     "detail": "1:42 - 2nd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "45",
-      "away": "53"
+      "home": "108",
+      "away": "106"
      }
     },
     {
@@ -33,11 +33,11 @@
      "start": "2026-12-20T21:00Z",
      "home": "MEM",
      "away": "PHX",
-     "state": "in",
-     "detail": "2:00 - 1st",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "18",
-      "away": "17"
+      "home": "96",
+      "away": "105"
      }
     },
     {
@@ -45,11 +45,11 @@
      "start": "2026-12-20T23:00Z",
      "home": "CLE",
      "away": "UTAH",
-     "state": "pre",
-     "detail": "12/20 - 6:00 PM EST",
+     "state": "in",
+     "detail": "Halftime",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "65",
+      "away": "62"
      }
     },
     {
@@ -57,11 +57,11 @@
      "start": "2026-12-20T23:00Z",
      "home": "MIA",
      "away": "SAC",
-     "state": "pre",
-     "detail": "12/20 - 6:00 PM EST",
+     "state": "in",
+     "detail": "Halftime",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "66",
+      "away": "57"
      }
     },
     {
@@ -69,10 +69,10 @@
      "start": "2026-12-21T00:00Z",
      "home": "ATL",
      "away": "OKC",
-     "state": "pre",
-     "detail": "12/20 - 7:00 PM EST",
+     "state": "in",
+     "detail": "11:35 - 1st",
      "score": {
-      "home": "0",
+      "home": "2",
       "away": "0"
      }
     },
@@ -81,11 +81,11 @@
      "start": "2026-12-21T00:00Z",
      "home": "NO",
      "away": "SA",
-     "state": "pre",
-     "detail": "12/20 - 7:00 PM EST",
+     "state": "in",
+     "detail": "11:21 - 1st",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "2",
+      "away": "2"
      }
     },
     {
