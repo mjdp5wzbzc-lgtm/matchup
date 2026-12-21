@@ -66,14 +66,54 @@
    "id": "4397424",
    "name": "Neemias Queta",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-12-23",
    "comment": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
-   "date": "2026-12-20T23:18Z"
+   "date": "2026-12-21T15:26Z"
   }
  ],
  "BKN": [
+  {
+   "id": "4432194",
+   "name": "Day'Ron Sharpe",
+   "pos": "C",
+   "status": "Out",
+   "type": "Hip",
+   "return": "2026-12-23",
+   "comment": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
+   "date": "2026-12-21T21:38Z"
+  },
+  {
+   "id": "5175643",
+   "name": "Egor Demin",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Hip",
+   "return": "2026-12-21",
+   "comment": "Demin is listed as probable for Monday's game against Portland due to a right hip contusion.",
+   "date": "2026-12-21T18:32Z"
+  },
+  {
+   "id": "5101761",
+   "name": "Mikel Brown Jr.",
+   "pos": "G",
+   "status": "Out",
+   "type": "Rest",
+   "return": "2026-12-23",
+   "comment": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.",
+   "date": "2026-12-21T18:20Z"
+  },
+  {
+   "id": "4397688",
+   "name": "Trey Murphy III",
+   "pos": "F",
+   "status": "Out",
+   "type": "Rest",
+   "return": "2026-12-23",
+   "comment": "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers.",
+   "date": "2026-12-21T18:18Z"
+  },
   {
    "id": "5279130",
    "name": "Nolan Traore",
@@ -92,7 +132,7 @@
    "pos": "G",
    "status": "Out",
    "type": "Hamstring",
-   "return": "2026-12-23",
+   "return": "2026-12-29",
    "comment": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
    "date": "2026-12-20T22:08Z"
   }
@@ -141,6 +181,16 @@
  ],
  "CLE": [
   {
+   "id": "4576087",
+   "name": "Peyton Watson",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Back",
+   "return": "2026-12-21",
+   "comment": "Watson is listed as questionable for Monday's game against the Knicks due to lower-back soreness.",
+   "date": "2026-12-21T17:35Z"
+  },
+  {
    "id": "5106268",
    "name": "Nae'Qwan Tomlin",
    "pos": "F",
@@ -156,11 +206,21 @@
    "id": "6442",
    "name": "Kyrie Irving",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Knee",
-   "return": "2026-12-22",
-   "comment": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
-   "date": "2026-12-20T15:28Z"
+   "return": "2026-12-26",
+   "comment": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",
+   "date": "2026-12-21T17:13Z"
+  },
+  {
+   "id": "4683688",
+   "name": "Dereck Lively II",
+   "pos": "C",
+   "status": "Out",
+   "type": "Foot",
+   "return": "2026-12-26",
+   "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
+   "date": "2026-12-21T15:08Z"
   },
   {
    "id": "5279129",
@@ -201,16 +261,6 @@
    "return": "2026-12-26",
    "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
    "date": "2026-12-16T23:07Z"
-  },
-  {
-   "id": "4683688",
-   "name": "Dereck Lively II",
-   "pos": "C",
-   "status": "Out",
-   "type": "Foot",
-   "return": "2026-12-26",
-   "comment": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
-   "date": "2026-12-07T15:11Z"
   }
  ],
  "DEN": [
@@ -230,11 +280,11 @@
    "id": "4433621",
    "name": "Jalen Duren",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Hamstring",
    "return": "2026-12-22",
    "comment": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
-   "date": "2026-12-20T18:34Z"
+   "date": "2026-12-21T15:26Z"
   },
   {
    "id": "4432166",
@@ -259,6 +309,16 @@
  ],
  "GS": [
   {
+   "id": "6589",
+   "name": "Draymond Green",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Abdomen",
+   "return": "2026-12-22",
+   "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
+   "date": "2026-12-21T15:26Z"
+  },
+  {
    "id": "4066436",
    "name": "De'Anthony Melton",
    "pos": "G",
@@ -267,16 +327,6 @@
    "return": "2026-12-22",
    "comment": "Melton (knee) is listed as out for Sunday's game versus Milwaukee.",
    "date": "2026-12-21T00:20Z"
-  },
-  {
-   "id": "6589",
-   "name": "Draymond Green",
-   "pos": "F",
-   "status": "Out",
-   "type": "Abdomen",
-   "return": "2026-12-22",
-   "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
-   "date": "2026-12-20T18:51Z"
   },
   {
    "id": "4432171",
@@ -311,6 +361,16 @@
  ],
  "HOU": [
   {
+   "id": "2991235",
+   "name": "Steven Adams",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Back",
+   "return": "2026-12-23",
+   "comment": "Adams (back) won't play Sunday in Toronto.",
+   "date": "2026-12-21T15:19Z"
+  },
+  {
    "id": "4432639",
    "name": "Jabari Smith Jr.",
    "pos": "F",
@@ -319,28 +379,38 @@
    "return": "2026-12-23",
    "comment": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
    "date": "2026-12-20T22:10Z"
-  },
-  {
-   "id": "2991235",
-   "name": "Steven Adams",
-   "pos": "C",
-   "status": "Out",
-   "type": "Back",
-   "return": "2026-12-23",
-   "comment": "Adams (back) won't play Sunday in Toronto.",
-   "date": "2026-12-19T22:26Z"
   }
  ],
  "IND": [
+  {
+   "id": "5157066",
+   "name": "Johnny Furphy",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-21",
+   "comment": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.",
+   "date": "2026-12-21T21:11Z"
+  },
+  {
+   "id": "2530530",
+   "name": "T.J. McConnell",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Hamstring",
+   "return": "2026-12-21",
+   "comment": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
+   "date": "2026-12-21T21:06Z"
+  },
   {
    "id": "5105854",
    "name": "Braden Smith",
    "pos": "G",
    "status": "Out",
-   "type": "Shoulder",
-   "return": "2026-12-21",
-   "comment": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
-   "date": "2026-12-21T02:55Z"
+   "type": "Illness",
+   "return": "2026-12-23",
+   "comment": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
+   "date": "2026-12-21T21:05Z"
   },
   {
    "id": "4396993",
@@ -378,31 +448,21 @@
    "id": "4432170",
    "name": "Isaiah Jackson",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Illness",
-   "return": "2026-12-21",
-   "comment": "Jackson will not return to Sunday's game against the Pacers due to an illness, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-21T04:33Z"
+   "return": "2026-12-23",
+   "comment": "Jackson (illness) has been ruled out for Monday's game against Denver.",
+   "date": "2026-12-21T20:38Z"
   },
   {
-   "id": "5108024",
-   "name": "Yanic Konan Niederhauser",
-   "pos": "C",
+   "id": "4396907",
+   "name": "Darius Garland",
+   "pos": "G",
    "status": "Out",
-   "type": "Toe",
-   "return": "2026-12-21",
-   "comment": "Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.",
-   "date": "2026-12-20T20:33Z"
-  },
-  {
-   "id": "3064290",
-   "name": "Aaron Gordon",
-   "pos": "F",
-   "status": "Out",
-   "type": "Not Injury Related",
-   "return": "2026-12-21",
-   "comment": "Gordon (reconditioning) is out for Sunday's game against the Pacers.",
-   "date": "2026-12-20T01:25Z"
+   "type": "Rest",
+   "return": "2026-12-23",
+   "comment": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
+   "date": "2026-12-21T20:33Z"
   },
   {
    "id": "6580",
@@ -427,6 +487,16 @@
  ],
  "LAL": [
   {
+   "id": "5060631",
+   "name": "Adou Thiero",
+   "pos": "F",
+   "status": "Out",
+   "type": "Face",
+   "return": "2026-12-23",
+   "comment": "Thiero (face) has been ruled out for Monday's game against the Pacers.",
+   "date": "2026-12-21T21:13Z"
+  },
+  {
    "id": "3907498",
    "name": "Matisse Thybulle",
    "pos": "G",
@@ -435,16 +505,6 @@
    "return": "2026-12-21",
    "comment": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
    "date": "2026-12-21T01:20Z"
-  },
-  {
-   "id": "5060631",
-   "name": "Adou Thiero",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Face",
-   "return": "2026-12-21",
-   "comment": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "date": "2026-12-21T01:16Z"
   }
  ],
  "MEM": [
@@ -455,8 +515,8 @@
    "status": "Out",
    "type": "Ankle",
    "return": "2026-12-21",
-   "comment": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
-   "date": "2026-12-20T16:03Z"
+   "comment": "Boozer (ankle) is listed as questionable for Monday's game against New Orleans.",
+   "date": "2026-12-21T19:18Z"
   },
   {
    "id": "5231919",
@@ -464,9 +524,9 @@
    "pos": "F",
    "status": "Out",
    "type": "Hamstring",
-   "return": "2026-12-21",
-   "comment": "Lopez (hamstring) has been ruled out for Sunday's game against Phoenix.",
-   "date": "2026-12-19T23:30Z"
+   "return": "2026-12-29",
+   "comment": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
+   "date": "2026-12-21T19:11Z"
   },
   {
    "id": "4593016",
@@ -474,9 +534,19 @@
    "pos": "C",
    "status": "Out",
    "type": "Ankle",
+   "return": "2026-12-23",
+   "comment": "Post (ankle) has been ruled out for Monday's game against New Orleans.",
+   "date": "2026-12-21T19:08Z"
+  },
+  {
+   "id": "4432810",
+   "name": "Isaiah Stewart",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Knee",
    "return": "2026-12-21",
-   "comment": "Post (ankle) has been ruled out for Sunday's game against the Suns.",
-   "date": "2026-12-19T23:29Z"
+   "comment": "Stewart (knee) is questionable for Monday's game against the Pelicans.",
+   "date": "2026-12-21T19:06Z"
   },
   {
    "id": "4596528",
@@ -524,43 +594,33 @@
    "id": "3059319",
    "name": "Andrew Wiggins",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-21",
-   "comment": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
-   "date": "2026-12-20T22:18Z"
+   "comment": "Wiggins (back) is listed as questionable for Monday's game against the Bulls.",
+   "date": "2026-12-21T18:04Z"
   }
  ],
  "MIL": [
-  {
-   "id": "4395725",
-   "name": "Tyler Herro",
-   "pos": "G",
-   "status": "Out",
-   "type": "Back",
-   "return": "2026-12-21",
-   "comment": "Herro (back) is listed as out for Sunday's game against the Warriors.",
-   "date": "2026-12-21T00:06Z"
-  },
   {
    "id": "2991043",
    "name": "Caris LeVert",
    "pos": "G",
    "status": "Out",
    "type": "Knee",
-   "return": "2026-12-21",
-   "comment": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
-   "date": "2026-12-20T18:07Z"
+   "return": "2026-12-23",
+   "comment": "LeVert (knee) has been ruled out for Monday's game against San Antonio due to left patellar tendinopathy.",
+   "date": "2026-12-21T19:33Z"
   },
   {
-   "id": "5164559",
-   "name": "Nate Ament",
+   "id": "3134907",
+   "name": "Kyle Kuzma",
    "pos": "F",
    "status": "Out",
-   "type": "Back",
-   "return": "2026-12-21",
-   "comment": "Ament (back) has been ruled out for Sunday's game against Golden State.",
-   "date": "2026-12-20T18:06Z"
+   "type": "Groin",
+   "return": "2026-12-23",
+   "comment": "Kuzma (adductor injury management) has been ruled out for Monday's game at San Antonio.",
+   "date": "2026-12-21T19:30Z"
   },
   {
    "id": "4432848",
@@ -568,9 +628,19 @@
    "pos": "F",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-21",
-   "comment": "Jaquez (ankle) won't play Sunday against the Warriors.",
-   "date": "2026-12-19T22:44Z"
+   "return": "2026-12-23",
+   "comment": "Jaquez (ankle) has been ruled out for Monday's game against the Spurs.",
+   "date": "2026-12-21T19:22Z"
+  },
+  {
+   "id": "4395725",
+   "name": "Tyler Herro",
+   "pos": "G",
+   "status": "Out",
+   "type": "Back",
+   "return": "2026-12-23",
+   "comment": "Herro (back) has been ruled out for Monday's game against the Spurs.",
+   "date": "2026-12-21T19:18Z"
   },
   {
    "id": "3133628",
@@ -585,6 +655,16 @@
  ],
  "MIN": [
   {
+   "id": "4592492",
+   "name": "Bones Hyland",
+   "pos": "G",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-23",
+   "comment": "Hyland (ankle) has been ruled out for Monday's game against the Suns.",
+   "date": "2026-12-21T18:30Z"
+  },
+  {
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
    "pos": "G",
@@ -593,16 +673,6 @@
    "return": "2026-12-21",
    "comment": "Shannon (wrist) is questionable for Monday's game against Phoenix.",
    "date": "2026-12-20T23:01Z"
-  },
-  {
-   "id": "4592492",
-   "name": "Bones Hyland",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-21",
-   "comment": "Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.",
-   "date": "2026-12-20T22:57Z"
   },
   {
    "id": "4594268",
@@ -640,11 +710,21 @@
    "id": "4431675",
    "name": "Trendon Watford",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-21",
-   "comment": "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",
-   "date": "2026-12-20T22:31Z"
+   "comment": "Watford (ankle) is listed as questionable for Monday's game against Memphis.",
+   "date": "2026-12-21T18:25Z"
+  },
+  {
+   "id": "4278104",
+   "name": "Michael Porter Jr.",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Illness",
+   "return": "2026-12-21",
+   "comment": "Porter (illness) is questionable for Monday's game against the Grizzlies.",
+   "date": "2026-12-21T18:24Z"
   },
   {
    "id": "4683634",
@@ -665,16 +745,6 @@
    "return": "2026-12-26",
    "comment": "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs.",
    "date": "2026-12-19T22:25Z"
-  },
-  {
-   "id": "5170947",
-   "name": "AJ Johnson",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Knee",
-   "return": "2026-12-21",
-   "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
-   "date": "2026-12-16T17:28Z"
   }
  ],
  "NY": [
@@ -734,21 +804,21 @@
    "id": "4432823",
    "name": "Jaylin Williams",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-22",
    "comment": "Williams (back) is out for Sunday's game against the Hawks.",
-   "date": "2026-12-20T22:34Z"
+   "date": "2026-12-21T15:24Z"
   },
   {
    "id": "2991350",
    "name": "Alex Caruso",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-22",
    "comment": "Caruso (ankle) is out for Sunday's game in Atlanta.",
-   "date": "2026-12-19T22:54Z"
+   "date": "2026-12-21T15:24Z"
   },
   {
    "id": "4900671",
@@ -803,6 +873,26 @@
  ],
  "ORL": [
   {
+   "id": "4432573",
+   "name": "Paolo Banchero",
+   "pos": "F",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-29",
+   "comment": "Banchero (ankle) has been ruled out for Monday's game against the Kings.",
+   "date": "2026-12-21T16:20Z"
+  },
+  {
+   "id": "4566434",
+   "name": "Franz Wagner",
+   "pos": "F",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-29",
+   "comment": "Wagner (ankle) has been ruled out for Monday's game against Sacramento.",
+   "date": "2026-12-21T16:18Z"
+  },
+  {
    "id": "4348700",
    "name": "Goga Bitadze",
    "pos": "C",
@@ -833,26 +923,6 @@
    "date": "2026-12-15T22:34Z"
   },
   {
-   "id": "4432573",
-   "name": "Paolo Banchero",
-   "pos": "F",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-23",
-   "comment": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.",
-   "date": "2026-12-15T22:33Z"
-  },
-  {
-   "id": "4566434",
-   "name": "Franz Wagner",
-   "pos": "F",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-23",
-   "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
-   "date": "2026-12-13T21:38Z"
-  },
-  {
    "id": "5107251",
    "name": "Izaiyah Nelson",
    "pos": "F",
@@ -868,11 +938,11 @@
    "id": "5099752",
    "name": "Rayan Rupert",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Personal",
-   "return": "2026-12-21",
-   "comment": "Rupert (personal) is listed as doubtful for Monday's game versus Charlotte.",
-   "date": "2026-12-20T22:18Z"
+   "return": "2026-12-23",
+   "comment": "Rupert (personal) has been ruled out for Monday's game against Charlotte.",
+   "date": "2026-12-21T17:50Z"
   },
   {
    "id": "3059318",
@@ -907,24 +977,14 @@
  ],
  "PHX": [
   {
-   "id": "3155526",
-   "name": "Dillon Brooks",
-   "pos": "F",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-21",
-   "comment": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-20T19:47Z"
-  },
-  {
    "id": "5041953",
    "name": "Koa Peat",
    "pos": "F",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-21",
-   "comment": "Peat (ankle) has been ruled out for Sunday's game against the Grizzlies.",
-   "date": "2026-12-19T23:57Z"
+   "return": "2026-12-23",
+   "comment": "Peat (ankle) has been ruled out for Monday's game against Minnesota due to left ankle bone edema.",
+   "date": "2026-12-21T19:37Z"
   },
   {
    "id": "4278585",
@@ -933,8 +993,18 @@
    "status": "Out",
    "type": "Ankle",
    "return": "2026-12-21",
-   "comment": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis.",
-   "date": "2026-12-19T23:55Z"
+   "comment": "Gillespie (ankle) is listed as doubtful for Monday's game at Minnesota.",
+   "date": "2026-12-21T19:36Z"
+  },
+  {
+   "id": "3155526",
+   "name": "Dillon Brooks",
+   "pos": "F",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-23",
+   "comment": "Brooks (knee) has been ruled out for Monday's game at Minnesota.",
+   "date": "2026-12-21T19:23Z"
   },
   {
    "id": "4701232",
@@ -996,9 +1066,9 @@
    "pos": "F",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-21",
-   "comment": "Murray (ankle) has been ruled out for Sunday's game against the Heat.",
-   "date": "2026-12-19T22:22Z"
+   "return": "2026-12-23",
+   "comment": "Murray (ankle) has been ruled out for Monday's game against the Magic.",
+   "date": "2026-12-21T17:51Z"
   },
   {
    "id": "3907387",
@@ -1012,6 +1082,26 @@
   }
  ],
  "SA": [
+  {
+   "id": "4395630",
+   "name": "Devin Vassell",
+   "pos": "G",
+   "status": "Out",
+   "type": "Hip",
+   "return": "2026-12-23",
+   "comment": "Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports.",
+   "date": "2026-12-21T18:02Z"
+  },
+  {
+   "id": "5104157",
+   "name": "Victor Wembanyama",
+   "pos": "F",
+   "status": "Out",
+   "type": "Rest",
+   "return": "2026-12-23",
+   "comment": "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.",
+   "date": "2026-12-21T18:00Z"
+  },
   {
    "id": "5101845",
    "name": "Jayden Quaintance",
@@ -1045,14 +1135,24 @@
  ],
  "TOR": [
   {
+   "id": "4431684",
+   "name": "Trayce Jackson-Davis",
+   "pos": "F",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-28",
+   "comment": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-21T21:33Z"
+  },
+  {
    "id": "3134908",
    "name": "Jakob Poeltl",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Oblique",
    "return": "2026-12-22",
-   "comment": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-20T19:10Z"
+   "comment": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-21T21:31Z"
   },
   {
    "id": "4433134",
@@ -1073,16 +1173,6 @@
    "return": "2027-02-26",
    "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
    "date": "2026-12-17T19:26Z"
-  },
-  {
-   "id": "4431684",
-   "name": "Trayce Jackson-Davis",
-   "pos": "F",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-22",
-   "comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-07T15:38Z"
   }
  ],
  "UTAH": [
@@ -1109,14 +1199,24 @@
  ],
  "WSH": [
   {
+   "id": "5144126",
+   "name": "Will Riley",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Toe",
+   "return": "2026-12-22",
+   "comment": "Riley (toe) is listed as questionable for Tuesday's game against the Raptors.",
+   "date": "2026-12-21T22:06Z"
+  },
+  {
    "id": "5238230",
    "name": "Tre Johnson",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-12-22",
-   "comment": "Johnson (knee) has been ruled out for Sunday's game against the Nets.",
-   "date": "2026-12-20T19:16Z"
+   "comment": "Johnson (knee) is listed as questionable for Tuesday's game against the Raptors.",
+   "date": "2026-12-21T22:04Z"
   },
   {
    "id": "4997537",
@@ -1149,5 +1249,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-21T15:09:11.899133+00:00"
+ "_updated": "2026-12-21T22:37:11.529195+00:00"
 }
