@@ -389,8 +389,8 @@
    "status": "Out",
    "type": "Hamstring",
    "return": "2026-12-23",
-   "comment": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
-   "date": "2026-12-22T02:19Z"
+   "comment": "McConnell (hamstring) is out for Monday's meeting with the Lakers.",
+   "date": "2026-12-22T02:18Z"
   },
   {
    "id": "5105854",
@@ -492,11 +492,11 @@
    "id": "5112087",
    "name": "Jaylen Wells",
    "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Undisclosed",
-   "return": "2026-12-21",
-   "comment": "Wells finished with eight points (3-5 FG, 2-3 3Pt), four rebounds and three assists across 20 minutes in Saturday's 136-103 win over Milwaukee.",
-   "date": "2026-12-22T02:23Z"
+   "status": "Out",
+   "type": "Neck",
+   "return": "2026-12-23",
+   "comment": "Wells (neck) did not return to Monday's 102-90 win over the Pelicans, finishing with seven points (3-4 FG, 1-2 3Pt), two rebounds and one turnover in 11 minutes.",
+   "date": "2026-12-22T04:05Z"
   },
   {
    "id": "5231919",
@@ -937,24 +937,24 @@
  ],
  "POR": [
   {
-   "id": "4279888",
-   "name": "Ja Morant",
-   "pos": "G",
-   "status": "Out",
-   "type": "Nose",
-   "return": "2026-12-23",
-   "comment": "Morant is questionable to return to Monday's game in Brooklyn due to a nose contusion.",
-   "date": "2026-12-22T02:28Z"
-  },
-  {
    "id": "4066211",
    "name": "Robert Williams III",
    "pos": "C",
    "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-12-21",
-   "comment": "Williams is questionable to return to Monday's game against the Nets due to a left knee injury.",
-   "date": "2026-12-22T01:54Z"
+   "comment": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
+   "date": "2026-12-22T02:29Z"
+  },
+  {
+   "id": "4279888",
+   "name": "Ja Morant",
+   "pos": "G",
+   "status": "Out",
+   "type": "Nose",
+   "return": "2026-12-23",
+   "comment": "Morant (nose) won't return to Monday's game versus the Nets.",
+   "date": "2026-12-22T02:27Z"
   },
   {
    "id": "6606",
@@ -1177,5 +1177,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-22T02:33:07.760108+00:00"
+ "_updated": "2026-12-22T06:40:53.848312+00:00"
 }
