@@ -492,11 +492,11 @@
    "id": "5112087",
    "name": "Jaylen Wells",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Neck",
    "return": "2026-12-23",
    "comment": "Wells (neck) did not return to Monday's 102-90 win over the Pelicans, finishing with seven points (3-4 FG, 1-2 3Pt), two rebounds and one turnover in 11 minutes.",
-   "date": "2026-12-22T04:05Z"
+   "date": "2026-12-22T07:22Z"
   },
   {
    "id": "5231919",
@@ -1177,5 +1177,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-22T06:40:53.848312+00:00"
+ "_updated": "2026-12-22T09:50:33.366590+00:00"
 }
