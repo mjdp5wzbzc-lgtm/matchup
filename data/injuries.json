@@ -26,7 +26,7 @@
    "pos": "G",
    "status": "Out",
    "type": "Calf",
-   "return": "2026-12-26",
+   "return": "2026-12-29",
    "comment": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
    "date": "2026-12-15T18:49Z"
   },
@@ -36,7 +36,7 @@
    "pos": "F",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-26",
+   "return": "2026-12-29",
    "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
    "date": "2026-12-14T23:24Z"
   },
@@ -63,6 +63,16 @@
  ],
  "BOS": [
   {
+   "id": "4702745",
+   "name": "Amari Williams",
+   "pos": "F",
+   "status": "Out",
+   "type": "Teeth",
+   "return": "2026-12-25",
+   "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
+   "date": "2026-12-23T16:32Z"
+  },
+  {
    "id": "4397424",
    "name": "Neemias Queta",
    "pos": "C",
@@ -74,16 +84,6 @@
   }
  ],
  "BKN": [
-  {
-   "id": "4432194",
-   "name": "Day'Ron Sharpe",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Hip",
-   "return": "2026-12-23",
-   "comment": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs.",
-   "date": "2026-12-22T22:18Z"
-  },
   {
    "id": "5279130",
    "name": "Nolan Traore",
@@ -119,14 +119,14 @@
  ],
  "CHI": [
   {
-   "id": "5242496",
-   "name": "Noa Essengue",
+   "id": "4431687",
+   "name": "Patrick Williams",
    "pos": "F",
    "status": "Day-To-Day",
-   "type": "Hip",
+   "type": "Hamstring",
    "return": "2026-12-23",
-   "comment": "Essengue (hip) is questionable for Wednesday's game against Miami.",
-   "date": "2026-12-22T20:08Z"
+   "comment": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami.",
+   "date": "2026-12-23T16:27Z"
   },
   {
    "id": "5095151",
@@ -134,9 +134,19 @@
    "pos": "F",
    "status": "Out",
    "type": "Hand",
+   "return": "2026-12-26",
+   "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
+   "date": "2026-12-23T16:27Z"
+  },
+  {
+   "id": "5242496",
+   "name": "Noa Essengue",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Hip",
    "return": "2026-12-23",
-   "comment": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat.",
-   "date": "2026-12-22T19:54Z"
+   "comment": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat.",
+   "date": "2026-12-23T16:24Z"
   },
   {
    "id": "4397189",
@@ -151,6 +161,16 @@
  ],
  "CLE": [
   {
+   "id": "4683747",
+   "name": "Jaylon Tyson",
+   "pos": "G",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-31",
+   "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
+   "date": "2026-12-23T17:26Z"
+  },
+  {
    "id": "4576087",
    "name": "Peyton Watson",
    "pos": "G",
@@ -159,16 +179,6 @@
    "return": "2026-12-23",
    "comment": "Watson (back) is listed as questionable for Wednesday's game against the Wizards.",
    "date": "2026-12-22T22:07Z"
-  },
-  {
-   "id": "4683747",
-   "name": "Jaylon Tyson",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-23",
-   "comment": "Tyson (ankle management) is questionable for Wednesday's game against the Wizards.",
-   "date": "2026-12-22T22:04Z"
   },
   {
    "id": "5106268",
@@ -252,9 +262,9 @@
    "pos": "C",
    "status": "Out",
    "type": "Hamstring",
-   "return": "2026-12-23",
-   "comment": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder.",
-   "date": "2026-12-21T23:09Z"
+   "return": "2026-12-26",
+   "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks.",
+   "date": "2026-12-23T18:36Z"
   },
   {
    "id": "4432166",
@@ -279,6 +289,26 @@
  ],
  "GS": [
   {
+   "id": "3213",
+   "name": "Al Horford",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Back",
+   "return": "2026-12-23",
+   "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
+   "date": "2026-12-23T15:01Z"
+  },
+  {
+   "id": "3975",
+   "name": "Stephen Curry",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Elbow",
+   "return": "2026-12-23",
+   "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+   "date": "2026-12-23T15:01Z"
+  },
+  {
    "id": "4066436",
    "name": "De'Anthony Melton",
    "pos": "G",
@@ -289,16 +319,6 @@
    "date": "2026-12-23T02:39Z"
   },
   {
-   "id": "3213",
-   "name": "Al Horford",
-   "pos": "C",
-   "status": "Out",
-   "type": "Back",
-   "return": "2026-12-23",
-   "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
-   "date": "2026-12-22T20:24Z"
-  },
-  {
    "id": "6589",
    "name": "Draymond Green",
    "pos": "F",
@@ -307,16 +327,6 @@
    "return": "2026-12-23",
    "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
    "date": "2026-12-22T20:23Z"
-  },
-  {
-   "id": "3975",
-   "name": "Stephen Curry",
-   "pos": "G",
-   "status": "Out",
-   "type": "Elbow",
-   "return": "2026-12-23",
-   "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
-   "date": "2026-12-22T20:21Z"
   },
   {
    "id": "4432171",
@@ -382,6 +392,16 @@
   }
  ],
  "IND": [
+  {
+   "id": "3133603",
+   "name": "Kelly Oubre Jr.",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Illness",
+   "return": "2026-12-23",
+   "comment": "Oubre (illness) is questionable for Wednesday's game against the Suns.",
+   "date": "2026-12-23T19:18Z"
+  },
   {
    "id": "2530530",
    "name": "T.J. McConnell",
@@ -515,8 +535,8 @@
    "status": "Day-To-Day",
    "type": "Neck",
    "return": "2026-12-23",
-   "comment": "Wells (neck) is doubtful for Wednesday's game against the Raptors.",
-   "date": "2026-12-22T23:11Z"
+   "comment": "Wells (neck) is now questionable for Wednesday's game against Toronto.",
+   "date": "2026-12-23T19:04Z"
   },
   {
    "id": "4593016",
@@ -596,9 +616,9 @@
    "pos": "G",
    "status": "Out",
    "type": "Back",
-   "return": "2026-12-23",
-   "comment": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.",
-   "date": "2026-12-22T22:55Z"
+   "return": "2026-12-27",
+   "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
+   "date": "2026-12-23T19:07Z"
   },
   {
    "id": "2991043",
@@ -646,11 +666,11 @@
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Wrist",
-   "return": "2026-12-23",
-   "comment": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks.",
-   "date": "2026-12-22T23:06Z"
+   "return": "2026-12-25",
+   "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
+   "date": "2026-12-23T17:14Z"
   },
   {
    "id": "4592492",
@@ -688,21 +708,31 @@
    "pos": "F",
    "status": "Out",
    "type": "Knee",
-   "return": "2026-12-25",
+   "return": "2026-12-27",
    "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
    "date": "2026-12-16T17:45Z"
   }
  ],
  "NO": [
   {
+   "id": "4395628",
+   "name": "Zion Williamson",
+   "pos": "F",
+   "status": "Out",
+   "type": "Personal",
+   "return": "2026-12-26",
+   "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
+   "date": "2026-12-23T17:51Z"
+  },
+  {
    "id": "4997538",
    "name": "Karlo Matkovic",
    "pos": "F",
    "status": "Out",
    "type": "Achilles",
-   "return": "2026-12-23",
-   "comment": "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder.",
-   "date": "2026-12-22T22:34Z"
+   "return": "2026-12-26",
+   "comment": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder.",
+   "date": "2026-12-23T17:46Z"
   },
   {
    "id": "4683634",
@@ -710,7 +740,7 @@
    "pos": "G",
    "status": "Out",
    "type": "Foot",
-   "return": "2026-12-26",
+   "return": "2026-12-28",
    "comment": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
    "date": "2026-12-19T22:31Z"
   }
@@ -752,7 +782,7 @@
    "pos": "F",
    "status": "Out",
    "type": "Calf",
-   "return": "2026-12-25",
+   "return": "2026-12-27",
    "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
    "date": "2026-12-18T22:56Z"
   },
@@ -773,10 +803,10 @@
    "name": "Jaylin Williams",
    "pos": "F",
    "status": "Out",
-   "type": "Back",
-   "return": "2026-12-23",
-   "comment": "Williams (back) is out for Tuesday's game against the Pistons.",
-   "date": "2026-12-22T23:17Z"
+   "type": "Illness",
+   "return": "2026-12-25",
+   "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
+   "date": "2026-12-23T19:35Z"
   },
   {
    "id": "2991350",
@@ -784,9 +814,9 @@
    "pos": "G",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-23",
-   "comment": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
-   "date": "2026-12-21T23:08Z"
+   "return": "2026-12-25",
+   "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
+   "date": "2026-12-23T19:33Z"
   },
   {
    "id": "4900671",
@@ -841,14 +871,14 @@
  ],
  "ORL": [
   {
-   "id": "4432573",
-   "name": "Paolo Banchero",
-   "pos": "F",
+   "id": "5239561",
+   "name": "Jase Richardson",
+   "pos": "G",
    "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-29",
-   "comment": "Banchero (ankle) has been ruled out for Monday's game against the Kings.",
-   "date": "2026-12-21T16:20Z"
+   "type": "Concussion",
+   "return": "2026-12-26",
+   "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
+   "date": "2026-12-23T17:24Z"
   },
   {
    "id": "4566434",
@@ -857,8 +887,18 @@
    "status": "Out",
    "type": "Ankle",
    "return": "2026-12-29",
-   "comment": "Wagner (ankle) has been ruled out for Monday's game against Sacramento.",
-   "date": "2026-12-21T16:18Z"
+   "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
+   "date": "2026-12-23T16:18Z"
+  },
+  {
+   "id": "4432573",
+   "name": "Paolo Banchero",
+   "pos": "F",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-29",
+   "comment": "Banchero (ankle) has been ruled out for Monday's game against the Kings.",
+   "date": "2026-12-21T16:20Z"
   },
   {
    "id": "4348700",
@@ -903,6 +943,16 @@
  ],
  "PHI": [
   {
+   "id": "5099752",
+   "name": "Rayan Rupert",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Personal",
+   "return": "2026-12-23",
+   "comment": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.",
+   "date": "2026-12-23T17:06Z"
+  },
+  {
    "id": "1966",
    "name": "LeBron James",
    "pos": "F",
@@ -911,16 +961,6 @@
    "return": "2026-12-25",
    "comment": "James (back) won't play in Wednesday's game against the Rockets.",
    "date": "2026-12-22T22:14Z"
-  },
-  {
-   "id": "5099752",
-   "name": "Rayan Rupert",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Personal",
-   "return": "2026-12-23",
-   "comment": "Rupert (personal) is doubtful to play Wednesday against the Rockets.",
-   "date": "2026-12-22T22:07Z"
   },
   {
    "id": "3059318",
@@ -944,6 +984,16 @@
   }
  ],
  "PHX": [
+  {
+   "id": "4066383",
+   "name": "Miles Bridges",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Foot",
+   "return": "2026-12-23",
+   "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana.",
+   "date": "2026-12-23T17:16Z"
+  },
   {
    "id": "3155526",
    "name": "Dillon Brooks",
@@ -987,6 +1037,16 @@
  ],
  "POR": [
   {
+   "id": "4279888",
+   "name": "Ja Morant",
+   "pos": "G",
+   "status": "Out",
+   "type": "Nose",
+   "return": "2026-12-26",
+   "comment": "Morant (nose) is out for Wednesday's game against the Celtics.",
+   "date": "2026-12-23T18:19Z"
+  },
+  {
    "id": "4066211",
    "name": "Robert Williams III",
    "pos": "C",
@@ -995,16 +1055,6 @@
    "return": "2026-12-23",
    "comment": "Williams (knee) is questionable for Wednesday's game in Boston.",
    "date": "2026-12-22T22:10Z"
-  },
-  {
-   "id": "4279888",
-   "name": "Ja Morant",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Nose",
-   "return": "2026-12-23",
-   "comment": "Morant (nose) is doubtful for Wednesday's game against the Celtics.",
-   "date": "2026-12-22T22:09Z"
   },
   {
    "id": "6606",
@@ -1133,14 +1183,24 @@
  ],
  "TOR": [
   {
+   "id": "4431893",
+   "name": "Jamison Battle",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-23",
+   "comment": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports.",
+   "date": "2026-12-23T18:57Z"
+  },
+  {
    "id": "3134908",
    "name": "Jakob Poeltl",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Oblique",
    "return": "2026-12-23",
-   "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-22T22:42Z"
+   "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site.",
+   "date": "2026-12-23T18:54Z"
   },
   {
    "id": "4431684",
@@ -1180,7 +1240,7 @@
    "pos": "G",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-26",
+   "return": "2026-12-30",
    "comment": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
    "date": "2026-12-22T18:34Z"
   },
@@ -1190,12 +1250,22 @@
    "pos": "G",
    "status": "Out",
    "type": "Groin",
-   "return": "2026-12-26",
+   "return": "2026-12-30",
    "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
    "date": "2026-12-15T17:32Z"
   }
  ],
  "WSH": [
+  {
+   "id": "6583",
+   "name": "Anthony Davis",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Back",
+   "return": "2026-12-23",
+   "comment": "Davis (back) is listed as questionable for Wednesday's game against Cleveland.",
+   "date": "2026-12-23T17:34Z"
+  },
   {
    "id": "4997537",
    "name": "Tristan Vukcevic",
@@ -1227,5 +1297,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-23T13:43:06.486983+00:00"
+ "_updated": "2026-12-23T20:39:26.728696+00:00"
 }
