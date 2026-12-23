@@ -193,16 +193,6 @@
    "date": "2026-12-22T20:43Z"
   },
   {
-   "id": "4278594",
-   "name": "Naji Marshall",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Shoulder",
-   "return": "2026-12-22",
-   "comment": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
-   "date": "2026-12-22T00:38Z"
-  },
-  {
    "id": "5105806",
    "name": "Jett Howard",
    "pos": "G",
@@ -211,16 +201,6 @@
    "return": "2026-12-23",
    "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
    "date": "2026-12-22T00:36Z"
-  },
-  {
-   "id": "5279129",
-   "name": "Sergio de Larrea",
-   "pos": "F",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-22",
-   "comment": "De Larrea (knee) is probable for Tuesday's game against the Warriors.",
-   "date": "2026-12-22T00:35Z"
   },
   {
    "id": "6442",
@@ -258,11 +238,11 @@
    "id": "4698719",
    "name": "Trevon Brazile",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Thumb",
-   "return": "2026-12-23",
-   "comment": "Brazile (thumb) is out for Monday's game against the Clippers.",
-   "date": "2026-12-22T15:56Z"
+   "return": "2026-12-25",
+   "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
+   "date": "2026-12-23T01:03Z"
   }
  ],
  "DET": [
@@ -299,14 +279,14 @@
  ],
  "GS": [
   {
-   "id": "4397886",
-   "name": "Charles Bassey",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-22",
-   "comment": "Bassey (illness) is expected to play Tuesday against Dallas.",
-   "date": "2026-12-22T20:27Z"
+   "id": "4066436",
+   "name": "De'Anthony Melton",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-23",
+   "comment": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
+   "date": "2026-12-23T02:39Z"
   },
   {
    "id": "3213",
@@ -337,26 +317,6 @@
    "return": "2026-12-23",
    "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
    "date": "2026-12-22T20:21Z"
-  },
-  {
-   "id": "3134903",
-   "name": "Gary Payton II",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-22",
-   "comment": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain.",
-   "date": "2026-12-22T01:28Z"
-  },
-  {
-   "id": "4066436",
-   "name": "De'Anthony Melton",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-22",
-   "comment": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-   "date": "2026-12-22T01:25Z"
   },
   {
    "id": "4432171",
@@ -495,24 +455,24 @@
  ],
  "LAC": [
   {
-   "id": "4396907",
-   "name": "Darius Garland",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Rest",
-   "return": "2026-12-23",
-   "comment": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
-   "date": "2026-12-22T15:57Z"
-  },
-  {
    "id": "4432170",
    "name": "Isaiah Jackson",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Illness",
-   "return": "2026-12-23",
-   "comment": "Jackson (illness) has been ruled out for Monday's game against Denver.",
-   "date": "2026-12-22T15:56Z"
+   "return": "2026-12-26",
+   "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+   "date": "2026-12-23T01:07Z"
+  },
+  {
+   "id": "5254165",
+   "name": "Keaton Wagler",
+   "pos": "G",
+   "status": "Out",
+   "type": "Groin",
+   "return": "2026-12-26",
+   "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+   "date": "2026-12-23T01:04Z"
   },
   {
    "id": "6580",
@@ -543,8 +503,8 @@
    "status": "Day-To-Day",
    "type": "Face",
    "return": "2026-12-23",
-   "comment": "Thiero (face) has been ruled out for Monday's game against the Pacers.",
-   "date": "2026-12-22T15:56Z"
+   "comment": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
+   "date": "2026-12-23T01:06Z"
   }
  ],
  "MEM": [
@@ -1079,14 +1039,44 @@
  ],
  "SAC": [
   {
+   "id": "4395650",
+   "name": "Leaky Black",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-23",
+   "comment": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
+   "date": "2026-12-23T01:25Z"
+  },
+  {
+   "id": "3155942",
+   "name": "Domantas Sabonis",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Thigh",
+   "return": "2026-12-23",
+   "comment": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
+   "date": "2026-12-23T01:21Z"
+  },
+  {
    "id": "4594327",
    "name": "Keegan Murray",
    "pos": "F",
    "status": "Out",
    "type": "Ankle",
+   "return": "2026-12-27",
+   "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
+   "date": "2026-12-23T01:21Z"
+  },
+  {
+   "id": "4279318",
+   "name": "Daeqwon Plowden",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Shoulder",
    "return": "2026-12-23",
-   "comment": "Murray (ankle) has been ruled out for Monday's game against the Magic.",
-   "date": "2026-12-21T17:51Z"
+   "comment": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
+   "date": "2026-12-23T01:20Z"
   },
   {
    "id": "3907387",
@@ -1237,5 +1227,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-23T01:02:00.205245+00:00"
+ "_updated": "2026-12-23T05:56:59.014946+00:00"
 }

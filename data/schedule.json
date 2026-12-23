@@ -1,40 +1,184 @@
 {
- "generated": "2026-12-23T01:01:59.898421+00:00",
+ "generated": "2026-12-23T05:56:58.459243+00:00",
  "days": [
   {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "games": [
     {
-     "id": "401910169",
-     "start": "2026-12-23T00:00Z",
-     "home": "WSH",
-     "away": "TOR",
-     "state": "in",
-     "detail": "6:09 - 2nd",
-     "score": {
-      "home": "41",
-      "away": "36"
-     }
-    },
-    {
-     "id": "401910170",
-     "start": "2026-12-23T01:00Z",
-     "home": "OKC",
+     "id": "401910172",
+     "start": "2026-12-24T00:00Z",
+     "home": "ATL",
      "away": "DET",
      "state": "pre",
-     "detail": "12/22 - 8:00 PM EST",
+     "detail": "12/23 - 7:00 PM EST",
      "score": {
       "home": "0",
       "away": "0"
      }
     },
     {
-     "id": "401910171",
-     "start": "2026-12-23T03:30Z",
-     "home": "GS",
+     "id": "401910173",
+     "start": "2026-12-24T00:00Z",
+     "home": "ORL",
+     "away": "CHA",
+     "state": "pre",
+     "detail": "12/23 - 7:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910174",
+     "start": "2026-12-24T00:00Z",
+     "home": "WSH",
+     "away": "CLE",
+     "state": "pre",
+     "detail": "12/23 - 7:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910175",
+     "start": "2026-12-24T00:30Z",
+     "home": "BOS",
+     "away": "POR",
+     "state": "pre",
+     "detail": "12/23 - 7:30 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910176",
+     "start": "2026-12-24T00:30Z",
+     "home": "BKN",
+     "away": "SA",
+     "state": "pre",
+     "detail": "12/23 - 7:30 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910177",
+     "start": "2026-12-24T00:30Z",
+     "home": "MIA",
+     "away": "CHI",
+     "state": "pre",
+     "detail": "12/23 - 7:30 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910178",
+     "start": "2026-12-24T00:30Z",
+     "home": "NY",
+     "away": "UTAH",
+     "state": "pre",
+     "detail": "12/23 - 7:30 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910179",
+     "start": "2026-12-24T00:30Z",
+     "home": "PHI",
+     "away": "HOU",
+     "state": "pre",
+     "detail": "12/23 - 7:30 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910180",
+     "start": "2026-12-24T01:00Z",
+     "home": "MEM",
+     "away": "TOR",
+     "state": "pre",
+     "detail": "12/23 - 8:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910181",
+     "start": "2026-12-24T01:00Z",
+     "home": "MIL",
+     "away": "MIN",
+     "state": "pre",
+     "detail": "12/23 - 8:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910182",
+     "start": "2026-12-24T01:00Z",
+     "home": "NO",
+     "away": "OKC",
+     "state": "pre",
+     "detail": "12/23 - 8:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910183",
+     "start": "2026-12-24T02:00Z",
+     "home": "PHX",
+     "away": "IND",
+     "state": "pre",
+     "detail": "12/23 - 9:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910184",
+     "start": "2026-12-24T03:00Z",
+     "home": "LAL",
+     "away": "DEN",
+     "state": "pre",
+     "detail": "12/23 - 10:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910185",
+     "start": "2026-12-24T03:00Z",
+     "home": "SAC",
      "away": "DAL",
      "state": "pre",
-     "detail": "12/22 - 10:30 PM EST",
+     "detail": "12/23 - 10:00 PM EST",
+     "score": {
+      "home": "0",
+      "away": "0"
+     }
+    },
+    {
+     "id": "401910186",
+     "start": "2026-12-24T03:30Z",
+     "home": "LAC",
+     "away": "GS",
+     "state": "pre",
+     "detail": "12/23 - 10:30 PM EST",
      "score": {
       "home": "0",
       "away": "0"
