@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:10:32.599427+00:00",
+ "generated": "2026-12-24T01:26:38.506805+00:00",
  "days": [
   {
    "date": "2026-12-23",
@@ -10,10 +10,10 @@
      "home": "ATL",
      "away": "DET",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "8:15 - 3rd",
      "score": {
-      "home": "80",
-      "away": "65"
+      "home": "87",
+      "away": "69"
      }
     },
     {
@@ -22,10 +22,10 @@
      "home": "ORL",
      "away": "CHA",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "8:54 - 3rd",
      "score": {
-      "home": "55",
-      "away": "60"
+      "home": "66",
+      "away": "69"
      }
     },
     {
@@ -34,10 +34,10 @@
      "home": "WSH",
      "away": "CLE",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "9:43 - 3rd",
      "score": {
-      "home": "61",
-      "away": "69"
+      "home": "70",
+      "away": "70"
      }
     },
     {
@@ -46,10 +46,10 @@
      "home": "BOS",
      "away": "POR",
      "state": "in",
-     "detail": "9:24 - 2nd",
+     "detail": "3:23 - 2nd",
      "score": {
-      "home": "34",
-      "away": "31"
+      "home": "40",
+      "away": "39"
      }
     },
     {
@@ -58,10 +58,10 @@
      "home": "BKN",
      "away": "SA",
      "state": "in",
-     "detail": "11:57 - 2nd",
+     "detail": "5:27 - 2nd",
      "score": {
-      "home": "21",
-      "away": "9"
+      "home": "27",
+      "away": "27"
      }
     },
     {
@@ -70,10 +70,10 @@
      "home": "MIA",
      "away": "CHI",
      "state": "in",
-     "detail": "End of 1st",
+     "detail": "5:46 - 2nd",
      "score": {
-      "home": "24",
-      "away": "26"
+      "home": "42",
+      "away": "46"
      }
     },
     {
@@ -82,10 +82,10 @@
      "home": "NY",
      "away": "UTAH",
      "state": "in",
-     "detail": "9:56 - 2nd",
+     "detail": "2:44 - 2nd",
      "score": {
-      "home": "32",
-      "away": "34"
+      "home": "49",
+      "away": "58"
      }
     },
     {
@@ -94,10 +94,10 @@
      "home": "PHI",
      "away": "HOU",
      "state": "in",
-     "detail": "5.4 - 1st",
+     "detail": "7:14 - 2nd",
      "score": {
-      "home": "20",
-      "away": "27"
+      "home": "32",
+      "away": "44"
      }
     },
     {
@@ -105,11 +105,11 @@
      "start": "2026-12-24T01:00Z",
      "home": "MEM",
      "away": "TOR",
-     "state": "pre",
-     "detail": "12/23 - 8:00 PM EST",
+     "state": "in",
+     "detail": "6:04 - 1st",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "23",
+      "away": "11"
      }
     },
     {
@@ -117,11 +117,11 @@
      "start": "2026-12-24T01:00Z",
      "home": "MIL",
      "away": "MIN",
-     "state": "pre",
-     "detail": "12/23 - 8:00 PM EST",
+     "state": "in",
+     "detail": "5:03 - 1st",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "16",
+      "away": "16"
      }
     },
     {
@@ -130,10 +130,10 @@
      "home": "NO",
      "away": "OKC",
      "state": "in",
-     "detail": "12:00 - 1st",
+     "detail": "4:08 - 1st",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "22",
+      "away": "20"
      }
     },
     {

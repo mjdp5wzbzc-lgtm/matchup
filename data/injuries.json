@@ -373,54 +373,14 @@
  ],
  "IND": [
   {
-   "id": "3133603",
-   "name": "Kelly Oubre Jr.",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-23",
-   "comment": "Oubre (illness) is questionable for Wednesday's game against the Suns.",
-   "date": "2026-12-23T19:18Z"
-  },
-  {
-   "id": "2530530",
-   "name": "T.J. McConnell",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": null,
-   "return": null,
-   "comment": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix.",
-   "date": "2026-12-23T00:13Z"
-  },
-  {
-   "id": "5157066",
-   "name": "Johnny Furphy",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Knee",
-   "return": "2026-12-23",
-   "comment": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns.",
-   "date": "2026-12-23T00:10Z"
-  },
-  {
    "id": "5105854",
    "name": "Braden Smith",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Illness",
-   "return": "2026-12-23",
+   "return": "2026-12-26",
    "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-   "date": "2026-12-23T00:05Z"
-  },
-  {
-   "id": "4017837",
-   "name": "Ivica Zubac",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-23",
-   "comment": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.",
-   "date": "2026-12-23T00:03Z"
+   "date": "2026-12-24T01:04Z"
   },
   {
    "id": "4396993",
@@ -501,8 +461,8 @@
    "name": "Adou Thiero",
    "pos": "F",
    "status": "Day-To-Day",
-   "type": "Face",
-   "return": "2026-12-23",
+   "type": null,
+   "return": null,
    "comment": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
    "date": "2026-12-23T01:06Z"
   }
@@ -945,16 +905,6 @@
    "date": "2026-12-24T00:23Z"
   },
   {
-   "id": "4066383",
-   "name": "Miles Bridges",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Foot",
-   "return": "2026-12-23",
-   "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana.",
-   "date": "2026-12-23T17:16Z"
-  },
-  {
    "id": "4701232",
    "name": "Mark Williams",
    "pos": "C",
@@ -1197,5 +1147,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-24T01:10:32.739972+00:00"
+ "_updated": "2026-12-24T01:26:38.881142+00:00"
 }
