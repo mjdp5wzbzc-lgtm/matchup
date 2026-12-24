@@ -405,6 +405,16 @@
  ],
  "LAC": [
   {
+   "id": "4396907",
+   "name": "Darius Garland",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-26",
+   "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+   "date": "2026-12-24T15:59Z"
+  },
+  {
    "id": "5254165",
    "name": "Keaton Wagler",
    "pos": "G",
@@ -593,16 +603,6 @@
    "date": "2026-12-20T22:56Z"
   },
   {
-   "id": "3934673",
-   "name": "Donte DiVincenzo",
-   "pos": "G",
-   "status": "Out",
-   "type": "Achilles",
-   "return": "2027-01-03",
-   "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-   "date": "2026-12-20T18:24Z"
-  },
-  {
    "id": "5279133",
    "name": "Joan Beringer",
    "pos": "F",
@@ -704,7 +704,7 @@
    "pos": "G",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-25",
+   "return": "2026-12-27",
    "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
    "date": "2026-12-23T19:33Z"
   },
@@ -1137,5 +1137,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-24T10:16:25.857097+00:00"
+ "_updated": "2026-12-24T18:42:34.491323+00:00"
 }
