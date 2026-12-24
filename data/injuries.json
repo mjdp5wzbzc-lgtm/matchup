@@ -87,6 +87,26 @@
  ],
  "CHA": [
   {
+   "id": "4395651",
+   "name": "Coby White",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Groin",
+   "return": "2026-12-26",
+   "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
+   "date": "2026-12-24T01:36Z"
+  },
+  {
+   "id": "3135045",
+   "name": "Grayson Allen",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-26",
+   "comment": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes.",
+   "date": "2026-12-24T01:33Z"
+  },
+  {
    "id": "4433249",
    "name": "Moussa Diabate",
    "pos": "F",
@@ -173,6 +193,26 @@
  ],
  "DAL": [
   {
+   "id": "5148538",
+   "name": "Tarik Biberovic",
+   "pos": "F",
+   "status": "Out",
+   "type": "Heel",
+   "return": "2026-12-26",
+   "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+   "date": "2026-12-24T02:50Z"
+  },
+  {
+   "id": "4278594",
+   "name": "Naji Marshall",
+   "pos": "F",
+   "status": "Out",
+   "type": "Shoulder",
+   "return": "2026-12-26",
+   "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
+   "date": "2026-12-24T02:48Z"
+  },
+  {
    "id": "5106040",
    "name": "Tobi Lawal",
    "pos": "F",
@@ -183,16 +223,6 @@
    "date": "2026-12-23T23:36Z"
   },
   {
-   "id": "5148538",
-   "name": "Tarik Biberovic",
-   "pos": "F",
-   "status": "Out",
-   "type": "Heel",
-   "return": "2026-12-23",
-   "comment": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
-   "date": "2026-12-23T21:08Z"
-  },
-  {
    "id": "5105806",
    "name": "Jett Howard",
    "pos": "G",
@@ -201,16 +231,6 @@
    "return": "2026-12-29",
    "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
    "date": "2026-12-23T21:07Z"
-  },
-  {
-   "id": "4278594",
-   "name": "Naji Marshall",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Shoulder",
-   "return": "2026-12-23",
-   "comment": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
-   "date": "2026-12-23T20:56Z"
   },
   {
    "id": "6442",
@@ -289,16 +309,6 @@
  ],
  "GS": [
   {
-   "id": "4397886",
-   "name": "Charles Bassey",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-23",
-   "comment": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
-   "date": "2026-12-23T21:03Z"
-  },
-  {
    "id": "4066436",
    "name": "De'Anthony Melton",
    "pos": "G",
@@ -307,26 +317,6 @@
    "return": "2026-12-25",
    "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
    "date": "2026-12-23T20:54Z"
-  },
-  {
-   "id": "6589",
-   "name": "Draymond Green",
-   "pos": "F",
-   "status": "Out",
-   "type": "Abdomen",
-   "return": "2026-12-23",
-   "comment": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
-   "date": "2026-12-23T20:52Z"
-  },
-  {
-   "id": "3975",
-   "name": "Stephen Curry",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Elbow",
-   "return": "2026-12-23",
-   "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.",
-   "date": "2026-12-23T20:50Z"
   },
   {
    "id": "4432171",
@@ -415,6 +405,16 @@
  ],
  "LAC": [
   {
+   "id": "5254165",
+   "name": "Keaton Wagler",
+   "pos": "G",
+   "status": "Out",
+   "type": "Groin",
+   "return": "2026-12-26",
+   "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-24T01:47Z"
+  },
+  {
    "id": "4432170",
    "name": "Isaiah Jackson",
    "pos": "F",
@@ -423,16 +423,6 @@
    "return": "2026-12-26",
    "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
    "date": "2026-12-23T01:07Z"
-  },
-  {
-   "id": "5254165",
-   "name": "Keaton Wagler",
-   "pos": "G",
-   "status": "Out",
-   "type": "Groin",
-   "return": "2026-12-26",
-   "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-   "date": "2026-12-23T01:04Z"
   },
   {
    "id": "6580",
@@ -457,14 +447,14 @@
  ],
  "LAL": [
   {
-   "id": "5060631",
-   "name": "Adou Thiero",
-   "pos": "F",
+   "id": "3945274",
+   "name": "Luka Doncic",
+   "pos": "G",
    "status": "Day-To-Day",
-   "type": null,
-   "return": null,
-   "comment": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
-   "date": "2026-12-23T01:06Z"
+   "type": "Quadriceps",
+   "return": "2026-12-23",
+   "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
+   "date": "2026-12-24T05:47Z"
   }
  ],
  "MEM": [
@@ -1147,5 +1137,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-24T01:26:38.881142+00:00"
+ "_updated": "2026-12-24T07:42:39.629722+00:00"
 }
