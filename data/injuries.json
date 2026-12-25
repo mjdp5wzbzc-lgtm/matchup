@@ -68,9 +68,9 @@
    "pos": "F",
    "status": "Out",
    "type": "Teeth",
-   "return": "2026-12-25",
-   "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
-   "date": "2026-12-23T16:32Z"
+   "return": "2026-12-28",
+   "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
+   "date": "2026-12-24T20:15Z"
   }
  ],
  "BKN": [
@@ -265,14 +265,34 @@
  ],
  "DEN": [
   {
+   "id": "4592427",
+   "name": "Spencer Jones",
+   "pos": "F",
+   "status": "Out",
+   "type": "Thumb",
+   "return": "2026-12-27",
+   "comment": "Jones (thumb) isn't listed on the injury report for Saturday's game against the Lakers.",
+   "date": "2026-12-25T00:56Z"
+  },
+  {
    "id": "4698719",
    "name": "Trevon Brazile",
    "pos": "F",
    "status": "Out",
    "type": "Thumb",
-   "return": "2026-12-25",
-   "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
-   "date": "2026-12-23T01:03Z"
+   "return": "2026-12-27",
+   "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State.",
+   "date": "2026-12-25T00:53Z"
+  },
+  {
+   "id": "3978",
+   "name": "DeMar DeRozan",
+   "pos": "G",
+   "status": "Out",
+   "type": "Personal",
+   "return": "2027-01-02",
+   "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+   "date": "2026-12-24T23:30Z"
   }
  ],
  "DET": [
@@ -314,9 +334,29 @@
    "pos": "G",
    "status": "Out",
    "type": "Knee",
+   "return": "2026-12-27",
+   "comment": "Melton (knee) has been ruled out for Friday's game against Denver.",
+   "date": "2026-12-25T00:52Z"
+  },
+  {
+   "id": "6589",
+   "name": "Draymond Green",
+   "pos": "F",
+   "status": "Out",
+   "type": "Abdomen",
    "return": "2026-12-25",
-   "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
-   "date": "2026-12-23T20:54Z"
+   "comment": "Green (abdomen) is probable for Friday's game against the Nuggets.",
+   "date": "2026-12-25T00:48Z"
+  },
+  {
+   "id": "3975",
+   "name": "Stephen Curry",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Elbow",
+   "return": "2026-12-25",
+   "comment": "Curry (elbow) is questionable for Friday's game against Denver.",
+   "date": "2026-12-25T00:43Z"
   },
   {
    "id": "4432171",
@@ -583,24 +623,34 @@
  ],
  "MIN": [
   {
+   "id": "3934673",
+   "name": "Donte DiVincenzo",
+   "pos": "G",
+   "status": "Out",
+   "type": "Achilles",
+   "return": "2026-12-25",
+   "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
+   "date": "2026-12-24T23:22Z"
+  },
+  {
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
    "pos": "G",
    "status": "Out",
    "type": "Wrist",
-   "return": "2026-12-25",
-   "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
-   "date": "2026-12-23T17:14Z"
+   "return": "2026-12-27",
+   "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
+   "date": "2026-12-24T23:12Z"
   },
   {
-   "id": "4594268",
-   "name": "Anthony Edwards",
+   "id": "4592492",
+   "name": "Bones Hyland",
    "pos": "G",
    "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-28",
-   "comment": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
-   "date": "2026-12-20T22:56Z"
+   "type": "Ankle",
+   "return": "2026-12-27",
+   "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
+   "date": "2026-12-24T23:09Z"
   },
   {
    "id": "5279133",
@@ -609,8 +659,28 @@
    "status": "Out",
    "type": "Knee",
    "return": "2026-12-27",
-   "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
-   "date": "2026-12-16T17:45Z"
+   "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
+   "date": "2026-12-24T23:06Z"
+  },
+  {
+   "id": "4433247",
+   "name": "Jonathan Kuminga",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Foot",
+   "return": "2026-12-25",
+   "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
+   "date": "2026-12-24T23:06Z"
+  },
+  {
+   "id": "4594268",
+   "name": "Anthony Edwards",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2027-01-18",
+   "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+   "date": "2026-12-24T19:06Z"
   }
  ],
  "NO": [
@@ -652,9 +722,9 @@
    "pos": "G",
    "status": "Out",
    "type": "Groin",
-   "return": "2026-12-25",
-   "comment": "McBride (groin) won't play in Wednesday's game against the Jazz.",
-   "date": "2026-12-22T22:23Z"
+   "return": "2026-12-27",
+   "comment": "McBride (groin) won't play in Friday's game against the Spurs.",
+   "date": "2026-12-24T21:52Z"
   },
   {
    "id": "3914044",
@@ -662,9 +732,19 @@
    "pos": "G",
    "status": "Out",
    "type": "Calf",
+   "return": "2026-12-27",
+   "comment": "Shamet (calf) won't play Friday against the Spurs.",
+   "date": "2026-12-24T21:50Z"
+  },
+  {
+   "id": "2528426",
+   "name": "Jordan Clarkson",
+   "pos": "G",
+   "status": "Out",
+   "type": "Foot",
    "return": "2026-12-25",
-   "comment": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
-   "date": "2026-12-22T22:18Z"
+   "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
+   "date": "2026-12-24T21:48Z"
   },
   {
    "id": "5289900",
@@ -675,16 +755,6 @@
    "return": "2026-12-27",
    "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
    "date": "2026-12-18T22:56Z"
-  },
-  {
-   "id": "2528426",
-   "name": "Jordan Clarkson",
-   "pos": "G",
-   "status": "Out",
-   "type": "Foot",
-   "return": "2026-12-25",
-   "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-   "date": "2026-12-16T23:48Z"
   }
  ],
  "OKC": [
@@ -694,19 +764,9 @@
    "pos": "F",
    "status": "Out",
    "type": "Illness",
-   "return": "2026-12-25",
-   "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
-   "date": "2026-12-23T19:35Z"
-  },
-  {
-   "id": "2991350",
-   "name": "Alex Caruso",
-   "pos": "G",
-   "status": "Out",
-   "type": "Ankle",
    "return": "2026-12-27",
-   "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-   "date": "2026-12-23T19:33Z"
+   "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
+   "date": "2026-12-24T22:04Z"
   },
   {
    "id": "4900671",
@@ -836,11 +896,11 @@
    "id": "1966",
    "name": "LeBron James",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-25",
    "comment": "James (back) won't play in Wednesday's game against the Rockets.",
-   "date": "2026-12-22T22:14Z"
+   "date": "2026-12-24T18:41Z"
   },
   {
    "id": "3059318",
@@ -1137,5 +1197,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-24T18:42:34.491323+00:00"
+ "_updated": "2026-12-25T01:04:48.575324+00:00"
 }
