@@ -271,8 +271,8 @@
    "status": "Out",
    "type": "Thumb",
    "return": "2026-12-27",
-   "comment": "Jones (thumb) isn't listed on the injury report for Saturday's game against the Lakers.",
-   "date": "2026-12-25T00:56Z"
+   "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+   "date": "2026-12-25T01:03Z"
   },
   {
    "id": "4698719",
@@ -500,11 +500,11 @@
    "id": "3945274",
    "name": "Luka Doncic",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Quadriceps",
-   "return": "2026-12-25",
-   "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-   "date": "2026-12-24T05:47Z"
+   "return": "2026-12-27",
+   "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+   "date": "2026-12-25T01:17Z"
   }
  ],
  "MEM": [
@@ -893,14 +893,24 @@
  ],
  "PHI": [
   {
+   "id": "5105637",
+   "name": "Adem Bona",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Hamstring",
+   "return": "2026-12-25",
+   "comment": "Bona (hamstring) is probable for Friday's game against the Lakers.",
+   "date": "2026-12-25T01:23Z"
+  },
+  {
    "id": "1966",
    "name": "LeBron James",
    "pos": "F",
    "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-25",
-   "comment": "James (back) won't play in Wednesday's game against the Rockets.",
-   "date": "2026-12-24T18:41Z"
+   "comment": "James (back) is probable for Friday's game against the Lakers.",
+   "date": "2026-12-25T01:07Z"
   },
   {
    "id": "3059318",
@@ -1197,5 +1207,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-25T01:18:27.597984+00:00"
+ "_updated": "2026-12-25T07:54:45.383358+00:00"
 }
