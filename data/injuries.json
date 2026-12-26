@@ -339,16 +339,6 @@
  ],
  "GS": [
   {
-   "id": "6589",
-   "name": "Draymond Green",
-   "pos": "F",
-   "status": "Out",
-   "type": null,
-   "return": null,
-   "comment": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports.",
-   "date": "2026-12-26T04:22Z"
-  },
-  {
    "id": "4066436",
    "name": "De'Anthony Melton",
    "pos": "G",
@@ -1167,5 +1157,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-26T06:58:32.598335+00:00"
+ "_updated": "2026-12-26T09:52:45.320331+00:00"
 }
