@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T18:42:03.167256+00:00",
+ "generated": "2026-12-26T00:54:55.125140+00:00",
  "days": [
   {
    "date": "2026-12-25",
@@ -9,11 +9,11 @@
      "start": "2026-12-25T17:00Z",
      "home": "NY",
      "away": "SA",
-     "state": "in",
-     "detail": "7:14 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "51",
-      "away": "59"
+      "home": "91",
+      "away": "93"
      }
     },
     {
@@ -21,11 +21,11 @@
      "start": "2026-12-25T19:30Z",
      "home": "BOS",
      "away": "MIA",
-     "state": "pre",
-     "detail": "12/25 - 2:30 PM EST",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "131",
+      "away": "85"
      }
     },
     {
@@ -33,11 +33,11 @@
      "start": "2026-12-25T22:00Z",
      "home": "LAL",
      "away": "PHI",
-     "state": "pre",
-     "detail": "12/25 - 5:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "104",
+      "away": "126"
      }
     },
     {

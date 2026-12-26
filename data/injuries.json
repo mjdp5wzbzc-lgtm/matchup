@@ -87,24 +87,24 @@
  ],
  "CHA": [
   {
-   "id": "4433249",
-   "name": "Moussa Diabate",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Concussion",
-   "return": "2026-12-26",
-   "comment": "Diabate (concussion) is out for Wednesday's game against the Magic.",
-   "date": "2026-12-25T15:45Z"
-  },
-  {
    "id": "4395651",
    "name": "Coby White",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Groin",
-   "return": "2026-12-26",
-   "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
-   "date": "2026-12-24T01:36Z"
+   "return": "2026-12-27",
+   "comment": "White (groin) has been ruled out for Saturday's game against the Hawks.",
+   "date": "2026-12-25T22:36Z"
+  },
+  {
+   "id": "4433249",
+   "name": "Moussa Diabate",
+   "pos": "F",
+   "status": "Out",
+   "type": "Concussion",
+   "return": "2026-12-27",
+   "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
+   "date": "2026-12-25T22:28Z"
   },
   {
    "id": "3135045",
@@ -113,8 +113,8 @@
    "status": "Day-To-Day",
    "type": "Knee",
    "return": "2026-12-26",
-   "comment": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes.",
-   "date": "2026-12-24T01:33Z"
+   "comment": "Allen (knee) is listed as questionable for Saturday's game against the Hawks.",
+   "date": "2026-12-25T22:25Z"
   },
   {
    "id": "5061575",
@@ -129,14 +129,14 @@
  ],
  "CHI": [
   {
-   "id": "5242496",
-   "name": "Noa Essengue",
+   "id": "5095151",
+   "name": "Caleb Wilson",
    "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Hip",
+   "status": "Out",
+   "type": "Hand",
    "return": "2026-12-26",
-   "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
-   "date": "2026-12-25T16:06Z"
+   "comment": "Wilson (hand) is listed as questionable for Saturday's game against Detroit.",
+   "date": "2026-12-25T23:49Z"
   },
   {
    "id": "4431687",
@@ -145,18 +145,8 @@
    "status": "Day-To-Day",
    "type": "Hamstring",
    "return": "2026-12-26",
-   "comment": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
-   "date": "2026-12-25T16:05Z"
-  },
-  {
-   "id": "5095151",
-   "name": "Caleb Wilson",
-   "pos": "F",
-   "status": "Out",
-   "type": "Hand",
-   "return": "2026-12-26",
-   "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
-   "date": "2026-12-23T16:27Z"
+   "comment": "Williams (hamstring) is listed as questionable for Saturday's game against Detroit.",
+   "date": "2026-12-25T23:18Z"
   },
   {
    "id": "4397189",
@@ -164,9 +154,19 @@
    "pos": "F",
    "status": "Out",
    "type": "Calf",
+   "return": "2026-12-29",
+   "comment": "Smith (calf) has been ruled out for Saturday's game against the Pistons.",
+   "date": "2026-12-25T23:13Z"
+  },
+  {
+   "id": "5242496",
+   "name": "Noa Essengue",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Hip",
    "return": "2026-12-26",
-   "comment": "Smith (left calf strain) is out for Wednesday's game against the Heat.",
-   "date": "2026-12-22T19:51Z"
+   "comment": "Essengue (hip) is questionable for Saturday's game against the Pistons.",
+   "date": "2026-12-25T23:06Z"
   }
  ],
  "CLE": [
@@ -199,18 +199,8 @@
    "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-26",
-   "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
-   "date": "2026-12-25T16:03Z"
-  },
-  {
-   "id": "4278594",
-   "name": "Naji Marshall",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Shoulder",
-   "return": "2026-12-26",
-   "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
-   "date": "2026-12-25T16:02Z"
+   "comment": "Lawal (ankle) is questionable for Saturday's game against the Suns.",
+   "date": "2026-12-25T23:42Z"
   },
   {
    "id": "5148538",
@@ -219,8 +209,28 @@
    "status": "Out",
    "type": "Heel",
    "return": "2026-12-26",
-   "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
-   "date": "2026-12-24T02:50Z"
+   "comment": "Biberovic (heel) is questionable for Saturday's game against Phoenix.",
+   "date": "2026-12-25T23:35Z"
+  },
+  {
+   "id": "4278594",
+   "name": "Naji Marshall",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Shoulder",
+   "return": "2026-12-26",
+   "comment": "Marshall (shoulder) is questionable for Saturday's game against the Suns.",
+   "date": "2026-12-25T23:31Z"
+  },
+  {
+   "id": "6442",
+   "name": "Kyrie Irving",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2026-12-29",
+   "comment": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
+   "date": "2026-12-25T23:27Z"
   },
   {
    "id": "5105806",
@@ -231,16 +241,6 @@
    "return": "2026-12-29",
    "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
    "date": "2026-12-23T21:07Z"
-  },
-  {
-   "id": "6442",
-   "name": "Kyrie Irving",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-26",
-   "comment": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",
-   "date": "2026-12-21T17:13Z"
   },
   {
    "id": "4683688",
@@ -264,6 +264,16 @@
   }
  ],
  "DEN": [
+  {
+   "id": "4066648",
+   "name": "Rui Hachimura",
+   "pos": "F",
+   "status": "Out",
+   "type": "Illness",
+   "return": "2026-12-27",
+   "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
+   "date": "2026-12-25T20:34Z"
+  },
   {
    "id": "4592427",
    "name": "Spencer Jones",
@@ -302,9 +312,9 @@
    "pos": "C",
    "status": "Out",
    "type": "Hamstring",
-   "return": "2026-12-26",
-   "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks.",
-   "date": "2026-12-23T18:36Z"
+   "return": "2026-12-27",
+   "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
+   "date": "2026-12-25T22:58Z"
   },
   {
    "id": "4432166",
@@ -623,14 +633,14 @@
  ],
  "MIN": [
   {
-   "id": "3934673",
-   "name": "Donte DiVincenzo",
-   "pos": "G",
+   "id": "4433247",
+   "name": "Jonathan Kuminga",
+   "pos": "F",
    "status": "Out",
-   "type": "Achilles",
-   "return": "2026-12-25",
-   "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
-   "date": "2026-12-24T23:22Z"
+   "type": "Foot",
+   "return": "2026-12-27",
+   "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+   "date": "2026-12-25T19:20Z"
   },
   {
    "id": "4432847",
@@ -663,16 +673,6 @@
    "date": "2026-12-24T23:06Z"
   },
   {
-   "id": "4433247",
-   "name": "Jonathan Kuminga",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Foot",
-   "return": "2026-12-25",
-   "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
-   "date": "2026-12-24T23:06Z"
-  },
-  {
    "id": "4594268",
    "name": "Anthony Edwards",
    "pos": "G",
@@ -685,24 +685,14 @@
  ],
  "NO": [
   {
-   "id": "4395628",
-   "name": "Zion Williamson",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Personal",
-   "return": "2026-12-26",
-   "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-   "date": "2026-12-25T15:53Z"
-  },
-  {
    "id": "4997538",
    "name": "Karlo Matkovic",
    "pos": "F",
    "status": "Out",
    "type": "Achilles",
    "return": "2026-12-26",
-   "comment": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder.",
-   "date": "2026-12-23T17:46Z"
+   "comment": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
+   "date": "2026-12-25T22:48Z"
   },
   {
    "id": "4683634",
@@ -710,9 +700,9 @@
    "pos": "G",
    "status": "Out",
    "type": "Foot",
-   "return": "2026-12-28",
-   "comment": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
-   "date": "2026-12-19T22:31Z"
+   "return": "2026-12-26",
+   "comment": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
+   "date": "2026-12-25T22:45Z"
   }
  ],
  "NY": [
@@ -817,8 +807,8 @@
    "status": "Day-To-Day",
    "type": "Concussion",
    "return": "2026-12-26",
-   "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
-   "date": "2026-12-25T15:57Z"
+   "comment": "Richardson (concussion) is questionable for Saturday's game against the Raptors.",
+   "date": "2026-12-25T22:06Z"
   },
   {
    "id": "4566434",
@@ -893,26 +883,6 @@
    "date": "2026-12-25T16:11Z"
   },
   {
-   "id": "5105637",
-   "name": "Adem Bona",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Hamstring",
-   "return": "2026-12-25",
-   "comment": "Bona (hamstring) is probable for Friday's game against the Lakers.",
-   "date": "2026-12-25T01:23Z"
-  },
-  {
-   "id": "1966",
-   "name": "LeBron James",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Back",
-   "return": "2026-12-25",
-   "comment": "James (back) is probable for Friday's game against the Lakers.",
-   "date": "2026-12-25T01:07Z"
-  },
-  {
    "id": "4871141",
    "name": "Ariel Hukporti",
    "pos": "C",
@@ -924,6 +894,16 @@
   }
  ],
  "PHX": [
+  {
+   "id": "4278585",
+   "name": "Collin Gillespie",
+   "pos": "G",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-26",
+   "comment": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks.",
+   "date": "2026-12-25T23:48Z"
+  },
   {
    "id": "3155526",
    "name": "Dillon Brooks",
@@ -945,16 +925,6 @@
    "date": "2026-12-24T00:29Z"
   },
   {
-   "id": "4278585",
-   "name": "Collin Gillespie",
-   "pos": "G",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-26",
-   "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports.",
-   "date": "2026-12-24T00:23Z"
-  },
-  {
    "id": "4701232",
    "name": "Mark Williams",
    "pos": "C",
@@ -966,16 +936,6 @@
   }
  ],
  "POR": [
-  {
-   "id": "4279888",
-   "name": "Ja Morant",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Nose",
-   "return": "2026-12-26",
-   "comment": "Morant (nose) is out for Wednesday's game against the Celtics.",
-   "date": "2026-12-25T15:43Z"
-  },
   {
    "id": "6606",
    "name": "Damian Lillard",
@@ -1089,8 +1049,8 @@
    "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-26",
-   "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
-   "date": "2026-12-25T15:56Z"
+   "comment": "Battle (ankle) is considered questionable for Saturday's game against the Magic.",
+   "date": "2026-12-25T22:11Z"
   },
   {
    "id": "3134908",
@@ -1099,8 +1059,8 @@
    "status": "Out",
    "type": "Oblique",
    "return": "2026-12-26",
-   "comment": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports.",
-   "date": "2026-12-23T23:39Z"
+   "comment": "Poeltl (oblique) is questionable for Saturday's game against Orlando.",
+   "date": "2026-12-25T21:55Z"
   },
   {
    "id": "4431684",
@@ -1135,6 +1095,26 @@
  ],
  "UTAH": [
   {
+   "id": "4066336",
+   "name": "Lauri Markkanen",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Calf",
+   "return": "2026-12-26",
+   "comment": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
+   "date": "2026-12-26T00:21Z"
+  },
+  {
+   "id": "3102530",
+   "name": "Jusuf Nurkic",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Foot",
+   "return": "2026-12-26",
+   "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
+   "date": "2026-12-26T00:15Z"
+  },
+  {
    "id": "4432811",
    "name": "Josh Green",
    "pos": "G",
@@ -1163,8 +1143,18 @@
    "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-26",
-   "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
-   "date": "2026-12-25T15:44Z"
+   "comment": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.",
+   "date": "2026-12-25T21:54Z"
+  },
+  {
+   "id": "5174563",
+   "name": "Kyshawn George",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Groin",
+   "return": "2026-12-26",
+   "comment": "George (groin) is questionable for Saturday's game against Portland.",
+   "date": "2026-12-25T21:52Z"
   },
   {
    "id": "4997537",
@@ -1172,7 +1162,7 @@
    "pos": "F",
    "status": "Out",
    "type": "Hip",
-   "return": "2026-12-26",
+   "return": "2026-12-27",
    "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
    "date": "2026-12-02T20:48Z"
   },
@@ -1197,5 +1187,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-25T18:42:03.245494+00:00"
+ "_updated": "2026-12-26T00:54:55.858339+00:00"
 }
