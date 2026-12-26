@@ -66,11 +66,11 @@
    "id": "4702745",
    "name": "Amari Williams",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Teeth",
    "return": "2026-12-28",
    "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
-   "date": "2026-12-24T20:15Z"
+   "date": "2026-12-26T16:29Z"
   }
  ],
  "BKN": [
@@ -268,11 +268,11 @@
    "id": "4066648",
    "name": "Rui Hachimura",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2026-12-27",
    "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
-   "date": "2026-12-25T20:34Z"
+   "date": "2026-12-26T16:31Z"
   },
   {
    "id": "4592427",
@@ -384,11 +384,11 @@
    "id": "4432639",
    "name": "Jabari Smith Jr.",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-27",
    "comment": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
-   "date": "2026-12-22T17:27Z"
+   "date": "2026-12-26T16:32Z"
   }
  ],
  "IND": [
@@ -470,11 +470,11 @@
    "id": "3945274",
    "name": "Luka Doncic",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Quadriceps",
    "return": "2026-12-27",
    "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
-   "date": "2026-12-25T01:17Z"
+   "date": "2026-12-26T16:30Z"
   }
  ],
  "MEM": [
@@ -544,11 +544,11 @@
    "id": "5164559",
    "name": "Nate Ament",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-27",
    "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
-   "date": "2026-12-24T00:00Z"
+   "date": "2026-12-26T16:33Z"
   },
   {
    "id": "4395725",
@@ -774,11 +774,11 @@
    "id": "5239561",
    "name": "Jase Richardson",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Concussion",
-   "return": "2026-12-26",
-   "comment": "Richardson (concussion) is questionable for Saturday's game against the Raptors.",
-   "date": "2026-12-25T22:06Z"
+   "return": "2026-12-27",
+   "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
+   "date": "2026-12-26T16:51Z"
   },
   {
    "id": "4566434",
@@ -939,6 +939,16 @@
  ],
  "SAC": [
   {
+   "id": "4395650",
+   "name": "Leaky Black",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2026-12-27",
+   "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+   "date": "2026-12-26T16:36Z"
+  },
+  {
    "id": "4594327",
    "name": "Keegan Murray",
    "pos": "F",
@@ -947,16 +957,6 @@
    "return": "2026-12-31",
    "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
    "date": "2026-12-24T01:01Z"
-  },
-  {
-   "id": "4395650",
-   "name": "Leaky Black",
-   "pos": "F",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-27",
-   "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
-   "date": "2026-12-23T21:22Z"
   },
   {
    "id": "3907387",
@@ -1107,24 +1107,34 @@
  ],
  "WSH": [
   {
-   "id": "6583",
-   "name": "Anthony Davis",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Back",
+   "id": "4278129",
+   "name": "Deandre Ayton",
+   "pos": "C",
+   "status": "Out",
+   "type": "Illness",
    "return": "2026-12-26",
-   "comment": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.",
-   "date": "2026-12-25T21:54Z"
+   "comment": "Ayton is questionable to face the Trail Blazers on Saturday due to an illness.",
+   "date": "2026-12-26T17:12Z"
   },
   {
    "id": "5174563",
    "name": "Kyshawn George",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Groin",
-   "return": "2026-12-26",
-   "comment": "George (groin) is questionable for Saturday's game against Portland.",
-   "date": "2026-12-25T21:52Z"
+   "return": "2026-12-27",
+   "comment": "George (groin) has been ruled out for Saturday's game against Portland.",
+   "date": "2026-12-26T17:07Z"
+  },
+  {
+   "id": "6583",
+   "name": "Anthony Davis",
+   "pos": "F",
+   "status": "Out",
+   "type": "Back",
+   "return": "2026-12-27",
+   "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
+   "date": "2026-12-26T17:07Z"
   },
   {
    "id": "4997537",
@@ -1157,5 +1167,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-26T09:52:45.320331+00:00"
+ "_updated": "2026-12-26T17:39:24.053028+00:00"
 }
