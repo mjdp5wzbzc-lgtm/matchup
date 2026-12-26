@@ -339,6 +339,16 @@
  ],
  "GS": [
   {
+   "id": "6589",
+   "name": "Draymond Green",
+   "pos": "F",
+   "status": "Out",
+   "type": null,
+   "return": null,
+   "comment": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports.",
+   "date": "2026-12-26T04:22Z"
+  },
+  {
    "id": "4066436",
    "name": "De'Anthony Melton",
    "pos": "G",
@@ -347,26 +357,6 @@
    "return": "2026-12-27",
    "comment": "Melton (knee) has been ruled out for Friday's game against Denver.",
    "date": "2026-12-25T00:52Z"
-  },
-  {
-   "id": "6589",
-   "name": "Draymond Green",
-   "pos": "F",
-   "status": "Out",
-   "type": "Abdomen",
-   "return": "2026-12-25",
-   "comment": "Green (abdomen) is probable for Friday's game against the Nuggets.",
-   "date": "2026-12-25T00:48Z"
-  },
-  {
-   "id": "3975",
-   "name": "Stephen Curry",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Elbow",
-   "return": "2026-12-25",
-   "comment": "Curry (elbow) is questionable for Friday's game against Denver.",
-   "date": "2026-12-25T00:43Z"
   },
   {
    "id": "4432171",
@@ -413,16 +403,6 @@
  ],
  "IND": [
   {
-   "id": "5105854",
-   "name": "Braden Smith",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-26",
-   "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-   "date": "2026-12-25T15:49Z"
-  },
-  {
    "id": "4396993",
    "name": "Tyrese Haliburton",
    "pos": "G",
@@ -455,34 +435,24 @@
  ],
  "LAC": [
   {
-   "id": "4432170",
-   "name": "Isaiah Jackson",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-26",
-   "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-   "date": "2026-12-25T16:10Z"
-  },
-  {
-   "id": "5254165",
-   "name": "Keaton Wagler",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Groin",
-   "return": "2026-12-26",
-   "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-25T16:09Z"
-  },
-  {
    "id": "4396907",
    "name": "Darius Garland",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-26",
-   "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
-   "date": "2026-12-24T15:59Z"
+   "return": "2026-12-27",
+   "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
+   "date": "2026-12-26T01:43Z"
+  },
+  {
+   "id": "4432170",
+   "name": "Isaiah Jackson",
+   "pos": "F",
+   "status": "Out",
+   "type": "Illness",
+   "return": "2026-12-27",
+   "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
+   "date": "2026-12-26T01:37Z"
   },
   {
    "id": "6580",
@@ -524,9 +494,9 @@
    "pos": "C",
    "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-26",
-   "comment": "Post (ankle) has been ruled out for Wednesday's game against the Raptors.",
-   "date": "2026-12-22T23:08Z"
+   "return": "2026-12-27",
+   "comment": "Post (ankle) is listed as out for Saturday's game versus the Clippers.",
+   "date": "2026-12-26T01:09Z"
   },
   {
    "id": "5231919",
@@ -636,31 +606,41 @@
    "id": "4433247",
    "name": "Jonathan Kuminga",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Foot",
    "return": "2026-12-27",
    "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
-   "date": "2026-12-25T19:20Z"
+   "date": "2026-12-26T03:56Z"
+  },
+  {
+   "id": "4432247",
+   "name": "Jaylen Clark",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Hamstring",
+   "return": "2026-12-27",
+   "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
+   "date": "2026-12-26T03:56Z"
   },
   {
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Wrist",
    "return": "2026-12-27",
    "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
-   "date": "2026-12-24T23:12Z"
+   "date": "2026-12-26T03:55Z"
   },
   {
    "id": "4592492",
    "name": "Bones Hyland",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ankle",
    "return": "2026-12-27",
    "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
-   "date": "2026-12-24T23:09Z"
+   "date": "2026-12-26T03:55Z"
   },
   {
    "id": "5279133",
@@ -1187,5 +1167,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-26T01:09:01.319878+00:00"
+ "_updated": "2026-12-26T06:58:32.598335+00:00"
 }
