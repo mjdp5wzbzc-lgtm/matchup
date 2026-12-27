@@ -129,6 +129,16 @@
  ],
  "CHI": [
   {
+   "id": "4397189",
+   "name": "Jalen Smith",
+   "pos": "F",
+   "status": "Out",
+   "type": "Calf",
+   "return": "2027-01-04",
+   "comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
+   "date": "2026-12-27T00:30Z"
+  },
+  {
    "id": "4431687",
    "name": "Patrick Williams",
    "pos": "F",
@@ -137,16 +147,6 @@
    "return": "2026-12-29",
    "comment": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
    "date": "2026-12-26T17:46Z"
-  },
-  {
-   "id": "4397189",
-   "name": "Jalen Smith",
-   "pos": "F",
-   "status": "Out",
-   "type": "Calf",
-   "return": "2026-12-29",
-   "comment": "Smith (calf) has been ruled out for Saturday's game against the Pistons.",
-   "date": "2026-12-25T23:13Z"
   }
  ],
  "CLE": [
@@ -176,11 +176,11 @@
    "id": "5106040",
    "name": "Tobi Lawal",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Ankle",
-   "return": "2026-12-26",
-   "comment": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix.",
-   "date": "2026-12-26T17:53Z"
+   "return": "2026-12-29",
+   "comment": "Lawal (ankle) is out for Saturday's game against the Suns.",
+   "date": "2026-12-27T00:20Z"
   },
   {
    "id": "6442",
@@ -267,6 +267,16 @@
  ],
  "DET": [
   {
+   "id": "3908845",
+   "name": "John Collins",
+   "pos": "F",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-27",
+   "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
+   "date": "2026-12-27T01:49Z"
+  },
+  {
    "id": "4432166",
    "name": "Cade Cunningham",
    "pos": "G",
@@ -304,9 +314,19 @@
    "pos": "G",
    "status": "Out",
    "type": "Knee",
+   "return": "2026-12-28",
+   "comment": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
+   "date": "2026-12-27T00:58Z"
+  },
+  {
+   "id": "3975",
+   "name": "Stephen Curry",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Elbow",
    "return": "2026-12-27",
-   "comment": "Melton (knee) has been ruled out for Friday's game against Denver.",
-   "date": "2026-12-25T00:52Z"
+   "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management.",
+   "date": "2026-12-27T00:52Z"
   },
   {
    "id": "4432171",
@@ -427,14 +447,24 @@
  ],
  "LAL": [
   {
+   "id": "5113969",
+   "name": "Cameron Carr",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Hip",
+   "return": "2026-12-27",
+   "comment": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.",
+   "date": "2026-12-27T01:13Z"
+  },
+  {
    "id": "3945274",
    "name": "Luka Doncic",
    "pos": "G",
    "status": "Day-To-Day",
    "type": "Quadriceps",
    "return": "2026-12-27",
-   "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
-   "date": "2026-12-26T16:30Z"
+   "comment": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis.",
+   "date": "2026-12-27T01:11Z"
   }
  ],
  "MEM": [
@@ -563,44 +593,54 @@
  ],
  "MIN": [
   {
+   "id": "4432847",
+   "name": "Terrence Shannon Jr.",
+   "pos": "G",
+   "status": "Out",
+   "type": "Wrist",
+   "return": "2026-12-28",
+   "comment": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
+   "date": "2026-12-27T01:54Z"
+  },
+  {
+   "id": "4592492",
+   "name": "Bones Hyland",
+   "pos": "G",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-28",
+   "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+   "date": "2026-12-27T01:44Z"
+  },
+  {
+   "id": "3934673",
+   "name": "Donte DiVincenzo",
+   "pos": "G",
+   "status": "Out",
+   "type": "Achilles",
+   "return": "2026-12-28",
+   "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
+   "date": "2026-12-27T01:34Z"
+  },
+  {
    "id": "4433247",
    "name": "Jonathan Kuminga",
    "pos": "F",
    "status": "Day-To-Day",
    "type": "Foot",
    "return": "2026-12-27",
-   "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
-   "date": "2026-12-26T03:56Z"
+   "comment": "Kuminga (foot) is questionable for Sunday's game against Golden State.",
+   "date": "2026-12-27T01:23Z"
   },
   {
    "id": "4432247",
    "name": "Jaylen Clark",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Hamstring",
-   "return": "2026-12-27",
-   "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
-   "date": "2026-12-26T03:56Z"
-  },
-  {
-   "id": "4432847",
-   "name": "Terrence Shannon Jr.",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Wrist",
-   "return": "2026-12-27",
-   "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
-   "date": "2026-12-26T03:55Z"
-  },
-  {
-   "id": "4592492",
-   "name": "Bones Hyland",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-27",
-   "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
-   "date": "2026-12-26T03:55Z"
+   "return": "2026-12-28",
+   "comment": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
+   "date": "2026-12-27T01:23Z"
   },
   {
    "id": "5279133",
@@ -608,9 +648,9 @@
    "pos": "F",
    "status": "Out",
    "type": "Knee",
-   "return": "2026-12-27",
-   "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
-   "date": "2026-12-24T23:06Z"
+   "return": "2026-12-28",
+   "comment": "Beringer (knee) has been ruled out for Sunday's game against the Warriors.",
+   "date": "2026-12-27T01:18Z"
   },
   {
    "id": "4594268",
@@ -749,6 +789,16 @@
  ],
  "ORL": [
   {
+   "id": "4397140",
+   "name": "Kevin Porter Jr.",
+   "pos": "G",
+   "status": "Out",
+   "type": "Hip",
+   "return": "2026-12-27",
+   "comment": "Porter (hip) won't return to Saturday's game against Toronto.",
+   "date": "2026-12-27T01:39Z"
+  },
+  {
    "id": "5239561",
    "name": "Jase Richardson",
    "pos": "G",
@@ -827,8 +877,8 @@
    "status": "Out",
    "type": "Ankle",
    "return": "2026-12-29",
-   "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
-   "date": "2026-12-25T16:11Z"
+   "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
+   "date": "2026-12-27T01:16Z"
   },
   {
    "id": "4871141",
@@ -1115,5 +1165,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-27T00:22:51.214478+00:00"
+ "_updated": "2026-12-27T05:40:04.563255+00:00"
 }
