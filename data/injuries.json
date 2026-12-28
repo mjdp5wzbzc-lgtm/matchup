@@ -327,16 +327,6 @@
    "date": "2026-12-27T00:58Z"
   },
   {
-   "id": "3975",
-   "name": "Stephen Curry",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Elbow",
-   "return": "2026-12-27",
-   "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management.",
-   "date": "2026-12-27T00:52Z"
-  },
-  {
    "id": "4432171",
    "name": "Moses Moody",
    "pos": "G",
@@ -437,8 +427,8 @@
    "status": "Out",
    "type": "Foot",
    "return": "2026-12-29",
-   "comment": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",
-   "date": "2026-12-28T00:14Z"
+   "comment": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-28T00:17Z"
   },
   {
    "id": "4432170",
@@ -679,16 +669,6 @@
    "date": "2026-12-27T01:34Z"
   },
   {
-   "id": "4433247",
-   "name": "Jonathan Kuminga",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Foot",
-   "return": "2026-12-27",
-   "comment": "Kuminga (foot) is questionable for Sunday's game against Golden State.",
-   "date": "2026-12-27T01:23Z"
-  },
-  {
    "id": "4432247",
    "name": "Jaylen Clark",
    "pos": "G",
@@ -720,16 +700,6 @@
   }
  ],
  "NY": [
-  {
-   "id": "3934672",
-   "name": "Jalen Brunson",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Undisclosed",
-   "return": "2026-12-27",
-   "comment": "Brunson went back to the locker room during Sunday's game against the Nets due to an undisclosed injury, Erik Slater of ClutchPoints.com reports.",
-   "date": "2026-12-28T00:15Z"
-  },
   {
    "id": "5289900",
    "name": "Mohamed Diawara",
@@ -917,6 +887,16 @@
  ],
  "PHI": [
   {
+   "id": "3059318",
+   "name": "Joel Embiid",
+   "pos": "C",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2026-12-27",
+   "comment": "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers.",
+   "date": "2026-12-28T00:37Z"
+  },
+  {
    "id": "1966",
    "name": "LeBron James",
    "pos": "F",
@@ -925,16 +905,6 @@
    "return": "2026-12-29",
    "comment": "James (back) has been ruled out for Sunday's game against the Clippers.",
    "date": "2026-12-27T21:05Z"
-  },
-  {
-   "id": "3059318",
-   "name": "Joel Embiid",
-   "pos": "C",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2026-12-27",
-   "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
-   "date": "2026-12-27T01:16Z"
   },
   {
    "id": "4871141",
@@ -1159,6 +1129,16 @@
  ],
  "UTAH": [
   {
+   "id": "4065663",
+   "name": "Josh Okogie",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Back",
+   "return": "2026-12-30",
+   "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury.",
+   "date": "2026-12-28T00:34Z"
+  },
+  {
    "id": "3102530",
    "name": "Jusuf Nurkic",
    "pos": "C",
@@ -1231,5 +1211,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-28T00:34:39.380798+00:00"
+ "_updated": "2026-12-28T01:03:00.628654+00:00"
 }
