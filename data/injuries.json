@@ -223,6 +223,16 @@
  ],
  "DEN": [
   {
+   "id": "3936099",
+   "name": "Derrick Jones Jr.",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Groin",
+   "return": "2026-12-31",
+   "comment": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",
+   "date": "2026-12-29T04:42Z"
+  },
+  {
    "id": "4066648",
    "name": "Rui Hachimura",
    "pos": "F",
@@ -306,6 +316,16 @@
   }
  ],
  "GS": [
+  {
+   "id": "4897262",
+   "name": "Will Richard",
+   "pos": "G",
+   "status": "Out",
+   "type": "Back",
+   "return": "2026-12-30",
+   "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
+   "date": "2026-12-29T03:54Z"
+  },
   {
    "id": "3975",
    "name": "Stephen Curry",
@@ -540,7 +560,7 @@
    "pos": "C",
    "status": "Day-To-Day",
    "type": "Toe",
-   "return": "2026-12-28",
+   "return": "2026-12-30",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
    "date": "2026-12-15T15:22Z"
   },
@@ -1161,5 +1181,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-29T03:28:44.498665+00:00"
+ "_updated": "2026-12-29T07:00:30.804041+00:00"
 }
