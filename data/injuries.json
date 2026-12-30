@@ -279,6 +279,36 @@
  ],
  "GS": [
   {
+   "id": "4897262",
+   "name": "Will Richard",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Back",
+   "return": "2026-12-30",
+   "comment": "Richard (back) is listed as questionable for Wednesday's game against the Rockets.",
+   "date": "2026-12-30T00:48Z"
+  },
+  {
+   "id": "4066436",
+   "name": "De'Anthony Melton",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2027-01-02",
+   "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
+   "date": "2026-12-30T00:37Z"
+  },
+  {
+   "id": "3975",
+   "name": "Stephen Curry",
+   "pos": "G",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2027-01-02",
+   "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
+   "date": "2026-12-30T00:36Z"
+  },
+  {
    "id": "6583",
    "name": "Anthony Davis",
    "pos": "F",
@@ -287,46 +317,6 @@
    "return": "2027-01-02",
    "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
    "date": "2026-12-29T23:25Z"
-  },
-  {
-   "id": "3213",
-   "name": "Al Horford",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Rest",
-   "return": "2026-12-30",
-   "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-   "date": "2026-12-29T15:23Z"
-  },
-  {
-   "id": "3975",
-   "name": "Stephen Curry",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Knee",
-   "return": "2026-12-30",
-   "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
-   "date": "2026-12-29T15:23Z"
-  },
-  {
-   "id": "4897262",
-   "name": "Will Richard",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Back",
-   "return": "2026-12-30",
-   "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
-   "date": "2026-12-29T15:08Z"
-  },
-  {
-   "id": "4066436",
-   "name": "De'Anthony Melton",
-   "pos": "G",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2026-12-30",
-   "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
-   "date": "2026-12-28T04:40Z"
   },
   {
    "id": "6430",
@@ -439,6 +429,16 @@
  ],
  "MEM": [
   {
+   "id": "4594326",
+   "name": "Kris Murray",
+   "pos": "F",
+   "status": "Out",
+   "type": "Back",
+   "return": "2027-01-03",
+   "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-30T00:14Z"
+  },
+  {
    "id": "4593016",
    "name": "Quinten Post",
    "pos": "C",
@@ -447,16 +447,6 @@
    "return": "2027-01-05",
    "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-28T23:28Z"
-  },
-  {
-   "id": "4594326",
-   "name": "Kris Murray",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Back",
-   "return": "2026-12-29",
-   "comment": "Murray (back) is questionable for Tuesday's game versus the Spurs.",
-   "date": "2026-12-28T23:21Z"
   },
   {
    "id": "5231919",
@@ -867,16 +857,6 @@
  ],
  "POR": [
   {
-   "id": "5105565",
-   "name": "Donovan Clingan",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-29",
-   "comment": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
-   "date": "2026-12-29T01:29Z"
-  },
-  {
    "id": "4578893",
    "name": "Vit Krejci",
    "pos": "G",
@@ -930,26 +910,6 @@
   }
  ],
  "SA": [
-  {
-   "id": "3134916",
-   "name": "Jordan McLaughlin",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2026-12-29",
-   "comment": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies.",
-   "date": "2026-12-28T23:05Z"
-  },
-  {
-   "id": "5104157",
-   "name": "Victor Wembanyama",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-29",
-   "comment": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies.",
-   "date": "2026-12-28T23:03Z"
-  },
   {
    "id": "5105337",
    "name": "Maliq Brown",
@@ -1048,21 +1008,11 @@
    "id": "3102530",
    "name": "Jusuf Nurkic",
    "pos": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Foot",
-   "return": "2026-12-30",
-   "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
-   "date": "2026-12-28T15:24Z"
-  },
-  {
-   "id": "4065663",
-   "name": "Josh Okogie",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Back",
-   "return": "2026-12-30",
-   "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury.",
-   "date": "2026-12-28T00:34Z"
+   "return": "2027-01-01",
+   "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.",
+   "date": "2026-12-30T00:05Z"
   },
   {
    "id": "4432811",
@@ -1167,5 +1117,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-29T23:33:09.041992+00:00"
+ "_updated": "2026-12-30T01:45:59.082480+00:00"
 }
