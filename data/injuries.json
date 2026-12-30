@@ -334,11 +334,11 @@
    "id": "4433192",
    "name": "Tari Eason",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Thigh",
    "return": "2026-12-30",
    "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
-   "date": "2026-12-30T02:10Z"
+   "date": "2026-12-30T06:24Z"
   }
  ],
  "IND": [
@@ -410,11 +410,11 @@
    "id": "5113969",
    "name": "Cameron Carr",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Hip",
    "return": "2026-12-31",
    "comment": "Carr (hip) is out for Tuesday's game against the Rockets.",
-   "date": "2026-12-29T01:14Z"
+   "date": "2026-12-30T06:25Z"
   }
  ],
  "MEM": [
@@ -1097,5 +1097,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-30T06:16:25.262803+00:00"
+ "_updated": "2026-12-30T08:58:59.909127+00:00"
 }
