@@ -334,11 +334,11 @@
    "id": "4433192",
    "name": "Tari Eason",
    "pos": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Thigh",
-   "return": "2026-12-29",
-   "comment": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
-   "date": "2026-12-29T20:34Z"
+   "return": "2026-12-30",
+   "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
+   "date": "2026-12-30T02:10Z"
   }
  ],
  "IND": [
@@ -406,16 +406,6 @@
   }
  ],
  "LAL": [
-  {
-   "id": "3945274",
-   "name": "Luka Doncic",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Quadriceps",
-   "return": "2026-12-29",
-   "comment": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
-   "date": "2026-12-29T01:19Z"
-  },
   {
    "id": "5113969",
    "name": "Cameron Carr",
@@ -504,11 +494,21 @@
    "id": "4591725",
    "name": "Ryan Rollins",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2026-12-31",
    "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
-   "date": "2026-12-29T18:08Z"
+   "date": "2026-12-30T03:46Z"
+  },
+  {
+   "id": "3134907",
+   "name": "Kyle Kuzma",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Abdomen",
+   "return": "2026-12-31",
+   "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
+   "date": "2026-12-30T03:46Z"
   },
   {
    "id": "4432848",
@@ -519,16 +519,6 @@
    "return": "2027-01-05",
    "comment": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.",
    "date": "2026-12-28T20:51Z"
-  },
-  {
-   "id": "3134907",
-   "name": "Kyle Kuzma",
-   "pos": "F",
-   "status": "Out",
-   "type": "Abdomen",
-   "return": "2026-12-31",
-   "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
-   "date": "2026-12-28T20:49Z"
   },
   {
    "id": "3133628",
@@ -786,31 +776,11 @@
    "id": "3917376",
    "name": "Jaylen Brown",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Hamstring",
    "return": "2026-12-30",
    "comment": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
-   "date": "2026-12-29T21:04Z"
-  },
-  {
-   "id": "3059318",
-   "name": "Joel Embiid",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2026-12-29",
-   "comment": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
-   "date": "2026-12-29T01:14Z"
-  },
-  {
-   "id": "1966",
-   "name": "LeBron James",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Back",
-   "return": "2026-12-29",
-   "comment": "James (back) is listed as questionable for Tuesday's game against the Kings.",
-   "date": "2026-12-29T01:08Z"
+   "date": "2026-12-30T05:58Z"
   },
   {
    "id": "4871141",
@@ -878,6 +848,16 @@
   }
  ],
  "SAC": [
+  {
+   "id": "3137259",
+   "name": "Gabe Vincent",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2026-12-31",
+   "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports.",
+   "date": "2026-12-30T05:19Z"
+  },
   {
    "id": "4395650",
    "name": "Leaky Black",
@@ -1117,5 +1097,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2026-12-30T01:45:59.082480+00:00"
+ "_updated": "2026-12-30T06:16:25.262803+00:00"
 }
