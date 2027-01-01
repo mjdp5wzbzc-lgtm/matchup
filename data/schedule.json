@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:22:38.825135+00:00",
+ "generated": "2027-01-01T01:47:18.538059+00:00",
  "days": [
   {
    "date": "2026-12-31",
@@ -21,11 +21,11 @@
      "start": "2026-12-31T20:00Z",
      "home": "ATL",
      "away": "MIL",
-     "state": "in",
-     "detail": "10:17 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "62",
-      "away": "48"
+      "home": "128",
+      "away": "111"
      }
     },
     {
@@ -33,11 +33,11 @@
      "start": "2026-12-31T20:00Z",
      "home": "CLE",
      "away": "LAC",
-     "state": "in",
-     "detail": "10:50 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "69",
-      "away": "65"
+      "home": "135",
+      "away": "123"
      }
     },
     {
@@ -45,11 +45,11 @@
      "start": "2026-12-31T20:00Z",
      "home": "IND",
      "away": "ORL",
-     "state": "in",
-     "detail": "11:02 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "49",
-      "away": "64"
+      "home": "110",
+      "away": "135"
      }
     },
     {
@@ -57,11 +57,11 @@
      "start": "2026-12-31T21:00Z",
      "home": "MIN",
      "away": "DEN",
-     "state": "in",
-     "detail": "5:10 - 1st",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "17",
-      "away": "16"
+      "home": "114",
+      "away": "123"
      }
     },
     {
@@ -69,11 +69,11 @@
      "start": "2026-12-31T23:00Z",
      "home": "SAC",
      "away": "BKN",
-     "state": "pre",
-     "detail": "12/31 - 6:00 PM EST",
+     "state": "post",
+     "detail": "Final",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "105",
+      "away": "129"
      }
     },
     {
@@ -81,11 +81,11 @@
      "start": "2027-01-01T01:00Z",
      "home": "NO",
      "away": "LAL",
-     "state": "pre",
-     "detail": "12/31 - 8:00 PM EST",
+     "state": "in",
+     "detail": "8:19 - 2nd",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "38",
+      "away": "47"
      }
     },
     {
@@ -93,11 +93,11 @@
      "start": "2027-01-01T01:00Z",
      "home": "OKC",
      "away": "MIA",
-     "state": "pre",
-     "detail": "12/31 - 8:00 PM EST",
+     "state": "in",
+     "detail": "8:06 - 2nd",
      "score": {
-      "home": "0",
-      "away": "0"
+      "home": "30",
+      "away": "36"
      }
     },
     {
