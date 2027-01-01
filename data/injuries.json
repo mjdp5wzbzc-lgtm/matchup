@@ -265,6 +265,16 @@
  ],
  "DEN": [
   {
+   "id": "3936099",
+   "name": "Derrick Jones Jr.",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Groin",
+   "return": "2027-01-02",
+   "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
+   "date": "2027-01-01T05:22Z"
+  },
+  {
    "id": "4066648",
    "name": "Rui Hachimura",
    "pos": "F",
@@ -273,16 +283,6 @@
    "return": "2027-01-02",
    "comment": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
    "date": "2026-12-30T20:30Z"
-  },
-  {
-   "id": "3936099",
-   "name": "Derrick Jones Jr.",
-   "pos": "F",
-   "status": "Out",
-   "type": "Groin",
-   "return": "2027-01-02",
-   "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
-   "date": "2026-12-30T19:45Z"
   },
   {
    "id": "4698719",
@@ -594,11 +594,11 @@
    "id": "2528210",
    "name": "Tim Hardaway Jr.",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2027-01-02",
    "comment": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder.",
-   "date": "2026-12-31T23:37Z"
+   "date": "2027-01-01T05:24Z"
   }
  ],
  "MIL": [
@@ -707,56 +707,66 @@
  ],
  "NO": [
   {
-   "id": "4277813",
-   "name": "Herbert Jones",
+   "id": "4395628",
+   "name": "Zion Williamson",
    "pos": "F",
-   "status": "Out",
-   "type": "Ankle",
+   "status": "Day-To-Day",
+   "type": "Back",
    "return": "2027-01-02",
-   "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
-   "date": "2027-01-01T00:23Z"
+   "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+   "date": "2027-01-01T05:24Z"
   },
   {
    "id": "4278104",
    "name": "Michael Porter Jr.",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2027-01-02",
    "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers.",
-   "date": "2027-01-01T00:19Z"
+   "date": "2027-01-01T05:24Z"
   },
   {
-   "id": "4395628",
-   "name": "Zion Williamson",
+   "id": "4277813",
+   "name": "Herbert Jones",
    "pos": "F",
-   "status": "Out",
-   "type": "Back",
+   "status": "Day-To-Day",
+   "type": "Ankle",
    "return": "2027-01-02",
-   "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
-   "date": "2026-12-31T19:09Z"
+   "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
+   "date": "2027-01-01T05:24Z"
   }
  ],
  "NY": [
   {
-   "id": "3914044",
-   "name": "Landry Shamet",
-   "pos": "G",
-   "status": "Out",
-   "type": "Calf",
-   "return": "2027-01-02",
-   "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
-   "date": "2026-12-31T20:07Z"
-  },
-  {
    "id": "3934719",
    "name": "OG Anunoby",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Toe",
    "return": "2027-01-02",
    "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
-   "date": "2026-12-31T20:04Z"
+   "date": "2027-01-01T05:25Z"
+  },
+  {
+   "id": "3914044",
+   "name": "Landry Shamet",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Calf",
+   "return": "2027-01-02",
+   "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
+   "date": "2027-01-01T05:24Z"
+  },
+  {
+   "id": "2528426",
+   "name": "Jordan Clarkson",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Foot",
+   "return": "2027-01-02",
+   "comment": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
+   "date": "2027-01-01T05:24Z"
   },
   {
    "id": "4431823",
@@ -940,11 +950,11 @@
    "id": "3907497",
    "name": "Dejounte Murray",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2027-01-02",
    "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
-   "date": "2027-01-01T01:13Z"
+   "date": "2027-01-01T05:25Z"
   },
   {
    "id": "5041953",
@@ -1014,11 +1024,11 @@
    "id": "4065732",
    "name": "De'Andre Hunter",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Hip",
    "return": "2027-01-02",
    "comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
-   "date": "2026-12-31T18:19Z"
+   "date": "2027-01-01T05:23Z"
   },
   {
    "id": "4395650",
@@ -1309,5 +1319,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2027-01-01T01:47:18.927852+00:00"
+ "_updated": "2027-01-01T06:48:17.507210+00:00"
 }
