@@ -213,6 +213,36 @@
  ],
  "DAL": [
   {
+   "id": "3138160",
+   "name": "Caleb Martin",
+   "pos": "F",
+   "status": "Out",
+   "type": "Ankle",
+   "return": "2027-01-02",
+   "comment": "Martin (ankle) has been ruled out for Friday's game against Houston.",
+   "date": "2027-01-02T00:05Z"
+  },
+  {
+   "id": "4278049",
+   "name": "Daniel Gafford",
+   "pos": "F",
+   "status": "Out",
+   "type": "Knee",
+   "return": "2027-01-02",
+   "comment": "Gafford (knee) is listed as out for Friday's game against the Rockets.",
+   "date": "2027-01-02T00:03Z"
+  },
+  {
+   "id": "5041939",
+   "name": "Cooper Flagg",
+   "pos": "F",
+   "status": "Out",
+   "type": "Arm",
+   "return": "2027-01-02",
+   "comment": "Flagg (arm) won't play in Friday's game against Houston.",
+   "date": "2027-01-01T23:59Z"
+  },
+  {
    "id": "5106040",
    "name": "Tobi Lawal",
    "pos": "F",
@@ -221,36 +251,6 @@
    "return": "2027-01-02",
    "comment": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
    "date": "2026-12-31T22:56Z"
-  },
-  {
-   "id": "5041939",
-   "name": "Cooper Flagg",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Arm",
-   "return": "2027-01-01",
-   "comment": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
-   "date": "2026-12-31T22:54Z"
-  },
-  {
-   "id": "3138160",
-   "name": "Caleb Martin",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Ankle",
-   "return": "2027-01-01",
-   "comment": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
-   "date": "2026-12-31T22:50Z"
-  },
-  {
-   "id": "4278049",
-   "name": "Daniel Gafford",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Knee",
-   "return": "2027-01-01",
-   "comment": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
-   "date": "2026-12-31T22:48Z"
   },
   {
    "id": "6442",
@@ -315,16 +315,6 @@
    "date": "2027-01-01T22:52Z"
   },
   {
-   "id": "4698719",
-   "name": "Trevon Brazile",
-   "pos": "F",
-   "status": "Out",
-   "type": "Thumb",
-   "return": "2027-01-05",
-   "comment": "Brazile (thumb) has been ruled out for Monday's game against Minnesota.",
-   "date": "2026-12-28T20:16Z"
-  },
-  {
    "id": "4592427",
    "name": "Spencer Jones",
    "pos": "F",
@@ -379,24 +369,24 @@
  ],
  "GS": [
   {
-   "id": "4709138",
-   "name": "Brandin Podziemski",
+   "id": "4066436",
+   "name": "De'Anthony Melton",
    "pos": "G",
    "status": "Out",
-   "type": "Oblique",
-   "return": "2027-01-15",
-   "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
-   "date": "2026-12-31T21:39Z"
+   "type": "Knee",
+   "return": "2027-01-06",
+   "comment": "Melton (knee) has been ruled out for Saturday's game against Brooklyn.",
+   "date": "2027-01-02T01:31Z"
   },
   {
    "id": "3134903",
    "name": "Gary Payton II",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Knee",
-   "return": "2027-01-02",
-   "comment": "Payton (knee) is out for Wednesday's game against the Rockets.",
-   "date": "2026-12-31T05:43Z"
+   "return": "2027-01-06",
+   "comment": "Payton (knee) has been ruled out for Saturday's game against the Nets.",
+   "date": "2027-01-02T01:27Z"
   },
   {
    "id": "3975",
@@ -405,18 +395,18 @@
    "status": "Day-To-Day",
    "type": "Knee",
    "return": "2027-01-02",
-   "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
-   "date": "2026-12-31T05:43Z"
+   "comment": "Head coach Steve Kerr said Friday that Curry \"should play\" in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports.",
+   "date": "2027-01-02T01:23Z"
   },
   {
-   "id": "4066436",
-   "name": "De'Anthony Melton",
+   "id": "4709138",
+   "name": "Brandin Podziemski",
    "pos": "G",
    "status": "Out",
-   "type": "Knee",
-   "return": "2027-01-02",
-   "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
-   "date": "2026-12-30T00:37Z"
+   "type": "Oblique",
+   "return": "2027-01-15",
+   "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
+   "date": "2026-12-31T21:39Z"
   },
   {
    "id": "6430",
@@ -434,21 +424,11 @@
    "id": "2990992",
    "name": "Marcus Smart",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Illness",
-   "return": "2027-01-01",
-   "comment": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
-   "date": "2027-01-01T17:40Z"
-  },
-  {
-   "id": "4433192",
-   "name": "Tari Eason",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Thigh",
-   "return": "2027-01-01",
-   "comment": "Eason (thigh) is listed as questionable for Friday's game against the Rockets.",
-   "date": "2026-12-31T22:58Z"
+   "return": "2027-01-03",
+   "comment": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
+   "date": "2027-01-02T00:10Z"
   },
   {
    "id": "5105553",
@@ -799,34 +779,34 @@
  ],
  "NY": [
   {
+   "id": "3914044",
+   "name": "Landry Shamet",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Shoulder",
+   "return": "2027-01-02",
+   "comment": "Shamet (shoulder) is listed as doubtful for Saturday's game against the Nuggets.",
+   "date": "2027-01-01T23:57Z"
+  },
+  {
+   "id": "2528426",
+   "name": "Jordan Clarkson",
+   "pos": "G",
+   "status": "Out",
+   "type": "Foot",
+   "return": "2027-01-04",
+   "comment": "Clarkson (foot) is out for Saturday's game versus the Nuggets.",
+   "date": "2027-01-01T23:52Z"
+  },
+  {
    "id": "3934719",
    "name": "OG Anunoby",
    "pos": "F",
    "status": "Day-To-Day",
    "type": "Toe",
    "return": "2027-01-02",
-   "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
-   "date": "2027-01-01T05:25Z"
-  },
-  {
-   "id": "3914044",
-   "name": "Landry Shamet",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Calf",
-   "return": "2027-01-02",
-   "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
-   "date": "2027-01-01T05:24Z"
-  },
-  {
-   "id": "2528426",
-   "name": "Jordan Clarkson",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Foot",
-   "return": "2027-01-02",
-   "comment": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
-   "date": "2027-01-01T05:24Z"
+   "comment": "Anunoby (toe) is listed as questionable for Saturday's game versus Denver.",
+   "date": "2027-01-01T23:50Z"
   },
   {
    "id": "4431823",
@@ -978,21 +958,21 @@
    "id": "2581018",
    "name": "Kentavious Caldwell-Pope",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Toe",
-   "return": "2027-01-01",
-   "comment": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
-   "date": "2026-12-31T23:10Z"
+   "return": "2027-01-04",
+   "comment": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2027-01-01T23:37Z"
   },
   {
    "id": "5124612",
    "name": "VJ Edgecombe",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "type": "Back",
-   "return": "2027-01-01",
-   "comment": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports.",
-   "date": "2026-12-31T23:08Z"
+   "return": "2027-01-04",
+   "comment": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
+   "date": "2027-01-01T23:36Z"
   },
   {
    "id": "4871141",
@@ -1006,16 +986,6 @@
   }
  ],
  "PHX": [
-  {
-   "id": "3907497",
-   "name": "Dejounte Murray",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "type": "Illness",
-   "return": "2027-01-02",
-   "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
-   "date": "2027-01-01T05:25Z"
-  },
   {
    "id": "5041953",
    "name": "Koa Peat",
@@ -1048,6 +1018,16 @@
   }
  ],
  "POR": [
+  {
+   "id": "4279888",
+   "name": "Ja Morant",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Illness",
+   "return": "2027-01-02",
+   "comment": "Morant (illness) is listed as questionable for Saturday's game versus Boston.",
+   "date": "2027-01-02T01:36Z"
+  },
   {
    "id": "4706557",
    "name": "Chris Youngblood",
@@ -1087,8 +1067,8 @@
    "status": "Day-To-Day",
    "type": "Hip",
    "return": "2027-01-02",
-   "comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
-   "date": "2027-01-01T05:23Z"
+   "comment": "Hunter (hip) is listed as questionable for Saturday's game against the Suns.",
+   "date": "2027-01-02T00:42Z"
   },
   {
    "id": "4395650",
@@ -1379,5 +1359,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2027-01-01T23:33:56.975448+00:00"
+ "_updated": "2027-01-02T01:49:33.670107+00:00"
 }
