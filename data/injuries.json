@@ -63,34 +63,44 @@
  ],
  "BOS": [
   {
-   "id": "4433188",
-   "name": "Devin Carter",
-   "pos": "G",
-   "status": "Out",
-   "type": "Wrist",
+   "id": "4251",
+   "name": "Paul George",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Arm",
    "return": "2027-01-02",
-   "comment": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
-   "date": "2027-01-01T19:15Z"
-  },
-  {
-   "id": "4351852",
-   "name": "Mitchell Robinson",
-   "pos": "C",
-   "status": "Out",
-   "type": "Rest",
-   "return": "2027-01-02",
-   "comment": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-   "date": "2027-01-01T19:13Z"
+   "comment": "George stated his arm feels \"fine\" after exiting Friday's 121-107 win over Utah, Bobby Krivitsky of Forbes.com reports.",
+   "date": "2027-01-02T06:01Z"
   },
   {
    "id": "4065648",
    "name": "Jayson Tatum",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Rest",
    "return": "2027-01-02",
    "comment": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-   "date": "2027-01-01T19:11Z"
+   "date": "2027-01-02T05:25Z"
+  },
+  {
+   "id": "4351852",
+   "name": "Mitchell Robinson",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Rest",
+   "return": "2027-01-02",
+   "comment": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+   "date": "2027-01-02T05:25Z"
+  },
+  {
+   "id": "4433188",
+   "name": "Devin Carter",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Wrist",
+   "return": "2027-01-02",
+   "comment": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
+   "date": "2027-01-02T05:25Z"
   }
  ],
  "BKN": [
@@ -106,16 +116,6 @@
   }
  ],
  "CHA": [
-  {
-   "id": "4066218",
-   "name": "Grant Williams",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "type": "Personal",
-   "return": "2027-01-02",
-   "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
-   "date": "2026-12-31T22:18Z"
-  },
   {
    "id": "5061575",
    "name": "Kon Knueppel",
@@ -213,34 +213,34 @@
  ],
  "DAL": [
   {
-   "id": "3138160",
-   "name": "Caleb Martin",
-   "pos": "F",
-   "status": "Out",
-   "type": "Ankle",
-   "return": "2027-01-02",
-   "comment": "Martin (ankle) has been ruled out for Friday's game against Houston.",
-   "date": "2027-01-02T00:05Z"
-  },
-  {
    "id": "4278049",
    "name": "Daniel Gafford",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Knee",
    "return": "2027-01-02",
    "comment": "Gafford (knee) is listed as out for Friday's game against the Rockets.",
-   "date": "2027-01-02T00:03Z"
+   "date": "2027-01-02T05:24Z"
+  },
+  {
+   "id": "3138160",
+   "name": "Caleb Martin",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Ankle",
+   "return": "2027-01-02",
+   "comment": "Martin (ankle) has been ruled out for Friday's game against Houston.",
+   "date": "2027-01-02T05:23Z"
   },
   {
    "id": "5041939",
    "name": "Cooper Flagg",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Arm",
    "return": "2027-01-02",
    "comment": "Flagg (arm) won't play in Friday's game against Houston.",
-   "date": "2027-01-01T23:59Z"
+   "date": "2027-01-02T05:23Z"
   },
   {
    "id": "5106040",
@@ -295,6 +295,16 @@
  ],
  "DEN": [
   {
+   "id": "2991139",
+   "name": "Kris Dunn",
+   "pos": "G",
+   "status": "Suspension",
+   "type": "Suspension",
+   "return": "2027-01-03",
+   "comment": "Dunn (suspension) won't play in Saturday's game versus the Knicks.",
+   "date": "2027-01-02T02:05Z"
+  },
+  {
    "id": "3936099",
    "name": "Derrick Jones Jr.",
    "pos": "F",
@@ -326,6 +336,16 @@
   }
  ],
  "DET": [
+  {
+   "id": "4278562",
+   "name": "Paul Reed",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "type": "Head",
+   "return": "2027-01-03",
+   "comment": "Reed will not return to Friday's game against the Magic due to a head injury, Coty M. Davis of The Detroit News reports.",
+   "date": "2027-01-02T02:16Z"
+  },
   {
    "id": "5037878",
    "name": "Ugonna Onyenso",
@@ -424,11 +444,11 @@
    "id": "2990992",
    "name": "Marcus Smart",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Illness",
    "return": "2027-01-03",
    "comment": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
-   "date": "2027-01-02T00:10Z"
+   "date": "2027-01-02T05:24Z"
   },
   {
    "id": "5105553",
@@ -478,11 +498,21 @@
    "id": "5075626",
    "name": "Baba Miller",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Foot",
    "return": "2027-01-03",
    "comment": "Miller (foot) is out for Friday's game against Toronto.",
-   "date": "2027-01-01T18:08Z"
+   "date": "2027-01-02T05:21Z"
+  },
+  {
+   "id": "4398390",
+   "name": "Jalen Pickett",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Calf",
+   "return": "2027-01-03",
+   "comment": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
+   "date": "2027-01-02T02:35Z"
   },
   {
    "id": "4396907",
@@ -955,24 +985,24 @@
  ],
  "PHI": [
   {
-   "id": "2581018",
-   "name": "Kentavious Caldwell-Pope",
-   "pos": "G",
-   "status": "Out",
-   "type": "Toe",
-   "return": "2027-01-04",
-   "comment": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
-   "date": "2027-01-01T23:37Z"
-  },
-  {
    "id": "5124612",
    "name": "VJ Edgecombe",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Back",
    "return": "2027-01-04",
    "comment": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
-   "date": "2027-01-01T23:36Z"
+   "date": "2027-01-02T05:22Z"
+  },
+  {
+   "id": "2581018",
+   "name": "Kentavious Caldwell-Pope",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Toe",
+   "return": "2027-01-04",
+   "comment": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2027-01-02T05:22Z"
   },
   {
    "id": "4871141",
@@ -1106,11 +1136,21 @@
    "id": "4592479",
    "name": "Julian Champagnie",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Rest",
    "return": "2027-01-03",
    "comment": "Champagnie is out for Friday's game against the Wizards due to rest.",
-   "date": "2027-01-01T17:32Z"
+   "date": "2027-01-02T02:46Z"
+  },
+  {
+   "id": "4845367",
+   "name": "Stephon Castle",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Rest",
+   "return": "2027-01-03",
+   "comment": "Castle is out for Friday's game against the Wizards due to rest.",
+   "date": "2027-01-02T02:45Z"
   },
   {
    "id": "4395723",
@@ -1121,16 +1161,6 @@
    "return": "2027-01-06",
    "comment": "Johnson (hamstring) is out for Friday's game against the Wizards.",
    "date": "2027-01-01T17:25Z"
-  },
-  {
-   "id": "4845367",
-   "name": "Stephon Castle",
-   "pos": "G",
-   "status": "Out",
-   "type": "Rest",
-   "return": "2027-01-03",
-   "comment": "Castle is out for Friday's game against the Wizards due to rest.",
-   "date": "2027-01-01T17:23Z"
   },
   {
    "id": "5101845",
@@ -1168,11 +1198,11 @@
    "id": "3134908",
    "name": "Jakob Poeltl",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Ribs",
    "return": "2027-01-03",
    "comment": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
-   "date": "2027-01-01T22:54Z"
+   "date": "2027-01-02T05:22Z"
   },
   {
    "id": "4433134",
@@ -1207,6 +1237,26 @@
  ],
  "UTAH": [
   {
+   "id": "4397077",
+   "name": "Jaxson Hayes",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "type": "Knee",
+   "return": "2027-01-02",
+   "comment": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
+   "date": "2027-01-02T05:27Z"
+  },
+  {
+   "id": "4873138",
+   "name": "Ace Bailey",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "type": "Hip",
+   "return": "2027-01-02",
+   "comment": "Bailey (hip) won't play in Friday's game against the Celtics.",
+   "date": "2027-01-02T05:26Z"
+  },
+  {
    "id": "4432811",
    "name": "Josh Green",
    "pos": "G",
@@ -1215,26 +1265,6 @@
    "return": "2027-01-04",
    "comment": "Green (ankle) has been ruled out for Friday's game against the Celtics.",
    "date": "2027-01-01T00:13Z"
-  },
-  {
-   "id": "4873138",
-   "name": "Ace Bailey",
-   "pos": "G",
-   "status": "Out",
-   "type": "Hip",
-   "return": "2027-01-02",
-   "comment": "Bailey (hip) won't play in Friday's game against the Celtics.",
-   "date": "2027-01-01T00:09Z"
-  },
-  {
-   "id": "4397077",
-   "name": "Jaxson Hayes",
-   "pos": "C",
-   "status": "Out",
-   "type": "Knee",
-   "return": "2027-01-02",
-   "comment": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
-   "date": "2027-01-01T00:06Z"
   },
   {
    "id": "3102530",
@@ -1282,11 +1312,11 @@
    "id": "5144126",
    "name": "Will Riley",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "type": "Head",
    "return": "2027-01-03",
    "comment": "Riley (head) is listed as out for Friday's game against the Spurs.",
-   "date": "2027-01-01T21:10Z"
+   "date": "2027-01-02T02:47Z"
   },
   {
    "id": "6589",
@@ -1297,16 +1327,6 @@
    "return": "2027-01-05",
    "comment": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports.",
    "date": "2026-12-31T23:28Z"
-  },
-  {
-   "id": "4997537",
-   "name": "Tristan Vukcevic",
-   "pos": "F",
-   "status": "Out",
-   "type": "Hip",
-   "return": "2027-01-05",
-   "comment": "Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic.",
-   "date": "2026-12-31T23:11Z"
   },
   {
    "id": "3102531",
@@ -1359,5 +1379,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_updated": "2027-01-02T01:49:33.670107+00:00"
+ "_updated": "2027-01-02T06:03:46.163194+00:00"
 }
